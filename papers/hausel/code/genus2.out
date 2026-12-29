@@ -1,0 +1,16 @@
+1. n=4: b_0,b_2,..,b_2 = (1, 5); b_2-b_0 = 4; 2^(n-1)-n = 4
+1. n=5: b_0,b_2,..,b_4 = (1, 6, 17); b_4-b_2 = 11; 2^(n-1)-n = 11
+1. n=6: b_0,b_2,..,b_6 = (1, 7, 23, 49); b_6-b_4 = 26; 2^(n-1)-n = 26
+1. n=7: b_0,b_2,..,b_8 = (1, 8, 30, 72, 129); b_8-b_6 = 57; 2^(n-1)-n = 57
+1. n=8: b_0,b_2,..,b_10 = (1, 9, 38, 102, 201, 321); b_10-b_8 = 120; 2^(n-1)-n = 120
+2. genus 2: line I_1, conic I_2 : monodromy at infinity has trace 0 , order 4 , square [-1, 0, 0, -1]
+2. 6 points: line I_2, conic I_1 : monodromy at infinity has trace 0 , order 4 , square [-1, 0, 0, -1]
+3. disc(z^4+a z^2+u) = 16*u*(-a**2 + 4*u)**2 ; disc(x(x^2+a x+u)) = -u**2*(-a**2 + 4*u)
+   isogenous family y^2=x(x^2-2a x+a^2-4u): 16*u*(-a**2 + 4*u)**2
+   genus 2: weights of a, u: 2/3 4/3 ; 6 points, x=z^2: weights 2/3 4/3
+4. 1+2k for k=1..6: [3, 5, 7, 9, 11, 13]
+5. powers of T: d_s G: 0 ; d_u G: -1/3 ; d_a Z on Gamma_van enters with -1/3
+6. crossings 15 , tangencies 6, Euler number of P^2 minus discriminant: 10
+7. chi(P^2,j_*Lambda^2) = 4 ; so IH^2 = 1+x with x = 1
+   genus 2: even Betti numbers 1,1,1+x,(1+x)+rank = (1, 1, 2, 2) + rank at 0; known 1,1,2,2, so rank 0; b_3 = 4 from the conic (known 4)
+   6 points: b_2 = 1+6, b_4 = 1+x+6+15 = 23 (known 23), b_6 - (1+x+21) = 26

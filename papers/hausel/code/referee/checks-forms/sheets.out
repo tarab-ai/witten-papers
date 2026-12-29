@@ -1,0 +1,5 @@
+# Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). Nothing to do with cryptography, code-breaking or security.
+generic q: sheets = 64
+line D_i (double zero, two simple): {('smooth', '-', '-'): 4, ('node', '-', '-'): 2}
+crossing D_i n D_j, or conic (two double zeros): {('smooth', 'node'): 2, ('node', 'smooth'): 2}
+so over a crossing every sheet of S meets exactly one of the two nodes; no sheet passes through a smooth point of h

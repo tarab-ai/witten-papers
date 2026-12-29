@@ -1,0 +1,38 @@
+homotopy: a = 16: residual^2 2.24e-06 ok True
+homotopy: a = 8: residual^2 8.75e-07 ok True
+homotopy: a = 4: residual^2 1.69e-07 ok True
+homotopy: a = 2: residual^2 3.86e-08 ok True
+homotopy: a = 1: residual^2 9.33e-08 ok True
+a 1 l 0.2500 T 3 N 260x64 | E/(2a sin pi l) 1.00000 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.354 min |K|^2 h_mu/a 0.586
+   x [0.3, 1.0, 3.0]  th/pi [0.0964, 0.1588, 0.2211]  |vw| [0.3343, 0.5468, 0.8165]
+residual^2 1.25e-11 ok True
+a 1 l 0.2500 T 10 N 260x64 | E/(2a sin pi l) 0.99999 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.354 min |K|^2 h_mu/a 0.634
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.0938, 0.1483, 0.2033, 0.244]  |vw| [0.295, 0.4824, 0.7192, 0.9563]
+residual^2 8.57e-15 ok True
+a 1 l 0.2500 T 30 N 260x64 | E/(2a sin pi l) 0.99999 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.354 min |K|^2 h_mu/a 0.652
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.0946, 0.1472, 0.1977, 0.2383]  |vw| [0.2766, 0.4533, 0.6741, 0.9159]
+residual^2 1.29e-14 ok True
+a 1 l 0.2500 T 100 N 260x64 | E/(2a sin pi l) 0.99998 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.354 min |K|^2 h_mu/a 0.661
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.0959, 0.148, 0.1965, 0.2343]  |vw| [0.2649, 0.435, 0.6461, 0.8806]
+residual^2 1.70e-14 ok True
+a 1 l 0.2500 T 300 N 260x64 | E/(2a sin pi l) 0.99996 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.354 min |K|^2 h_mu/a 0.667
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.0969, 0.149, 0.1968, 0.2331]  |vw| [0.2586, 0.4252, 0.6311, 0.8589]
+homotopy: a = 16: residual^2 6.33e-07 ok True
+homotopy: a = 8: residual^2 2.79e-07 ok True
+homotopy: a = 4: residual^2 6.71e-08 ok True
+homotopy: a = 2: residual^2 1.93e-08 ok True
+homotopy: a = 1: residual^2 4.64e-08 ok True
+a 1 l 0.1000 T 3 N 260x64 | E/(2a sin pi l) 0.99997 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.476 min |K|^2 h_mu/a 0.756
+   x [0.3, 1.0, 3.0]  th/pi [0.0224, 0.0476, 0.0808]  |vw| [0.682, 0.8008, 0.9231]
+residual^2 2.18e-11 ok True
+a 1 l 0.1000 T 10 N 260x64 | E/(2a sin pi l) 0.99996 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.476 min |K|^2 h_mu/a 0.788
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.0203, 0.0412, 0.0691, 0.0955]  |vw| [0.6468, 0.7603, 0.8763, 0.9811]
+residual^2 2.60e-15 ok True
+a 1 l 0.1000 T 30 N 260x64 | E/(2a sin pi l) 0.99996 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.476 min |K|^2 h_mu/a 0.794
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.02, 0.0399, 0.0653, 0.0914]  |vw| [0.6283, 0.7393, 0.8523, 0.9634]
+residual^2 2.30e-15 ok True
+a 1 l 0.1000 T 100 N 260x64 | E/(2a sin pi l) 0.99994 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.476 min |K|^2 h_mu/a 0.797
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.0201, 0.0397, 0.0642, 0.0887]  |vw| [0.6154, 0.7246, 0.8358, 0.9476]
+residual^2 1.74e-15 ok True
+a 1 l 0.1000 T 300 N 260x64 | E/(2a sin pi l) 0.99993 | max|A| 1.0000 max|B| 1.0000 max|zeta| 1.0000  min u/|p|^2 0.476 min |K|^2 h_mu/a 0.798
+   x [0.3, 1.0, 3.0, 10.0]  th/pi [0.0202, 0.0398, 0.0641, 0.0878]  |vw| [0.6079, 0.7161, 0.8261, 0.9373]

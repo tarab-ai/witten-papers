@@ -1,0 +1,9 @@
+genus 2:    2 patterns of zeros, 0 failures; components odd 2, even 1; dimension tests (True, True)
+genus 3:    5 patterns of zeros, 0 failures; components odd 4, even 3; dimension tests (True, True)
+genus 4:   11 patterns of zeros, 0 failures; components odd 6, even 5; dimension tests (True, True)
+genus 5:   22 patterns of zeros, 0 failures; components odd 8, even 7; dimension tests (True, True)
+genus 6:   42 patterns of zeros, 0 failures; components odd 10, even 9; dimension tests (True, True)
+genus 7:   77 patterns of zeros, 0 failures; components odd 12, even 11; dimension tests (True, True)
+genus 8:  135 patterns of zeros, 0 failures; components odd 14, even 13; dimension tests (True, True)
+genus 9:  231 patterns of zeros, 0 failures; components odd 16, even 15; dimension tests (True, True)
+ALL RIGHT

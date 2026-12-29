@@ -1,0 +1,20 @@
+genus  2: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 6, SL_2 36 as in Corollary 1.6: True;  printed list: True;  top coefficient of E_0 = 2 and E_0 >= 0: True
+          E_0 = 2*t**6 + 2*t**4 + t**2 + 1
+genus  3: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 24, SL_2 528 as in Corollary 1.6: True;  printed list: True;  top coefficient of E_0 = 3 and E_0 >= 0: True
+          E_0 = 3*t**12 + 6*t**11 + 18*t**10 + 12*t**9 + 18*t**8 + 6*t**7 + 17*t**6 + 6*t**5 + 2*t**4 + 6*t**3 + t**2 + 1
+genus  4: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 96, SL_2 8256 as in Corollary 1.6: True;  printed list: True;  top coefficient of E_0 = 4 and E_0 >= 0: True
+genus  5: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 384, SL_2 131328 as in Corollary 1.6: True;  printed list: True;  top coefficient of E_0 = 5 and E_0 >= 0: True
+genus  6: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 1536, SL_2 2098176 as in Corollary 1.6: True;  printed list: None;  top coefficient of E_0 = 6 and E_0 >= 0: True
+genus  7: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 6144, SL_2 33558528 as in Corollary 1.6: True;  printed list: None;  top coefficient of E_0 = 7 and E_0 >= 0: True
+genus  8: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 24576, SL_2 536887296 as in Corollary 1.6: True;  printed list: None;  top coefficient of E_0 = 8 and E_0 >= 0: True
+genus  9: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 98304, SL_2 8590000128 as in Corollary 1.6: True;  printed list: None;  top coefficient of E_0 = 9 and E_0 >= 0: True
+genus 10: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 393216, SL_2 137439215616 as in Corollary 1.6: True;  printed list: None;  top coefficient of E_0 = 10 and E_0 >= 0: True
+genus 11: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 1572864, SL_2 2199024304128 as in Corollary 1.6: True;  printed list: None;  top coefficient of E_0 = 11 and E_0 >= 0: True
+genus 12: Theorem 1.9 = E_0 + sum S'_L: True;  Euler characteristics PGL_2 6291456, SL_2 35184376283136 as in Corollary 1.6: True;  printed list: None;  top coefficient of E_0 = 12 and E_0 >= 0: True
+genus  2: E_0 (1+t)^4 = Felisetti's polynomial for GL_2: True
+genus 2: p^*L' in the identity component of ker Nm  iff  <L',L> = 0, all 16 elements L': True
+genus 3: p^*L' in the identity component of ker Nm  iff  <L',L> = 0, all 64 elements L': True
+genus 4: p^*L' in the identity component of ker Nm  iff  <L',L> = 0, all 256 elements L': True
+genus 5: p^*L' in the identity component of ker Nm  iff  <L',L> = 0, all 1024 elements L': True
+genus 6: p^*L' in the identity component of ker Nm  iff  <L',L> = 0, all 4096 elements L': True
+ALL RIGHT

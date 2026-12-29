@@ -1,0 +1,9 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls, hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+kap0 = [1.873960616501467360448267774018469, 1.873960616501467360448267774070534]
+bounds from the Fourier modes: E1 >= kap0/4 = 0.46849, E2 >= kap0 = 1.87396
+M 34 del 0.1  ||m^2|| <= 7.3244, radius 1.5e-12
+  orbits 203  ||A|| 1.652  Y 5.17e-11  Z finite 3.25e-03  Z tail 0.038  Z2 1.95  radius 5.38e-11
+  E = 0.894259425448 +- 1.6e-11   lam in [0.56970062420829, 0.56970062422346]   kappa in [0.3545509363124, 0.3545509363352]   ||v|| <= 4.1391
+M 40 del 0.3  ||m^2|| <= 11.6992, radius 1.2e-09
+  orbits 203  ||A|| 1.661  Y 1.04e-08  Z finite 3.33e-03  Z tail 0.079  Z2 2.56  radius 1.13e-08
+  E = 0.894259425448 +- 2.8e-09   lam in [0.56970062291387, 0.56970062551789]   kappa in [0.3545509343708, 0.3545509382768]   ||v|| <= 5.4793

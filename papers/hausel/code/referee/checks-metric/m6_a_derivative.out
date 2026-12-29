@@ -1,0 +1,5 @@
+sigma = 3e+01 (inversion error 1e-13): text barrier sigma^2*Delta log(1+|u'|^2): min over r<1/(2L) 5.1e-04 (at r = 1e-04), min beyond 9.77e-02 ; psi_2: min Delta for r<1/(2L) 9.87, max|Delta| beyond 88.4
+sigma = 1e+02 (inversion error 1e-13): text barrier sigma^2*Delta log(1+|u'|^2): min over r<1/(2L) 5.1e-04 (at r = 1e-04), min beyond 7.95e-02 ; psi_2: min Delta for r<1/(2L) 10.83, max|Delta| beyond 99.7
+sigma = 1e+03 (inversion error 1e-13): text barrier sigma^2*Delta log(1+|u'|^2): min over r<1/(2L) 5.1e-04 (at r = 1e-04), min beyond 5.83e-02 ; psi_2: min Delta for r<1/(2L) 11.97, max|Delta| beyond 112.2
+sigma = 1e+05 (inversion error 1e-13): text barrier sigma^2*Delta log(1+|u'|^2): min over r<1/(2L) 5.1e-04 (at r = 1e-04), min beyond 3.90e-02 ; psi_2: min Delta for r<1/(2L) 13.11, max|Delta| beyond 124.2
+the text barrier alone tends to 0 like r at the centres; (log sigma)^C sigma^2 log(1+|u'|^2)+psi_2 has Laplacian >= c in the whole disc and size <= sigma^C.

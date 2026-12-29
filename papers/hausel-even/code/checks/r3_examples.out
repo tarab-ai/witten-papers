@@ -1,0 +1,16 @@
+Taub-NUT, s =  1e+01: |alpha| on the shell 5.073e-01, least |beta| 4.830e+01, |beta|/(s|alpha|) = 9.522e+00
+Taub-NUT, s =  1e+02: |alpha| on the shell 1.840e-01, least |beta| 1.528e+03, |beta|/(s|alpha|) = 8.303e+01
+Taub-NUT, s =  1e+03: |alpha| on the shell 5.906e-02, least |beta| 4.830e+04, |beta|/(s|alpha|) = 8.179e+02
+Taub-NUT, s =  1e+04: |alpha| on the shell 1.871e-02, least |beta| 1.528e+06, |beta|/(s|alpha|) = 8.166e+03
+Taub-NUT, s =  1e+05: |alpha| on the shell 5.916e-03, least |beta| 4.830e+07, |beta|/(s|alpha|) = 8.165e+04
+   the loss grows like s^1.000: (P) fails, as it must
+C x E: generators on the shell {s<r<2s}, |form|^2 integrated:
+   1             l = 0, i = 0: 3*s**2/2, exponent N+i-l = 1 right: True
+   dtheta        l = 1, i = 0: log(2), exponent N+i-l = 0 right: True
+   dx            l = 1, i = 1: 3*s**2/2, exponent N+i-l = 1 right: True
+   dtheta dx     l = 2, i = 1: log(2), exponent N+i-l = 0 right: True
+   dx dy         l = 2, i = 2: 3*s**2/2, exponent N+i-l = 1 right: True
+   dtheta dx dy  l = 3, i = 2: log(2), exponent N+i-l = 0 right: True
+resolved orbifold: intersection form of the fibre over 0 has rank 4 (of 5): im(H^2_c -> H^2) has dimension 4, (T) fails, 4 harmonic forms
+Lemma 2 (b), harmonic parts, m = 1,3,5,7: limits [0, 0, 0, 0]
+ALL AS EXPECTED

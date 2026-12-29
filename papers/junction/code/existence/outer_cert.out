@@ -1,0 +1,18 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# SUPERSEDED: output of the program before the repairs E1, E2 of referee/report4.md (no proof by itself). The outputs of the repaired certificate, same parameters, margins equal or larger,
+# are ../referee/checks4/recert_outer.out (comparison: ../referee/checks4/compare.out).
+# (Output of outer_cert.py, unrepaired; usage: 6 112 34 82 k c c0 0 d1 d2): at eps0 = eps(6), on the slice, in the class:  q >= k kin + c <G w,w> + c0 |w_perp|^2 + d1 x0^2 m^2|w|^2 + d2 x0^2|w_perp|^2 , one constant at a time.
+# The lines "float checks" are not used.
+T2 6.0000 eps0 0.030955  M 112 K1 34 K2 82  radii S 1.2e-06 Y 4.0e-06 mWW 2.4e-07 G 2.5e-07  3s
+float checks: S + S^T 1.2e-14, G# eigenvalue min 0.00222, m^2+eps^2 b min 0.00222
+class -1 k 0.060 c 0.000 c0 0.000 ca 0.000 d1 0.00 d2 0.00 : certified margin 0.0155 (tail 0.93 11 43 6.7e+02 0.011 0.0066)  318s
+class 1 k 0.000 c 0.380 c0 0.000 ca 0.000 d1 0.00 d2 0.00 : certified margin 0.0214 (tail 0.99 11 46 7.1e+02 0.011 0.0071)  315s
+class -1 k 0.000 c 0.380 c0 0.000 ca 0.000 d1 0.00 d2 0.00 : certified margin 0.0183 (tail 0.99 11 45 7.1e+02 0.011 0.0071)  641s
+class 1 k 0.000 c 0.000 c0 0.450 ca 0.000 d1 0.00 d2 0.00 : certified margin 0.0179 (tail 0.99 11 45 7.1e+02 0.011 0.0071)  321s
+class -1 k 0.000 c 0.000 c0 0.450 ca 0.000 d1 0.00 d2 0.00 : certified margin 0.0154 (tail 0.99 11 45 7.1e+02 0.011 0.0071)  643s
+class 1 k 0.000 c 0.000 c0 0.000 ca 0.000 d1 0.00 d2 50.00 : certified margin 0.0935 (tail 0.99 11 1e+02 6.5e+02 0.012 0.024)  341s
+class -1 k 0.000 c 0.000 c0 0.000 ca 0.000 d1 0.00 d2 50.00 : certified margin 0.0882 (tail 0.99 11 1e+02 6.6e+02 0.012 0.024)  660s
+class 1 k 0.000 c 0.000 c0 0.000 ca 0.000 d1 1000.00 d2 0.00 : certified margin 0.0732 (tail 0.99 11 46 7.1e+02 0.034 0.007)  322s
+class -1 k 0.000 c 0.000 c0 0.000 ca 0.000 d1 1000.00 d2 0.00 : certified margin 0.0675 (tail 0.99 11 45 7.1e+02 0.034 0.007)  647s
+class 1 k 0.500 c 0.000 c0 0.000 ca 0.000 d1 0.00 d2 0.00 : certified margin 0.0689 (tail 0.49 5.7 23 3.5e+02 0.0056 0.0035)  331s

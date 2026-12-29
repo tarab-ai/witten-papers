@@ -1,0 +1,12 @@
+# Context (true and complete): mathematics, calibrated geometry (Cayley four-folds in flat eight-space, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+1. ratio second-order term / (|.|^2+|.|^2): min 0.499994 max 0.499999
+2. h -> +1 h: |phi_N - phi_0| = 2.0e+00, |phi_N + phi_0| = 2.0e+00
+2. h -> -1 h: |phi_N - phi_0| = 2.0e+00, |phi_N + phi_0| = 4.4e-16
+3. wall, residual of (1.2): 4.0e-11;  Q e^h at the bottom, y>0: (-0.5-0.866j), y<0: (-0.5+0.866j); P e^-h at the top (1+0j)
+4. psi: residual of d_h P = -(d_x - i d_y)Q, d_h Q = (d_x + i d_y)P: 3.1e-09
+   ray (1-0j) : turns of (P,Q) for one positive turn in (h,y), y to the left of the ray: [0.3333, 0.3333]
+   ray (-0.5+0.866j) : turns of (P,Q) for one positive turn in (h,y), y to the left of the ray: [0.3333, 0.3333]
+   ray (-0.5-0.866j) : turns of (P,Q) for one positive turn in (h,y), y to the left of the ray: [0.3333, 0.3333]
+   over the pole h = +1: v = (3.544881-0j), w = -0j
+   over the pole h = -1: v = 0j, w = (3.544881+0j)

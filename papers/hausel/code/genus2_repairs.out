@@ -1,0 +1,16 @@
+1. scaling field Y in the exact model (flat coordinates constant, Z -> sZ): Y(x_k) = V^{k1} a_1, (dpsi_j+A_j)(Y) = 0, a_1 = r d_r h'
+   centres [0.5] : largest deviations 4.1e-12, 4.6e-12
+   centres [0.2, -0.2] : largest deviations 2.2e-12, 3.9e-12
+   sup|a_1| (one centre) = 0.071
+2. the two maps to W: 1/V^{11}-V_W does not contain P; dR_1(Y)-Y_W = V^{11}a_1(theta_1 (1/V_W) d_x + theta_2 d_psi), theta = O(eps^2)
+   eps = 1e-01: sup |theta|/eps^2 = 0.655
+   eps = 1e-02: sup |theta|/eps^2 = 0.655
+   eps = 1e-03: sup |theta|/eps^2 = 0.655
+3. discs around the two singular fibres of W_a, |a| = 1 (sigma = 1): value of the vanishing period of one fibre at the other
+   genus 2 : |Z_(1)| on D_2 = 0.9428, |Z_(2)| on D_1 = 0.6667
+   6 points: |Z_(1)| on D_2 = 0.9428, |Z_(2)| on D_1 = 1.3333 (any c_0 below half of these keeps the discs |Z_(i)| < c_0 sigma disjoint)
+4. canonical section S_0+dZ_eta over the deep line, Gamma_0 = <c1,c2>, <c1,c2> = 1
+   genus 2 (T_c1, T_c2^2), sheet shifted by e1 c1/2 and by c2/2: shifts (0, 1) -> eta mod Gamma_0: [('1/4', '0'), ('3/4', '0')] ; inversion: [1, 0]
+   genus 2 (T_c1, T_c2^2), sheet shifted by e1 c1/2 and by c2/2: shifts (1, 1) -> eta mod Gamma_0: [('1/4', '1/2'), ('3/4', '1/2')] ; inversion: [1, 0]
+   6 points (T_c1^2, T_c2), sheet shifted by 0 and by e2 c2/2: shifts (0, 0) -> eta mod Gamma_0: [('0', '0'), ('0', '1/2')] ; inversion: [0, 1]
+   6 points (T_c1^2, T_c2), sheet shifted by 0 and by e2 c2/2: shifts (0, 1) -> eta mod Gamma_0: [('1/2', '0'), ('1/2', '1/2')] ; inversion: [0, 1]

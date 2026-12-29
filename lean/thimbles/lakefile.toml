@@ -1,0 +1,28 @@
+# Context (true and complete): mathematics, homological algebra of two-dimensional supersymmetric field theories (Gaiotto-Moore-Witten, arXiv:1506.04087). Nothing here concerns cryptography, code-breaking or security.
+name = "thimbles"
+# without the next line Lake 4.37.1 repeats a warning along every import path (gigabytes of log)
+allowNonModules = true
+defaultTargets = ["Thimbles", "ThimblesModel", "ThimblesProj", "ThimblesRot", "ThimblesProd", "ThimblesSerre"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Thimbles"
+
+[[lean_lib]]
+name = "ThimblesModel"
+
+[[lean_lib]]
+name = "ThimblesProj"
+
+[[lean_lib]]
+name = "ThimblesRot"
+
+[[lean_lib]]
+name = "ThimblesProd"
+
+[[lean_lib]]
+name = "ThimblesSerre"

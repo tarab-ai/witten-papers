@@ -1,0 +1,5 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# nk.py const_mid_0_400.npz outer_nk.npz opt  (combination of rigorous constants; the parameters are a choice)
+tau_c 0.00219 t_b -2.41 mu0 0.275 tau_t 0.00232 alpha 1.923
+delta_0 0.275 ; delta_1 0.303 = 0.010 + 0.095 + 0.161 + 0.037 ; zeta 0.002 ; B 2.653e+07 = 1.29e+07 + 1.36e+07 + 6.43e+03 ; C 3.64e+12 ; Lemma 7.1: 0.045 < 1; admissible eta 1.641e-09

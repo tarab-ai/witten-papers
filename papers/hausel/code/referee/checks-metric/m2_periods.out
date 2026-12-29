@@ -1,0 +1,16 @@
+1. (1.1): d_{Z_2}Z_g, eps d_a Z_g, d_u Z_g at (a,u) fixed; differences to the largest T, divided by eps^2 (first two), value/eps (third)
+  eps = 0.03626 :  |dZ2-part|/eps^2 ['1.065', '1.461', '1.519']  |a-part|/eps^2 ['2.524', '1.809', '1.383']  |u-part|/eps ['4.352', '2.975', '1.206']
+  eps = 0.01684 :  |dZ2-part|/eps^2 ['1.065', '1.461', '1.519']  |a-part|/eps^2 ['2.521', '1.805', '1.378']  |u-part|/eps ['4.352', '2.974', '1.206']
+  eps = 0.007817 :  |dZ2-part|/eps^2 ['1.064', '1.46', '1.518']  |a-part|/eps^2 ['2.52', '1.803', '1.377']  |u-part|/eps ['4.352', '2.974', '1.206']
+  eps = 0.003629 :  |dZ2-part|/eps^2 ['1.062', '1.458', '1.515']  |a-part|/eps^2 ['2.516', '1.8', '1.374']  |u-part|/eps ['4.352', '2.974', '1.206']
+2. tau of M in (Z_1;Z_2,Z_3) against tau of W_a (Lemma 3.2)
+  eps = 0.03626 : symmetry defect 7.6e-29 ; |tau_11-tau(W_a)|/eps^2 = 0.45282 ; |tau_12|/eps, |tau_13|/eps = 0.62051, 0.53588 ; |tau_jk - limit|/eps (jk>1) = 0.01322
+  eps = 0.01684 : symmetry defect 6.0e-30 ; |tau_11-tau(W_a)|/eps^2 = 0.45252 ; |tau_12|/eps, |tau_13|/eps = 0.62051, 0.53563 ; |tau_jk - limit|/eps (jk>1) = 0.006139
+  eps = 0.007817 : symmetry defect 2.0e-30 ; |tau_11-tau(W_a)|/eps^2 = 0.45245 ; |tau_12|/eps, |tau_13|/eps = 0.62051, 0.53557 ; |tau_jk - limit|/eps (jk>1) = 0.002849
+  eps = 0.003629 : symmetry defect 1.9e-30 ; |tau_11-tau(W_a)|/eps^2 = 0.45244 ; |tau_12|/eps, |tau_13|/eps = 0.62051, 0.53556 ; |tau_jk - limit|/eps (jk>1) = 0.00132
+   eigenvalues of Im tau of the block Gamma_1 at eps=0: ['0.46984', '1.9718']
+3. local family at a=0: Im(d_uZ_1 conj d_uZ_2)|u|^(1/2) (this is the du dubar coefficient of h_*(omega^2)):
+   |u| = 1e-1   value 21.7412   times |u|^(1/2): 6.8751858
+   |u| = 1e-4   value 687.519   times |u|^(1/2): 6.8751858
+   |u| = 1e-8   value 68751.9   times |u|^(1/2): 6.8751858
+4. |d_aZ_1 d_uZ_2-d_aZ_2 d_uZ_1| for the 6-point family x(x^2+ax+u): ['6.28318530718', '6.28318530718', '6.28318530718']

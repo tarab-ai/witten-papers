@@ -1,0 +1,39 @@
+--- case 1 of 9 (0.1 s)
+genus 2: stalk of IC of W at 0: q**2 + 1, duality True, largest degree 2*2 <= 6g-7 = 5: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 17 = 4^g+g-1: True, odd 2 = g: True
+   IP(M_0) = 17*t**6 + 17*t**4 + t**2 + 1
+--- case 2 of 9 (0.2 s)
+genus 3: stalk of IC of W at 0: q**4 + q**2 + 1, duality True, largest degree 2*4 <= 6g-7 = 11: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 66 = 4^g+g-1: True, odd 3 = g: True
+   IP(M_0) = 66*t**12 + 6*t**11 + 396*t**10 + 12*t**9 + 81*t**8 + 6*t**7 + 17*t**6 + 6*t**5 + 2*t**4 + 6*t**3 + t**2 + 1
+--- case 3 of 9 (0.3 s)
+genus 4: stalk of IC of W at 0: q**6 + q**4 + q**2 + 1, duality True, largest degree 2*6 <= 6g-7 = 17: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 259 = 4^g+g-1: True, odd 4 = g: True
+--- case 4 of 9 (0.5 s)
+genus 5: stalk of IC of W at 0: q**8 + q**6 + q**4 + q**2 + 1, duality True, largest degree 2*8 <= 6g-7 = 23: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 1028 = 4^g+g-1: True, odd 5 = g: True
+--- case 5 of 9 (0.8 s)
+genus 6: stalk of IC of W at 0: q**10 + q**8 + q**6 + q**4 + q**2 + 1, duality True, largest degree 2*10 <= 6g-7 = 29: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 4101 = 4^g+g-1: True, odd 6 = g: True
+--- case 6 of 9 (1.4 s)
+genus 7: stalk of IC of W at 0: q**12 + q**10 + q**8 + q**6 + q**4 + q**2 + 1, duality True, largest degree 2*12 <= 6g-7 = 35: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 16390 = 4^g+g-1: True, odd 7 = g: True
+--- case 7 of 9 (2.2 s)
+genus 8: stalk of IC of W at 0: q**14 + q**12 + q**10 + q**8 + q**6 + q**4 + q**2 + 1, duality True, largest degree 2*14 <= 6g-7 = 41: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 65543 = 4^g+g-1: True, odd 8 = g: True
+--- case 8 of 9 (3.3 s)
+genus 9: stalk of IC of W at 0: q**16 + q**14 + q**12 + q**10 + q**8 + q**6 + q**4 + q**2 + 1, duality True, largest degree 2*16 <= 6g-7 = 47: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 262152 = 4^g+g-1: True, odd 9 = g: True
+--- case 9 of 9 (4.6 s)
+genus 10: stalk of IC of W at 0: q**18 + q**16 + q**14 + q**12 + q**10 + q**8 + q**6 + q**4 + q**2 + 1, duality True, largest degree 2*18 <= 6g-7 = 53: True
+   odd degree: nilpotent cone gives Hitchin's P(M_1): True;  even degree: IP(M_0) from the strata = Mauri's formula: True
+   IP(M_0) - P(M_1) + S_O - S_L = v t^(6g-6) with v = 0, no other term: True;  components (coefficient of t^(6g-6)): even 1048585 = 4^g+g-1: True, odd 10 = g: True
+ALL RIGHT, genus 2 to 10

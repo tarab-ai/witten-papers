@@ -1,0 +1,8 @@
+l 0.3333  |A-1| on top 2.2e-16  |B-e^{i pi l}| at bottom 2.5e-16  far: |A-1| 2.8e-03 |B-..| 2.8e-03  min u/|p|^2 0.255   against solver a=1000: 2.3e-03
+l 0.2500  |A-1| on top 4.4e-16  |B-e^{i pi l}| at bottom 3.1e-16  far: |A-1| 2.3e-03 |B-..| 2.3e-03  min u/|p|^2 0.358   against solver a=1000: 1.8e-03
+l 0.1000  |A-1| on top 3.4e-16  |B-e^{i pi l}| at bottom 2.8e-16  far: |A-1| 1.1e-03 |B-..| 1.1e-03  min u/|p|^2 0.477   against solver a=1000: 1.9e-03
+l 0.4000  |A-1| on top 2.3e-16  |B-e^{i pi l}| at bottom 2.0e-16  far: |A-1| 3.0e-03 |B-..| 3.0e-03  min u/|p|^2 0.158   against solver a=1000: 2.5e-03
+l 0.333 obstruction (one quarter | + R2 | + R1): kappa on e^{-i pi l/2}R: 3904.45 0.0e+00 7808.90 ;  on i e^{-i pi l/2}R: 3612.22 7224.44 -4.5e-13
+l 0.200 obstruction (one quarter | + R2 | + R1): kappa on e^{-i pi l/2}R: -132.20 -9.1e-13 -264.41 ;  on i e^{-i pi l/2}R: -7052.93 -14105.85 0.0e+00
+The last column misses the criterion 1e-3 written before the run. It is the grid error of the solver, first order: l = 1/3, a = 20000, largest difference at five points
+ grid 100x25: 5.2e-03, 200x50: 1.8e-03, 400x100: 7.9e-04 (residual^2 5.0e-05, 1.2e-05, 2.9e-06). At a = 20000 on 200x50 it is the same as at a = 1000.

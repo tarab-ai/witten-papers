@@ -1,0 +1,57 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# RIGOROUS. outer_nk.py .4593 .04 18.55 18.95
+points 12897 e0 0.030955 enclosure radii (with derivatives up to order 3) <= 1.8e-11
+b in [0.000, 3.525]  near the cores (r < 1.2) b >= 2.318; m/r^2 >= 0.3602
+m >= 0.530 at distance >= 1.2 from the cores
+m/r^2 >= 0.3668 for .029 <= r <= .11
+m >= 0.3452 r^2 for r <= 0.03
+near the cores (r <= 0.03): |dd n| <= 1.738 r, |d g_h| <= 0.973 r^2, |dd g_h| <= 2.789 r
+c_om 1.1196
+|Y| >= 0.8669
+ia    36.41   growth 0.000
+ic    7.778   growth 0.000
+ib    1   growth 0.000
+q1    17.51   growth 0.215
+q2    813.1   growth 0.430
+q3    17.25   growth 0.215
+q4    444   growth 0.430
+q5    0.8926   growth 0.000
+q6    0.9689   growth 0.000
+q7    3.103   growth 0.215
+q8    8.347   growth 0.215
+q9    1.792   growth 0.000
+q2t   44.04   growth 0.430
+q4t   152   growth 0.430
+p1    26.92   growth 0.430
+p1d   51.47   growth 0.430
+p1dd  108.8   growth 0.430
+p1t   1.62   growth 0.000
+p1td  1.263   growth 0.430
+p1tdd 3.121   growth 0.430
+p2td  0.6141   growth 0.215
+p2tdd 2.674   growth 0.430
+p2    1.706   growth 0.000
+p2d   12.19   growth 0.215
+p2dd  219.8   growth 0.430
+p2t   0.6851   growth 0.000
+om    23.75   growth 0.430
+wmin  0.04703   growth 0.000
+wg    1   growth 0.430
+wmax  1.486   growth 0.000
+lx    7.719   growth 0.215
+lt    0.4336   growth 0.000
+gp    0   growth 0.000
+nYlo  0.8669   growth 0.000
+ty    2.499   growth 0.000
+tyL   5.285   growth 0.000
+tyt   0.07868   growth 0.000
+tytd  0.06134   growth 0.000
+tytL  0.1516   growth 0.000
+tdL   196.8   growth 0.430
+tdt   0.5497   growth 0.215
+tdLt  2.393   growth 0.430
+cT    1.25   growth 0.000
+D0    0.00451   growth 0.000
+D1    0.00464   growth 0.000
+delta_0 at the outer end <= 0.204

@@ -1,0 +1,4 @@
+# Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). Nothing to do with cryptography, code-breaking or security.
+c(TN) = 3*h**2 + 2*h + 1 ; Euler number of N = 0  p_1 = -2 h^2
+rank of the conditions 4 ; dim H_c^6 = 2 (known 2)
+intersection matrix: [[0, 0], [0, 0]] ; rank 0

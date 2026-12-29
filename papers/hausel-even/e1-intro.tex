@@ -1,0 +1,47 @@
+% Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: square-integrable harmonic forms on moduli spaces of Higgs bundles (Hausel's conjecture, math/9805071), even degree. It has nothing to do with cryptography, code-breaking or security.
+\section{Introduction}\label{s:introE}
+\subsection{The result}\label{ss:setting}
+Let $C$ be a closed Riemann surface of genus $\gamma\ge2$, $\xi$ a holomorphic line bundle on $C$ of degree $d$, and $M$ the moduli space of the polystable Higgs bundles $(E,\vp)$, $E$ of rank $2$ with $\det E=\xi$ and $\vp\in H^0(C,\End_0E\ot K_C)$. For odd $d$ $M$ is a complete hyperk\"ahler manifold, and by Theorem \I{t:main} of paper I \cite{I} every $L^2$ harmonic form on it is $0$. This was conjectured by Hausel \cite[p.\ 1013]{Ha}. In this paper $d$ is \emph{even}. Tensoring $E$ with a line bundle changes $d$ by an even number, so we take $\xi=\cO$, $d=0$; except in Section \ref{s:compare} $M$ denotes this space.
+
+By Hitchin \cite{Hi87} the polystable pairs are the solutions of the self-duality equations \Ieq{e:Hitchin} modulo unitary gauge transformations. $M$ is an irreducible complex space of dimension $2N=6\gamma-6$. It is in general singular, and its singular points lie in the set $S$ of the reducible solutions, that is of the pairs $\Lb\oplus\Lb^{-1}$, $\vp=\omega\bh$, $\bh=\mathrm{diag}(1,-1)$, $\deg\Lb=0$, $\omega\in H^0(C,K_C)$. We write $M^\reg=M\setminus S$ for the set of the stable pairs, a hyperk\"ahler manifold with the $L^2$ metric $g$, which is not complete. $S_0\subset S$ is the set of the $2^{2\gamma}$ points with $\Lb^2=\cO$, $\omega=0$.
+\begin{thm}\label{t:main} Let the degree be even, $\gamma\ge2$. If an $L^2$ form $\alpha$ on $(M^\reg,g)$ satisfies $d\alpha=0$ and $d^*\alpha=0$, then $\alpha=0$.\end{thm}
+All degrees of forms are meant. The equations are meant in the sense of distributions on $M^\reg$, so that $\alpha$ is smooth there, and nothing is assumed on the behaviour of $\alpha$ near $S$ and at infinity besides $\int_{M^\reg}|\alpha|^2<\infty$. Let $\cA(M)$ be the complex of the $L^2$ forms on $M^\reg$ whose weak differential is in $L^2$.
+\begin{cor}\label{c:reduced} The reduced $L^2$ cohomology of $M^\reg$ is $0$: every weakly closed $L^2$ form is the limit in $L^2$ of forms $d\zeta_j$, $\zeta_j\in\cA(M)$.\end{cor}
+Together with paper I this answers the question for closed and coclosed $L^2$ forms, for rank $2$ and determinants of every degree. In odd degree the metric is complete, and every $L^2$ form in the kernel of $dd^*+d^*d$ is closed and coclosed. On $M^\reg$, which is not complete, this argument is not available, and we do not decide whether it is so (Section \ref{ss:remarks}).
+
+\subsection{What was known}\label{ss:knownE}
+Hausel stated the conjecture for the smooth moduli spaces, that is for coprime rank and degree; for the history and for results on the metric at infinity see \I{ss:known}. In even degree Mauri and Migliorini \cite[Theorems 1.4, 1.7]{MM} proved for $GL_2$ that the direct image of the intersection complex under Hitchin's map has no summand with a proper support, in contrast to the odd degree. Proposition \ref{p:supports} is the corresponding statement for a fixed determinant over $\{\omega^2\}$; it can be derived from their theorem, and we give another proof. The analogue of Hausel's theorem, that $\IH_\cpt^*(M)\to\IH^*(M)$ is $0$, is stated by Mauri and Migliorini \cite[Corollary 3.11, Remark 3.12]{MM}. The Betti numbers of $\IH^*(M)$ were computed by Felisetti \cite{Fe} for $\gamma=2$ and by Mauri \cite{Ma} for all $\gamma$. We searched arXiv on 28 December 2026 and found no paper on the $L^2$ cohomology of $M^\reg$ in even degree. As in odd degree such a theorem does not decide whether there are $L^2$ harmonic forms, because this depends on the metric at infinity; here it depends on the metric near $S$ as well.
+
+\subsection{Plan}\label{ss:planE}
+The proof follows paper I. We describe what is different.
+
+\emph{1. At $S$ nothing has to be done by hand.} Near $S$ the metric is equivalent to a product of a ball and a cone over a compact link of odd dimension (Section \ref{s:forms}; at $S_0$ the link is itself singular). For such cones the $L^2$ forms with $L^2$ differential satisfy Stokes' theorem without a boundary condition, and they represent the intersection complex $\IC_M$. So the complexes $\cA(\cdot)$ replace the $L^2$ forms of paper I, and $\IH$ replaces $H$. In Sections \ref{s:shells} and \ref{s:end} forms are multiplied only by functions which are continuous on $M$, smooth on $M^\reg$ and have a bounded differential there; no cut-off function near $S$ occurs in these estimates.
+
+\emph{2. The small eigenvalue.} The lower bound $c(\log t)^{-2}$ for the linearized operator (Theorem \I{t:gap}) is false near $S$: one eigenvalue tends to $0$ like $|v_1|^2$, where $v_1$ is the coordinate transversal to $S$. It is the only one. We separate it and get a chart near $S$ whose size is a power of $(\log t)^{-1}$ (Section \ref{s:chart}). The transplantation of solutions from one curve to another (Theorem \I{t:trans}) still works, because the error along the corresponding eigensection is quadratic in the off-diagonal parts and these decay exponentially outside the clusters (Section \ref{s:trans}).
+
+\emph{3. The topology is simpler, not more difficult, over $Q_\cO=\{\omega^2\}$.} In odd degree the direct image $Rh_*\Q$ has a summand supported on $Q_\cO$, and in paper I the forms $G$ and $\vartheta_j$ are constructed for the classes which belong to it. In even degree $\Q$ is replaced by $\IC_M$, and the summand is absent; for $GL_2$ this is the theorem of Mauri and Migliorini. Here we compare the fibres of the two spaces over the same $q=\omega^2$: the difference of their weight polynomials is exactly the contribution of this summand, for every $q\in Q_\cO\setminus0$. So \emph{$Rh_*\IC_M$ has no summand on $Q_\cO$}, and the space $\cK$ of the classes in question is $0$ at all points where $M$ is singular (Section \ref{s:compare}). Outside $Q_\cO$ the two moduli spaces are locally isomorphic as complex spaces over the base. So the part of paper I which constructs $G$ and $\vartheta_j$ is needed only where there are no singular points.
+
+\emph{4. Unit cores} (Section \ref{s:unit}). In paper I finitely many sets are enough because of theorems on definable sets. They are true for arbitrary definable sets, with the singular set as a definable subset. What is needed is an embedding of $M$ in a Euclidean space which is definable and in which the metric induced on $M^\reg$ is equivalent to $g$. The complex coordinates near $S$ are not of this kind; the coordinates $|A|^{-1/2}A$, $A$ the matrix of the invariants $z_jw_k$, are.
+
+\emph{5. The end of the proof} (Section \ref{s:end}) uses neither Hitchin's theorem \cite[Theorem 4]{Hi00} on the degree and the type of $L^2$ harmonic forms, which was proved for complete manifolds, nor the completeness of $M$.
+
+\subsection{How paper I is used}\label{ss:howI}
+Paper I is \cite{I}; its sections, statements and formulas are quoted with the prefix I, for example Theorem \I{t:ind}, \Ieq{e:Hitchin}. Its notation is used throughout. The table shows for each section of paper I what has to be said in even degree.
+{\small
+\begin{longtable}{@{}p{.36\textwidth}p{.58\textwidth}@{}}
+paper I & even degree\\\hline\endhead
+Section \I{ss:const}: order of the constants & no change; inside Sections \ref{s:chart}, \ref{s:trans}, \ref{s:unit} one chooses first $K_2$ and $C_2$, then $C_1$, then $\varpi$, then $t_0$\\
+Sections \I{s:scale}, \I{s:base}: scale $1$, moment map, lower bound by the base & the degree does not occur; the statements hold for all solutions, those on tangent vectors on $M^\reg$\\
+Section \I{ss:conv}: completeness of $g$ & not true for $M^\reg$; it is replaced by Section \ref{s:forms}\\
+Section \I{s:sf}: regular part & no change; there are no singular points over $q$ with simple zeros\\
+Section \I{s:slices}: slices, components, $\cK$, the family & Sections \ref{s:top}, \ref{s:compare}\\
+Sections \I{s:setting}, \I{s:towers}: the base & no change\\
+Section \I{s:topo}: topology near multiple zeros & Section \ref{ss:SS}\\
+Section \I{s:green}: Green's operator & Section \ref{s:chart}\\
+Section \I{s:trans}: transplantation & Section \ref{s:trans}\\
+Section \I{s:core}: unit cores & Section \ref{s:unit}\\
+Sections \I{s:vartheta}, \I{s:q}, \I{s:deep}: the forms $\vartheta_j$, $G$ & only for $x\in Q_\cL$, $\cL\ne\cO$, where there are no singular points: Section \ref{ss:indS}\\
+Sections \I{s:pairs} to \I{s:ind}: the induction & Sections \ref{s:split}, \ref{s:shells}\\
+Section \I{s:end}: end & Sections \ref{ss:shellsS}, \ref{s:end}
+\end{longtable}}
+\noindent \emph{Conventions.} As in paper I $c>0$ and $C$ are constants which depend on $C$ (the curve), $\gamma$ and the quantities named, and may change from line to line; $N=3\gamma-3$; $h(E,\vp)=-\det\vp$; $t^2=\int|q|$. All forms are complex valued. The constants $C_1$, $C_2$ in Section \ref{s:chart} are exponents of $\log t$ and not the constants of the same name in \I{ss:const}; $l$ is a Chern class in Sections \ref{s:top} and \ref{s:split} and the degree of a form in Section \ref{s:end}. $\IH$ is intersection cohomology with the middle perversity and complex coefficients, and $\IC_M$ is normalized such that it is $\C$ in degree $0$ on $M^\reg$.

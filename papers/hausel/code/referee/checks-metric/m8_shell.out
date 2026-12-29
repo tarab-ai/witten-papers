@@ -1,0 +1,5 @@
+semi-flat determinant: 1.0000000000 .. 1.0000000001 (must be 1); exact model: max deviation from 1: 7.2e-11
+glued form: least determinant 0.953, max|f| = 0.049, int |f| w_gl^2 = 1.362e-02, int f w_gl^2 = -5.0e-13
+|Z| = 0.12: e(v) = 3.6485e-04; E(chi v)-(chi-chi^2)e(v) at chi = .3,.7,1: ['7e-20', '3e-19', '4e-19']
+|Z| = 0.25: e(v) = 4.0260e-05; E(chi v)-(chi-chi^2)e(v) at chi = .3,.7,1: ['2e-20', '4e-20', '2e-19']
+|Z| = 0.40: e(v) = 4.2222e-06; E(chi v)-(chi-chi^2)e(v) at chi = .3,.7,1: ['2e-20', '4e-20', '4e-20']

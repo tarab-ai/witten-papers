@@ -1,0 +1,5 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# RIGOROUS. outer_ct.py
+sup |psi| <= 3.5773 ; g_h = sum eps^(j-2) f_j (j even), g_v = sum eps^(j-3) f_j (j odd):  |d g_h| <= 2.346  |dd g_h| <= 6.562  |d g_v| <= 7.417
+tau_0 <= 0.03154  tau_1 <= 0.03518  tau_2 <= 0.00014   (all increase with eps)   c_T <= 1.1753

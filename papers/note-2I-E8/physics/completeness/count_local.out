@@ -1,0 +1,5 @@
+homomorphisms with finite centraliser into each simply connected group (number, excess dimension):
+   A1: 2, A2: 2, A3: 2, A4: 1, A5: 1, A6: 0 (excess 2), A7: 0 (excess 2), D4: 4, D5: 2, D6: 3, D7: 0 (excess 2), E6: 2, E7: 2, E8: 1
+states 1371  classes 139
+same number as count.py for every Levi type: True []
+TOTAL 139

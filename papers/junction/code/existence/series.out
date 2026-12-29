@@ -1,0 +1,11 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# FLOATING POINT CONSTRUCTION. series.py 7 36 0
+slope of the frame 0.409, unknowns 520, points 832
+order 2,3: rate -0.2909  |rhs| 4.39e+00  residual max 2.8e-14  cond 7.6e+00  identity 9.4e-16 | sup h 0.302 sup psi 0.966 | coefficients beyond 10,20,30,40: 3e-06 3e-10 2e-14 3e-16 | new K_3 3.8e-13 K_4 8.8e-13
+order 4,5: rate -1.1515  |rhs| 8.70e+00  residual max 1.2e-12  cond 7.6e+00  identity 5.1e-13 | sup h 0.303 sup psi 1.236 | coefficients beyond 10,20,30,40: 2e-05 2e-09 3e-13 4e-16 | new K_5 1.0e-12 K_6 1.3e-12
+order 6,7: rate -2.0121  |rhs| 2.78e+01  residual max 8.6e-12  cond 1.0e+01  identity 1.8e-12 | sup h 0.845 sup psi 3.887 | coefficients beyond 10,20,30,40: 7e-04 2e-08 3e-12 6e-16 | new K_7 7.1e-12 K_8 7.8e-12
+order 8,9: rate -2.8727  |rhs| 1.22e+02  residual max 1.3e-10  cond 2.2e+01  identity 1.1e-11 | sup h 4.236 sup psi 17.462 | coefficients beyond 10,20,30,40: 1e-02 3e-07 2e-11 3e-15 | new K_9 1.1e-10 K_10 1.6e-10
+order 10,11: rate -3.7333  |rhs| 6.99e+02  residual max 1.3e-09  cond 2.5e+01  identity 1.0e-10 | sup h 31.390 sup psi 113.204 | coefficients beyond 10,20,30,40: 2e-01 1e-05 2e-10 2e-14 | new K_11 1.0e-09 K_12 7.3e-10
+order 12,13: rate -4.5939  |rhs| 5.37e+03  residual max 6.4e-08  cond 1.9e+02  identity 1.2e-09 | sup h 384.725 sup psi 1129.363 | coefficients beyond 10,20,30,40: 3e+00 6e-04 2e-08 3e-13 | new K_13 4.9e-08 K_14 3.5e-08
+order 14,15: rate -5.4545  |rhs| 6.40e+04  residual max 4.4e-06  cond 2.5e+02  identity 5.4e-08 | sup h 5107.173 sup psi 26334.500 | coefficients beyond 10,20,30,40: 4e+01 2e-02 1e-06 1e-11 | new K_15 3.2e-06 K_16 2.9e-06

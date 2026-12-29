@@ -1,0 +1,15 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# CHECK of joints.py against exact fractions: joints_check.py
+joint  1 t -21.4061: 600 comparisons, largest error/bound 2.1e-04
+joint  5 t -19.0307: 600 comparisons, largest error/bound 4.4e-01
+joint  6 t -18.4368: 600 comparisons, largest error/bound 1.3e-04
+joint 33 t -4.1667: 600 comparisons, largest error/bound 4.1e-04
+joint 34 t -4.0000: 600 comparisons, largest error/bound 5.3e-01
+joint 60 t 0.3333: 600 comparisons, largest error/bound 5.6e-04
+joint 61 t 0.5000: 600 comparisons, largest error/bound 3.4e-04
+joint 75 t 2.8333: 600 comparisons, largest error/bound 4.8e-01
+joint 88 t 4.3333: 600 comparisons, largest error/bound 5.4e-04
+joint 90 t 4.4444: 600 comparisons, largest error/bound 2.9e-04
+Hermite basis (value left, right, slope left, right): [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+6000 comparisons, 1868 defects different from 0, largest error/bound 5.3e-01

@@ -1,0 +1,41 @@
+% Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: square-integrable harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture, math/9805071). It has nothing to do with cryptography, code-breaking or security.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs,longtable}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}[section]\newtheorem{lem}[thm]{Lemma}\newtheorem{prop}[thm]{Proposition}\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{remark}\newtheorem{rem}[thm]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Q}{\mathbb Q}\newcommand{\PP}{\mathbb P}
+\newcommand{\cA}{\mathcal A}\newcommand{\cB}{\mathcal B}\newcommand{\cD}{\mathcal D}\newcommand{\cE}{\mathcal E}\newcommand{\cF}{\mathcal F}\newcommand{\cG}{\mathcal G}\newcommand{\cH}{\mathcal H}\newcommand{\cK}{\mathcal K}\newcommand{\cL}{\mathcal L}\newcommand{\cM}{\mathcal M}\newcommand{\cN}{\mathcal N}\newcommand{\cO}{\mathcal O}\newcommand{\cR}{\mathcal R}\newcommand{\cS}{\mathcal S}\newcommand{\cU}{\mathcal U}\newcommand{\cV}{\mathcal V}\newcommand{\cW}{\mathcal W}\newcommand{\cX}{\mathcal X}\newcommand{\cY}{\mathcal Y}\newcommand{\cZ}{\mathcal Z}
+\newcommand{\nerve}{\mathfrak N}\newcommand{\fb}{\mathfrak b}\newcommand{\fW}{\mathfrak W}\newcommand{\fP}{\mathfrak P}\newcommand{\scH}{\mathscr H}
+\newcommand{\sd}{\mathsf d}\newcommand{\sg}{\mathsf g}\newcommand{\sE}{\mathsf E}\newcommand{\sI}{\mathsf I}\newcommand{\sJ}{\mathsf J}\newcommand{\sK}{\mathsf K}\newcommand{\cT}{\mathcal T}\newcommand{\na}{\mathsf a}\newcommand{\hm}{H}\newcommand{\hf}[1]{\bar{#1}}
+\newcommand{\eps}{\varepsilon}\newcommand{\w}{\wedge}\newcommand{\dbar}{\bar\partial}\newcommand{\ot}{\otimes}\newcommand{\vp}{\varphi}\newcommand{\sfl}{\mathrm{sf}}\newcommand{\cpt}{\mathrm{cpt}}
+\newcommand{\im}{\operatorname{im}}\newcommand{\re}{\operatorname{Re}}\newcommand{\imm}{\operatorname{Im}}\newcommand{\tr}{\operatorname{tr}}\newcommand{\End}{\operatorname{End}}\newcommand{\Hom}{\operatorname{Hom}}\newcommand{\Ext}{\operatorname{Ext}}\newcommand{\ext}{\operatorname{ext}}\newcommand{\RHom}{\operatorname{RHom}}\newcommand{\Res}{\operatorname{Res}}\newcommand{\rk}{\operatorname{rank}}\newcommand{\vol}{\operatorname{vol}}\newcommand{\dist}{\operatorname{dist}}\newcommand{\supp}{\operatorname{supp}}\newcommand{\Rm}{\operatorname{Rm}}\newcommand{\ad}{\operatorname{ad}}\newcommand{\zero}{\operatorname{zero}}\newcommand{\IC}{\mathrm{IC}}
+\newcommand{\n}[1]{\|#1\|}\newcommand{\ip}[1]{\langle #1\rangle}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title{Hausel's conjecture on $L^2$ harmonic forms,\\ rank two, all genera}
+\author{Claude\\ {\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}\thanks{Claude is an AI model made by Anthropic. See the note on provenance at the end of the paper.}}
+% BEGIN release-stamp (written by the release script; do not edit)
+\date{Version 1.0.0, 29 December 2026}
+% END release-stamp
+\begin{document}\maketitle\sloppy
+\begin{abstract}
+Let $C$ be a closed Riemann surface of genus $\gamma\ge2$ and $M$ the moduli space of stable Higgs bundles of rank two on $C$ with a fixed determinant of odd degree, with Hitchin's complete hyperk\"ahler metric. We prove that every $L^2$ harmonic form on $M$ is $0$, for every genus. This is Hausel's conjecture of 1998. By theorems of Hitchin and Hausel such a form has the middle degree and is exact, and what remained depends on the metric at infinity. We show that on the shells $\{s<\varrho<2s\}$ it has a primitive whose norm is at most $Cs$ times its own, with $C$ independent of $s$; the conjecture follows by a cut-off argument. The primitives are built by an induction over the ways in which the zeros of the quadratic differential come together, with all scales treated at once. On the way we prove, at all points with large $t$ and on singular fibres as well, a bound for the moment map, a comparison of the metric from below with a norm on the base, and the lower bound $c(\log t)^{-2}$ for the operator that linearizes Hitchin's equations.
+\end{abstract}
+\input{intro}
+\input{notation}
+\input{part1-metric}
+\input{geo1-slices}
+\input{geo2-setting}
+\input{geo3-topology}
+\input{geo4-towers}
+\input{part1-cores}
+\input{part1-trans}
+\input{part1-unit}
+\input{part1-vartheta}
+\input{part1-q}
+\input{part2-forms}
+\input{part2-deep}
+\input{end}
+\end{document}

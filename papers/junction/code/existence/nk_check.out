@@ -1,0 +1,25 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# FLOATING POINT CHECKS (not rigorous): nk_check.py, nk_check2.py const_mid_0_400.npz 0 100 150 180 205 221, nk_check3.py
+(1) 2.4e-15
+(2) 3.1e-16 4.9e-16
+(3) 7.1e-16
+(4) quotients to the bounds (must be <= 1): 0.998 0.790
+(5) products, quotient to the bound 6 K_x (must be <= 1): 0.032
+distance of N(t0), F(t0) to the cone frame: 9.0e-03 5.9e-03
+cell 0 t -inf..-22.000 largest quotient 0.986 : ia 0.87 ic 0.95 ib 0.98 om 0.90 p1 0.87 p2 0.74 q9 0.87 q6 0.29 q5 0.19 q1 0.31 q3 0.46 D0 0.30 D1 0.24 wmax 0.99 wmin 0.99 ty 0.97 tyt 0.47 lx 0.97 lt 0.47
+cell 100 t -3.833..-3.750 largest quotient 0.985 : ia 0.88 ic 0.93 ib 0.97 om 0.89 p1 0.86 p2 0.75 q9 0.86 q6 0.56 q5 0.36 q1 0.32 q3 0.47 D0 0.72 D1 0.54 wmax 0.99 wmin 0.99 ty 0.97 tyt 0.93 lx 0.97 lt 0.92
+cell 150 t 0.333..0.417 largest quotient 0.974 : ia 0.84 ic 0.79 ib 0.97 om 0.86 p1 0.75 p2 0.53 q9 0.69 q6 0.68 q5 0.27 q1 0.21 q3 0.29 D0 0.18 D1 0.11 wmax 0.96 wmin 0.97 ty 0.92 tyt 0.90 lx 0.90 lt 0.94
+cell 180 t 2.833..2.917 largest quotient 0.979 : ia 0.89 ic 0.83 ib 0.97 om 0.87 p1 0.85 p2 0.43 q9 0.75 q6 0.78 q5 0.72 q1 0.31 q3 0.30 D0 0.53 D1 0.55 wmax 0.97 wmin 0.98 ty 0.93 tyt 0.93 lx 0.95 lt 0.96
+cell 205 t 4.667..4.750 largest quotient 0.978 : ia 0.87 ic 0.81 ib 0.95 om 0.86 p1 0.85 p2 0.41 q9 0.71 q6 0.75 q5 0.74 q1 0.38 q3 0.36 D0 0.52 D1 0.52 wmax 0.97 wmin 0.98 ty 0.93 tyt 0.93 lx 0.93 lt 0.96
+cell 221 t 5.958..5.979 largest quotient 0.991 : ia 0.91 ic 0.80 ib 0.94 om 0.93 p1 0.91 p2 0.43 q9 0.70 q6 0.90 q5 0.86 q1 0.40 q3 0.37 D0 0.65 D1 0.61 wmax 0.97 wmin 0.99 ty 0.93 tyt 0.95 lx 0.93 lt 0.98
+t 6 largest quotient 0.999 : om 1.00 q1 0.52 q2 0.03 q3 0.74 q4 0.17 q5 0.76 q6 0.99 q7 0.21 q8 0.63 q9 0.91 p1 0.88 p1d 0.03 p1dd 0.03 p1t 0.04 p1td 0.31 p1tdd 0.01 p2 0.93 p2d 0.74 p2dd 0.03 p2t 0.99 p2td 0.98 p2tdd 0.04 q2t 0.02 q4t 0.05 wmax 0.98 lx 0.74 lt 0.99 D0 0.60 D1 0.42 ty 0.82 tyL 0.81 tyt 0.34 tytd 0.34 tytL 0.34 tdL 0.03 tdt 0.97 tdLt 0.04 wmin 1.00 nYlo 0.87
+     nu, nu' : 0.971 0.483
+t 8 largest quotient 0.999 : om 1.00 q1 0.52 q2 0.01 q3 0.74 q4 0.17 q5 0.76 q6 0.99 q7 0.13 q8 0.59 q9 0.91 p1 0.88 p1d 0.01 p1dd 0.01 p1t 0.03 p1td 0.13 p1tdd 0.00 p2 0.93 p2d 0.74 p2dd 0.01 p2t 0.99 p2td 0.63 p2tdd 0.01 q2t 0.00 q4t 0.03 wmax 0.98 lx 0.74 lt 0.99 D0 0.12 D1 0.08 ty 0.83 tyL 0.81 tyt 0.14 tytd 0.14 tytL 0.14 tdL 0.01 tdt 0.63 tdLt 0.01 wmin 1.00 nYlo 0.87
+     nu, nu' : 0.987 0.493
+t 12 largest quotient 0.999 : om 1.00 q1 0.52 q2 0.00 q3 0.75 q4 0.17 q5 0.76 q6 0.99 q7 0.05 q8 0.56 q9 0.91 p1 0.88 p1d 0.00 p1dd 0.00 p1t 0.01 p1td 0.02 p1tdd 0.00 p2 0.93 p2d 0.75 p2dd 0.00 p2t 0.99 p2td 0.27 p2tdd 0.00 q2t 0.00 q4t 0.01 wmax 0.98 lx 0.74 lt 0.99 D0 0.00 D1 0.00 ty 0.83 tyL 0.81 tyt 0.03 tytd 0.03 tytL 0.03 tdL 0.00 tdt 0.27 tdLt 0.00 wmin 1.00 nYlo 0.87
+     nu, nu' : 0.998 0.498
+t 20 largest quotient 0.999 : om 1.00 q1 0.52 q2 0.00 q3 0.75 q4 0.17 q5 0.76 q6 0.99 q7 0.01 q8 0.54 q9 0.91 p1 0.88 p1d 0.00 p1dd 0.00 p1t 0.00 p1td 0.00 p1tdd 0.00 p2 0.93 p2d 0.75 p2dd 0.00 p2t 0.99 p2td 0.05 p2tdd 0.00 q2t 0.00 q4t 0.00 wmax 0.98 lx 0.74 lt 0.99 D0 0.00 D1 0.00 ty 0.83 tyL 0.81 tyt 0.00 tytd 0.00 tytL 0.00 tdL 0.00 tdt 0.05 tdLt 0.00 wmin 1.00 nYlo 0.87
+     nu, nu' : 1.000 0.499
+t 40 largest quotient 0.999 : om 1.00 q1 0.52 q2 0.00 q3 0.75 q4 0.17 q5 0.76 q6 0.99 q7 0.00 q8 0.53 q9 0.91 p1 0.88 p1d 0.00 p1dd 0.00 p1t 0.00 p1td 0.00 p1tdd 0.00 p2 0.93 p2d 0.75 p2dd 0.00 p2t 0.99 p2td 0.00 p2tdd 0.00 q2t 0.00 q4t 0.00 wmax 0.98 lx 0.74 lt 0.99 D0 0.00 D1 0.00 ty 0.83 tyL 0.81 tyt 0.00 tytd 0.00 tytL 0.00 tdL 0.00 tdt 0.00 tdLt 0.00 wmin 1.00 nYlo 0.87
+     nu, nu' : 1.000 0.499

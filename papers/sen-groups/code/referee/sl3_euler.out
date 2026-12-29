@@ -1,0 +1,24 @@
+Part 1: number of based maps / (Q(Q-1)), and its value at Q=1
+  m=(1, 0): 1   chi_c = 1   [values Q=2,3: 2, 6]
+  m=(1, 1): Q**2   chi_c = 1   [values Q=2,3: 8, 54]
+  m=(2, 0): Q**2   chi_c = 1   [values Q=2,3: 8, 54]
+  m=(2, 1): Q**4 - Q**2   chi_c = 0   [values Q=2,3: 24, 432]
+  m=(1, 2): Q**4 - Q**2   chi_c = 0   [values Q=2,3: 24, 432]
+  m=(3, 1): Q**6 - Q**4   chi_c = 0   [values Q=2,3: 96, 3888]
+  m=(2, 2): Q**6 - Q**4 + Q**3   chi_c = 1   [values Q=2,3: 112, 4050]
+  m=(3, 2): Q**8 - Q**6   chi_c = 0   [values Q=2,3: 384, 34992]
+  m=(4, 1): Q**8 - Q**6   chi_c = 0   [values Q=2,3: 384, 34992]
+  m=(4, 2): Q**10 - Q**8   chi_c = 0   [values Q=2,3: 1536, 314928]
+Part 2: enumeration; sum of the quadratic character of D
+  m=(1,1) Q=3: maps 54 (formula 54), no generic position 0, D=0 0, character sum 0, sum/(Q(Q-1)) = 0  [Q^4 = 81]
+  m=(1,1) Q=5: maps 500 (formula 500), no generic position 0, D=0 0, character sum 0, sum/(Q(Q-1)) = 0  [Q^4 = 625]
+  m=(2,1) Q=3: maps 432 (formula 432), no generic position 0, D=0 0, character sum 0, sum/(Q(Q-1)) = 0  [Q^4 = 81]
+  m=(2,1) Q=5: maps 12000 (formula 12000), no generic position 0, D=0 0, character sum 0, sum/(Q(Q-1)) = 0  [Q^4 = 625]
+  m=(2,2) Q=3: maps 4050 (formula 4050), no generic position 0, D=0 0, character sum 486, sum/(Q(Q-1)) = 81  [Q^4 = 81]
+  m=(2,2) Q=5: maps 302500 (formula 302500), no generic position 0, D=0 0, character sum 12500, sum/(Q(Q-1)) = 625  [Q^4 = 625]
+Part 3: polynomials of small eigenvalues and Morse inequalities
+  SU(3)(1,1), l=0: P_small = x**4 + x**3 + x**2, chi = 1; H_c = x**4: (P_small-P_Hc)/(1+x) = x**2, rest 0
+  SU(3)(2,1), l=0: P_small = x**8 + x**7 + x**6 + x**5, chi = 0; H_c = x**8 + x**5: (P_small-P_Hc)/(1+x) = x**6, rest 0
+  SU(3)(2,2), l=0: P_small = x**12 + x**11 + x**10 + 2*x**9 + 2*x**8, chi = 1
+  SU(3)(2,2), l=1/2: P_small = x**8 + x**7 + x**6, chi = 1; H_c = x**8: (P_small-P_Hc)/(1+x) = x**6, rest 0
+  SU(4)(1,1,1), l=0: P_small = x**8 + 2*x**7 + 3*x**6 + 2*x**5 + x**4, chi = 1; H_c = x**8: (P_small-P_Hc)/(1+x) = 2*x**6 + x**5 + x**4, rest 0

@@ -1,0 +1,9 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# RIGOROUS. joints.py  (correction E1 of referee/report5.md: the defects at the joints and the exact C^1 correction)
+TS: with the stored n, psi, lam: value L2 3.66e-16 l1 1.25e-15 ; slope L2 8.55e-18 l1 3.04e-17
+TS: with the exact n, psi, lam: value L2 <= 8.66e-15 (gradient 3.08e-14) ; slope L2 <= 1.10e-16
+joints between elements: value jump L2 1.7e-17 .. 7.1e-16 , slope jump L2 max 1.5e-16 ; t0: slope 1.7e-16 ; joints of q: value 1.7e-29 slope 5.6e-29
+averaging: |Av y - y| / (u |y|) (sums of moduli over the powers of u; y_1, y_1t, Y, Y_t): max 1.57 over all elements, allowed 8 in resid_mid.py ; series: max 0.85, allowed 4 in eta.py
+additional radius of all constants: elements max 1.1e-11 (median 3.7e-13), series 3.3e-11, E (length 0.6667) 7.5e-11, q 1.5e-08 1.4e-08 1.3e-08 2.6e-08 1.2e-08 2.3e-08 2.0e-08 3.6e-08
+largest correction H: |H| <= 5.6e-16, |H_t| <= 7.1e-15, |H_tt| <= 5.1e-13 (L2)

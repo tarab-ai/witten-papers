@@ -1,0 +1,34 @@
+# Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). Nothing to do with cryptography, code-breaking or security.
+inner end: core.  table: c/t = 1/(t * least non-zero singular value of d); in brackets next singular value / that one (must be ~0)
+  j=0 1, degree 0->1               0.2985 [0e+00]  0.2987 [0e+00]  0.2987 [0e+00]  0.2988 [0e+00]  0.2988 [0e+00]
+  j=0 1, degree 1->2               0.4782 [0e+00]  0.4784 [0e+00]  0.4784 [0e+00]  0.4785 [0e+00]  0.4785 [0e+00]
+  j=0 (dx,theta), degree 1->2      1.0426 [0e+00]  1.1467 [0e+00]  1.1999 [0e+00]  1.2499 [0e+00]  1.2719 [0e+00]
+  j=0 (dx,theta), degree 2->3      0.4722 [0e+00]  0.4603 [0e+00]  0.4537 [0e+00]  0.4472 [0e+00]  0.4443 [0e+00]
+  j=1 1, degree 0->1               0.5691 [0e+00]  0.5692 [0e+00]  0.5693 [0e+00]  0.5693 [0e+00]  0.5694 [0e+00]
+  j=1 1, degree 1->2               0.2873 [0e+00]  0.2872 [0e+00]  0.2872 [0e+00]  0.2872 [0e+00]  0.2872 [0e+00]
+  j=1 (dx,theta), degree 1->2      0.6357 [0e+00]  0.6360 [0e+00]  0.6360 [0e+00]  0.6360 [0e+00]  0.6361 [0e+00]
+  j=1 (dx,theta), degree 2->3      0.2989 [0e+00]  0.2987 [0e+00]  0.2987 [0e+00]  0.2987 [0e+00]  0.2988 [0e+00]
+  j=2 1, degree 0->1               0.3396 [0e+00]  0.3396 [0e+00]  0.3396 [0e+00]  0.3396 [0e+00]  0.3397 [0e+00]
+  j=2 1, degree 1->2               0.2101 [0e+00]  0.2101 [0e+00]  0.2102 [0e+00]  0.2102 [0e+00]  0.2102 [0e+00]
+  j=2 (dx,theta), degree 1->2      0.3611 [0e+00]  0.3611 [0e+00]  0.3612 [0e+00]  0.3612 [0e+00]  0.3613 [0e+00]
+  j=2 (dx,theta), degree 2->3      0.2170 [0e+00]  0.2170 [0e+00]  0.2170 [0e+00]  0.2170 [0e+00]  0.2170 [0e+00]
+inner end: free.  table: c/t = 1/(t * least non-zero singular value of d); in brackets next singular value / that one (must be ~0)
+  j=0 1, degree 0->1               0.2985 [0e+00]  0.2987 [0e+00]  0.2987 [0e+00]  0.2988 [0e+00]  0.2988 [0e+00]
+  j=0 1, degree 1->2               0.4024 [0e+00]  0.4278 [0e+00]  0.4406 [0e+00]  0.4533 [0e+00]  0.4596 [0e+00]
+  j=0 (dx,theta), degree 1->2      1.6103 [0e+00]  1.4817 [0e+00]  1.4211 [0e+00]  1.3671 [0e+00]  1.3443 [0e+00]
+  j=0 (dx,theta), degree 2->3      0.3930 [0e+00]  0.4137 [0e+00]  0.4229 [0e+00]  0.4309 [0e+00]  0.4342 [0e+00]
+  j=1 1, degree 0->1               0.5694 [0e+00]  0.5692 [0e+00]  0.5693 [0e+00]  0.5693 [0e+00]  0.5694 [0e+00]
+  j=1 1, degree 1->2               0.2870 [0e+00]  0.2872 [0e+00]  0.2872 [0e+00]  0.2872 [0e+00]  0.2872 [0e+00]
+  j=1 (dx,theta), degree 1->2      0.6362 [0e+00]  0.6360 [0e+00]  0.6360 [0e+00]  0.6360 [0e+00]  0.6361 [0e+00]
+  j=1 (dx,theta), degree 2->3      0.2985 [0e+00]  0.2987 [0e+00]  0.2987 [0e+00]  0.2987 [0e+00]  0.2988 [0e+00]
+  j=2 1, degree 0->1               0.3396 [0e+00]  0.3396 [0e+00]  0.3396 [0e+00]  0.3396 [0e+00]  0.3397 [0e+00]
+  j=2 1, degree 1->2               0.2101 [0e+00]  0.2101 [0e+00]  0.2102 [0e+00]  0.2102 [0e+00]  0.2102 [0e+00]
+  j=2 (dx,theta), degree 1->2      0.3611 [0e+00]  0.3611 [0e+00]  0.3612 [0e+00]  0.3612 [0e+00]  0.3613 [0e+00]
+  j=2 (dx,theta), degree 2->3      0.2170 [0e+00]  0.2170 [0e+00]  0.2170 [0e+00]  0.2170 [0e+00]  0.2170 [0e+00]
+c/t for W(rho), rho < t (V = (1/pi)log(t/|Z|)+1): c/rho against log(t/rho), core end, j=0, block (dx,theta), degree 1->2 : see below
+  log(t/rho) = 0  c/rho = 1.200  V(rho)^(3/2) = 1.00
+  log(t/rho) = 2  c/rho = 1.803  V(rho)^(3/2) = 2.09
+  log(t/rho) = 5  c/rho = 2.563  V(rho)^(3/2) = 4.17
+  log(t/rho) = 10  c/rho = 3.574  V(rho)^(3/2) = 8.56
+  log(t/rho) = 20  c/rho = 5.092  V(rho)^(3/2) = 19.99
+  log(t/rho) = 40  c/rho = 7.265  V(rho)^(3/2) = 50.89

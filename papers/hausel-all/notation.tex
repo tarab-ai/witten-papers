@@ -1,0 +1,123 @@
+% Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: square-integrable harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture, math/9805071). It has nothing to do with cryptography, code-breaking or security.
+\section{Notation and constants}\label{s:not}
+A letter in the first table has the same meaning in the whole paper. Other letters are local: they are introduced where they are used and are valid until the end of the section or proof. Two letters have two uses which cannot be confused: $C$ is the curve and also a generic constant, and $p$ is a point of $C$ and also the projection in $(p,j,k)$. For a tower $t$ is its first scale $s_0$; it agrees with $(\int|q|)^{1/2}$ up to constants.
+
+\subsection{Table of notation}\label{ss:not}
+{\small
+\begin{longtable}{@{}p{.25\textwidth}p{.71\textwidth}@{}}
+\multicolumn{2}{@{}l}{\emph{The curve and the moduli space}}\\
+$C$, $\gamma$, $K_C$ & closed Riemann surface, its genus $\gamma\ge2$, its canonical bundle\\
+$M$; $(E,\vp)$; $\hm$, $\nabla$ & moduli space; a point of it; the harmonic metric on $E$ and its unitary connection, $\dbar_E=\nabla^{0,1}$\\
+$N=3\gamma-3$; $g$; $\omega_\sI$, $\Omega$ & $\dim_\C M=2N$; Hitchin's metric; its K\"ahler form for the complex structure $\sI$ of $M$; the holomorphic symplectic form\\
+$h:M\to B=H^0(K_C^2)$; $X_b$ & Hitchin map $h(E,\vp)=-\det\vp$; $X_b=h^{-1}(b)$. The letter $h$ has no other meaning\\
+$b,q$; $u$ & a point of $B$, seen as a point or as a quadratic differential; $u$ an element of the vector space $B$ (a tangent vector)\\
+$(a,\psi)$ & representative of a tangent vector of $M$, $a\in\Omega^{0,1}(\End_0E)$, $\psi\in\Omega^{1,0}(\End_0E)$. $a$ without index has no other meaning; coefficients have two indices, their vector is $\mathbf a$\\
+$t$; $\varrho$, $\mu$ & $t^2=\int_C|q|$; $\varrho=\n\vp_{L^2}$ and $\mu=\varrho^2/2$, the moment map of the circle, functions on $M$\\
+$\hat\varrho$ & a function on $B$, subanalytic, homogeneous under $q\mapsto\lambda q$ like $t$, with $0.95\le\hat\varrho/\sqrt2\,t\le1.05$; it replaces $\varrho$ where a function on $B$ is needed (Section \ref{s:end})\\
+$\cB$, $\cM$, $\tilde h:\cM\to\cB$ & the same objects for all curves $C'$ near $C$ in Teichm\"uller space; $\cB=\{(C',q')\}$\\
+$\Delta\subset B$ & discriminant, the $q$ with a multiple zero\\[3pt]
+\multicolumn{2}{@{}l}{\emph{Flat geometry of $q$; all lengths on $C$ are those of the flat metric $|q|$}}\\
+$\zero(q)$, $\rho$ & set of the zeros; $\rho(p)$ the distance of $p\in C$ to $\zero(q)$\\
+$\sd(b)$ & least distance of two zeros of $q_b$, $0$ if there is a multiple zero\\
+$w_b$, $\cN_b$, $\cN_b^*$ & scale function: $w_b^2$ is the density of $|q|$ smoothed at the flat distance $1$, Section \ref{s:scale}; $\cN_b(u)^2=\int_C|u|^2/w_b^2$; dual norm\\
+$\sg_b$, $\sg_*$ & the conformal metrics $w_b^2g_0$ on $C$ and its variant of Section \ref{s:green}\\
+$g_\sfl$, $g_B$ & semi-flat metric, its part on the base\\
+$\Sigma_b$, $\varsigma$, $E_\pm$ & spectral curve, its involution, eigenlines of $\vp$\\[3pt]
+\multicolumn{2}{@{}l}{\emph{Patterns and centres}}\\
+$P=(m_\kappa)$; $\kappa$; $\hf m_\kappa$ & pattern: the orders $m_\kappa\ge2$ of the multiple zeros; $\kappa$ a multiple zero or the cluster of zeros near it; $\hf m_\kappa=\lfloor m_\kappa/2\rfloor$. $\mathrm{depth}(P)=\sum(m_\kappa-1)$\\
+$x$; $\sd_P(x)$ & a centre: a point $(C',q')$ of $\cB$ with multiple zeros of the orders $m_\kappa$ exactly, $C'$ near $C$; $\sd_P(x)=$ least distance of two different zeros of $q'$\\
+$Y_x$, $V_x$, $y$; $\cN_{x,r}$ & $B=Y_x\oplus V_x$, $y:B\to Y_x$ the projection along $V_x$, orthogonal for the norm $\cN_{x,r}$ ($L^2$ norm for $|b_x|$ over the points outside; ``outside'' depends on $r$), Section \ref{s:setting}\\
+$r$; $s_+$ & the scale at which $y$ is formed; the size of the region in the induction hypothesis (Theorem \ref{t:ind}). They are two numbers, $s_+\le c_+r$\\
+$|u|_{\mathrm{pt}}$ & $\sup\rho\,|u/b_x|$ over the points outside (table \ref{ss:const}, $c_{\mathrm o}$), for $u\in B$; $\rho$ for $b_x$\\
+$\mathrm{Ad}$ & the admissible set $\{y(b_x)+u:u\in Y_x,\ |u|_{\mathrm{pt}}<c_{\mathrm a}r\}$. An \emph{admissible box} of size $s_+\le c_+r$: a box $D=\{|l_i(y-y_0)|<w_i\}\subset\mathrm{Ad}$, $\sum l_i^2\sim\cN_{x,r}^2$, with $\{\cN_{x,r}<c_\tau s_+\}\subset D-y_0\subset\{|\cdot|_{\mathrm{pt}}<s_+\}$\\
+$\cU_x$ & the region of the centre $x$ in $B$, \eqref{e:Gx}. All sets below lie in it\\
+$\delta$, $n=N-\delta$ & $\delta=\dim V_x$, $n=\dim Y_x$\\
+$a_{\kappa,j}$, $\mathbf a$, $\na$ & coefficients of the normal form at the cluster $\kappa$, $\mathbf a=(a_{\kappa,j})$; $\na_{\kappa,j}=a_{\kappa,j}(t/s)^{2j/(m_\kappa+2)}$ the coefficients normalized at the scale $s$\\
+$s_\kappa$, $s_P$; $\sigma_P(y)$ & flat size of the cluster $\kappa$ and of the pattern, \eqref{e:size}, equivalent to $\max s_\kappa$ and smooth where $s_P\ne0$; $\sigma_P(y)=\min\max(s_P,1)$ over the points over $y$\\
+$\hat s(y)$ & $\max(A_2\sigma_P(y),R_\tau)$, the size of the bottom cells\\
+$D$, $D^\theta$, $\lambda D$ & a convex subset of $Y_x$; its closed neighbourhood of radius $\theta$ for $\cN_{x,r}$ (everywhere, also in Part II); its dilatation from its centre by the factor $\lambda$, so $(1+\theta)D$ is not $D^\theta$\\
+$O(D,s)$ & $\{m\in M:h(m)\in\cU_x,\ y(h(m))\in D,\ s_P(h(m))<s\}$\\
+$\mathrm{Bo}$, $\mathrm{Sh}$ & bottom sets $\{y\in D,s_P<s\}$, shells $\{y\in D,s'<s_P<s''\}$\\
+$\nerve$, $I,J$, $O_I$, $O_I[\lambda]$ & simplicial complex (nerve) of a cover, its simplices, the sets which belong to them\\
+$\tau$, $(x^0,\dots,x^\nu)$, $\cZ_\tau$, $\cZ_\tau^+$ & type of a tower; a tower of centres, $\nu$ its length; the space of all towers of one type, and a slightly larger space\\
+$A(P)$, $\cS$ & space of the coefficients $\mathbf a=(a_{\kappa,j})$ of a pattern; the complex on it whose pull-back is $R\tilde h_*\Q$\\
+$\fb_\tau$ & flat rational basis of $H^*(X_x;\Q)$ over $\cZ_\tau^+$\\[3pt]
+\multicolumn{2}{@{}l}{\emph{Forms and cohomology}}\\
+$\cA(O)$; $\n\cdot$ & $L^2$ forms with $L^2$ differential on $h^{-1}$ of a set or on a set $O$ of $M$; $L^2$ norm\\
+$(p,j,k)$ & contraction of a pair $O_-\subset O_+$: projection to cohomology, closed representatives, homotopy. The homotopy is always $k$; otherwise $k$ occurs only as a summation index\\
+$L(s)=C(t/s)^{C_\flat\eps}$ & the loss allowed at the scale $s$. $\log t$ is always written out\\
+$l$, $i$, $e=\delta+i-l$ & degree of a form or class; its degree along the fibre; the exponent of Part II\\
+$\sE=\bigoplus_e\sE_e$ & cohomology of a shell\\
+$Q=Q_{\cO}\cup\bigcup Q_\cL$ & points $\omega^2$ of $B$, $\omega\in H^0(K_C)$ resp.\ $\omega\in H^0(K_C\ot\cL)$, $\cL^2=\cO$, $\cL\ne\cO$\\
+$\cK=\bigoplus\cK^j$ & classes supported on $Q$, \eqref{e:K}; $\cK^j$ the part of degree $j$\\
+$G$; $\Xi$, $\vartheta_{\mathbf i}$ & closed form whose class generates $\cK^{2\delta}$; map to a torus of dimension $2n$ and products of the pulled back coordinate forms, $\mathbf i\subset\{1,\dots,2n\}$, Lemma \ref{l:vartheta}\\
+$\scH$, $\Pi$ & $L^2$ harmonic forms on $M$, orthogonal projection to them\\
+$\eps$, $\theta$ & exponent of the losses $t^\eps$; $\theta\in(0,1]$ is a level (relative enlargement of a set)
+\end{longtable}}
+
+\subsection{Table of constants, in the order of their choice}\label{ss:const}
+$c,C>0$ are generic constants, which may change from line to line. They depend on $\gamma$, on the compact neighbourhood $\cT_0$ of $C$ in Teichm\"uller space from which the curves are taken, and, in a statement on a type $\tau$ (see below), also on the pieces of $\tau$ and on the constants of $\tau$ which are chosen before; never on $t$, on the point of $M$, on the position of the zeros or on the scale $r$. We write $c_\gamma$, $C_\gamma$ where only the dependence on $\gamma$ and $\cT_0$ is allowed. From Section \ref{s:q} on $C_\gamma$ is the fixed number of Theorem \ref{t:C2}.
+
+\emph{The constants from $c_*$ to $R_\tau$ belong to a type $\tau$ of towers} (Section \ref{s:towers}); the index $\tau$ is not written where only one tower is considered. One set of constants for all types would lead to a circle: $c_{\mathrm z}$ has to be small against the distance $c_*$ of the pieces of a tower from the deeper patterns, the pieces have to contain the centres of the finite covers of Section \ref{s:covers}, and these covers depend on $A_2$, so on $A_1$, so on $c_{\mathrm z}$. The order is the following. (The table lists numbers which are explained in Sections \ref{s:setting} to \ref{s:deep}. A reader may pass over it now and come back to it when a constant occurs.)
+\begin{enumerate}\itemsep1pt
+\item[(0)] $A_0$, for all patterns at once.
+\item[(1)] \emph{One type.} When the pieces of a type $\tau$ are known, the constants from $c_{\mathrm z}$ to $\theta_j$ and $c_{\mathrm r}$ are chosen in the order of the table. If $\tau^-$ is the type of the tower without its last centre, also $c_{\mathrm z}(\tau)\le c_{\mathrm z}(\tau^-)/2$.
+\item[(2)] \emph{The next pieces.} Let $\tau$ be the type of $(x^0,\dots,x^\nu)$, with its constants (1). Its finite covers are made for the depths $f=\mathrm{depth}(P^\nu)-1,\dots,0$. When $f$ is reached, a compact set $\Lambda_f$ of normalized coefficients of depth exactly $f$ is known, which has to be covered (the set $L_f\cap Y_f$ of Section \ref{s:covers}); $c_*(f)>0$ is its distance from the deeper patterns. First $\Lambda_f$ is covered by finitely many pieces; each of them gives a type $\tau_I$ which follows $\tau$, and for these types all constants (1) are chosen. Only then the sizes of depth $f$ are chosen, first one number $\mathsf e_{f,0}$ and then the numbers $\mathsf e_I$, which are small against it, after them the triangulation whose barycentres are the centres $x_I$ of depth $f$, and with it $\Lambda_{f-1}$. This is done for each configuration $\mathfrak c_0$ in a compact set of configurations, and it is good for all configurations near $\mathfrak c_0$; when it has been done for each $\mathfrak c_0$, finitely many $\mathfrak c_0$ are kept, whose neighbourhoods cover the compact set. No choice made before depends on which of them are kept.
+\item[(3)] \emph{The start} is the step (2) for the empty tower, $f=4\gamma-5,\dots,0$: $\Lambda_f\subset B\setminus0$ belongs to the first cover, of the compact region $\{0.9\le\hat\varrho\le2.2\}$ of $B$ (Section \ref{s:end}), and the centres of this cover, multiplied by $s^2$, are the starting points $x^0$.
+\item[(4)] When all covers are made, the core sizes $R_\tau$, from the longest towers to the shortest.
+\item[(5)] $\eps$, and the exponents $\eps_\tau$.
+\end{enumerate}
+\begin{lem}[order of the choices]\label{l:order} \textup{(a)} There are finitely many types, and the length of a tower is at most $4\gamma-5$. \textup{(b)} In the order \textup{(0)--(5)} each constant depends only on constants which are chosen before it. \textup{(c)} The statements on the type $\tau$ in Theorem \ref{t:ind} can be proved by induction over the depth of the last pattern of $\tau$, and the proof for $\tau$ uses only the constants of $\tau$ and, for the types $\tau_I$ which follow $\tau$, the statement itself with the constants of $\tau_I$.\end{lem}
+\begin{proof} (a) The depth of a pattern is at most $4\gamma-5$, the value for one zero of order $4\gamma-4$, and it decreases strictly from $P^{i-1}$ to $P^i$. For each type and each configuration $\mathfrak c_0$ there are finitely many depths $f$ and finitely many pieces for each $f$, and only finitely many $\mathfrak c_0$ are kept. So the types form a tree with finite branching and bounded length. (b) In (1) this is the order of the table. In (2) the set $\Lambda_f$ depends on the constants of $\tau$ and on the choices for the depths $>f$; the pieces depend on $\Lambda_f$ only; the constants of $\tau_I$ depend on the pieces and on constants of $\tau$; $\mathsf e_I$ depends on all these; the centres $x_I$ of depth $f$ and $\Lambda_{f-1}$ depend on the $\mathsf e_I$ of depth $\ge f$. No constant of $\tau_I$ depends on the $\mathsf e_I$ of depth $f$ or on the centres of depth $f$: the pieces cover the whole of $\Lambda_f$, so they contain these centres, wherever they lie. (3) is the same with $A_0$ in place of the constants of $\tau$. In (4) $R_\tau$ depends on the $\mathsf e_I$, $A_2(\tau_I)$ and $R_{\tau_I}$ of the types which follow $\tau$; these are longer. (c) The types $\tau_I$ have a last pattern of smaller depth than $\tau$.\end{proof}
+\noindent \emph{Two different types are never asked to have the same constant.} They meet at the following places. (a) The balls and the bounds for the scales in the $i$-th step of a tower have the constants of the type of $(x^0,\dots,x^{i-1})$, so that to forget the last centre is a map $\cZ_\tau\to\cZ_{\tau^-}$. (b) In one cover the sets belonging to different types are nested because the numbers $\mathsf e_I$ are chosen one after the other. (c) For the finitely many types of one depth $f$ in (2) the least (or largest) of their constants is taken; in the same way $R_\tau$ and $\eps$ are a maximum and a minimum over finitely many lists and types. (d) The hypotheses of Theorem \ref{t:ind} for $\tau_I$, which contain $A_2,R,c_+,c_{\mathrm d}$ of $\tau_I$, are verified for sets which are made with the constants of $\tau$; each of them is an inequality which holds if $\mathsf e_I$ is small or $R_\tau$ is large. (e) The estimates which compare the norms at $x$ and at a centre $x_I$ near $x$ have constants which depend on both types. (f) If a centre can be reached by two towers, or lies in two pieces, one is chosen, and they are never compared.
+
+{\small
+\begin{longtable}{@{}p{.14\textwidth}p{.57\textwidth}p{.23\textwidth}@{}}
+constant & role & depends on\\\hline
+$c_0$ & threshold: $\sd(b)\ge c_0$ means regular; free in Theorems \ref{t:P2}, \ref{t:P3} & free\\
+$\varrho_\gamma$ & the normal form of Lemma \ref{l:nf} is used on discs of the relative radius $\varrho_\gamma$, $(\frac45)^{1/(2\gamma-1)}<\varrho_\gamma<1$ & $\gamma$ only\\
+$A_0$ & topology of cells: Lemma \ref{l:topo} for all $s\ge A_0\sigma_P$ & $\gamma$ only\\
+$K_\nerve$; $C_\gamma$, $C_{10}$ & bound for $|I|$, for the nerves of the covers and of the grids; Theorem \ref{t:C2}: $G=0$ where $s_P\ge C_\gamma/4$ (one fixed number from Section \ref{s:q} on), and $C_{10}$ is the exponent in the bound for its density; $C_\gamma\ge2A_0$ & $\gamma$ only\\
+$C_{\mathsf W}$; $c_\flat$, $C'_{\mathsf W}$ & exponent in Lemma \ref{l:loja}; exponents in Theorem \ref{t:C2s} (iii) & the curve $C$\\
+$C_\flat$ & exponents of the losses in Part II, Section \ref{ss:begin}; may increase from line to line, and is $\ge C'_{\mathsf W}$; used only when $\eps$ is chosen; one may take the largest one for the finitely many types & not on $\eps$\\
+$c_*$ & distance of the normalized coefficients in the pieces of $\tau$ from the deeper patterns & the pieces of $\tau$\\
+$c_{\mathrm z}$ & size of the balls for the coordinates $z$ of the centres; small against the distance of the pieces of $\tau$ from the deeper patterns & $c_*$\\
+$c_{\mathrm e}$ & relative radius of the discs about the zeros of the last centre, Lemma \ref{l:decomp}; at the scale $s_p$ of a tower $c_{\mathrm e}(\tau_p)$ is used, $\tau_p$ the type of $(x^0,\dots,x^p)$ & $c_*,c_{\mathrm z}$\\
+$c_{\mathrm o}$ & ``outside'': at distance $\ge c_{\mathrm o}r$ from the clusters and from the other zeros & $c_{\mathrm z}$\\
+$c_{\mathrm q}$ & $|b/b_x-1|\le c_{\mathrm q}$ outside, in the region of $x$ & $c_{\mathrm o}$\\
+$c_{\mathrm s}$ & $s_P<c_{\mathrm s}r$ in the region of $x$ & $c_{\mathrm q}$\\
+$c_{\mathrm a}$ & size of the admissible set; $c_{\mathrm a}\le c_{\mathrm o}(c_{\mathrm s}/CA_0)^2$ and small against $c_{\mathrm o}c_{\mathrm q}$; $c_{\mathrm a}$ and $c_{\mathrm s}$ are small against the constant $C(c_{\mathrm o})$ in Step 1 of the proof of Lemma \ref{l:chart} & $c_{\mathrm s},A_0$\\
+$c_{\mathrm x}$ & clusters of the base point $b_x$ have size $\le c_{\mathrm x}r$ & $c_{\mathrm a}$\\
+$c_8$ & relative radius of the discs which contain the clusters in the definable family of \ref{ss:defin} & $\gamma$ only\\
+$c_{\mathrm n}$ & radius of the hermitian ball of Lemma \ref{l:one}; small against $c_8$ & $c_{\mathrm x},c_8$\\
+$c_{\mathrm t}$ & the chart of Lemma \ref{l:chart} and the topology of Lemma \ref{l:topo} hold for the scales $s\le c_{\mathrm t}r$; small against $c_{\mathrm n}$, $c_{\mathrm s}$, $1/A_0$ & all above\\
+$C_{\mathrm L}$, $C_{\mathrm u}$ & Lipschitz constant of $\sigma_P$, Lemma \ref{l:lip}; $s_P(b_0)\le C_{\mathrm u}R/A_1$ in \ref{ss:gap}, $C_{\mathrm u}=1+C_{\mathrm L}$ & $c_{\mathrm o}$\\
+$C_1$ & $C_1/4$ is the constant of Lemma \ref{l:towers} (c): $\sd_P(x)$ lies between $4s_\nu/C_1$ and $C_1s_\nu/4$ & the pieces of $\tau$\\
+$A_1$ & unit cores: $\sigma_P\le R/A_1$, $r\ge A_1R$, $R\ge A_1$; $A_1\ge\max(1/c_{\mathrm o},A_0/c_{\mathrm s})$, $A_1\ge2C_{\mathrm u}A_0$, $A_1\ge2/c_{\mathrm t}$, $A_1\ge c_{\mathrm n}^{-2}$, $A_1\ge(2C_{\mathrm u}/c_{\mathrm x})^{1/2}$, and $A_1$ is large against $C_1^2/c_{\mathrm s}$ and $1/c_{\mathrm a}$ & all above\\
+$c_{\mathrm d}$ & $r\le c_{\mathrm d}\,\sd_P(x)$; $C_1^2c_{\mathrm d}$ is small against $c_{\mathrm o}$, and $C_1c_{\mathrm d}$ against $c_{\mathrm e}^{4\gamma}$ & $c_{\mathrm o}$, $c_{\mathrm e}$, $C_1$; $\gamma$\\
+$A_2$ & cells of Part II: $\sigma_P\le r/A_2$; $A_2\ge\max(64A_0,3A_1)$ & $A_0,A_1$\\
+$c_+$ & $s_+\le c_+r$; $c_+\le c_{\mathrm t}/8$, so $c_+\le c_{\mathrm s}/4$; $c_+\le c_{\mathrm a}/2$; $c_+\le1/4A_1$ & $c_{\mathrm t},c_{\mathrm a},A_1$\\
+$A_3$ & next scale of a tower: $s_{\nu+1}\le s_\nu/A_3$; $A_3=c/c_{\mathrm d}$, so that all centres $x_I$ of the covers satisfy it; large against $c_{\mathrm e}^{-2\gamma}$ because $c_{\mathrm d}$ is small & $c_{\mathrm d}$\\
+$c_{\mathrm r}$ & $y$ is formed at the scale $r=c_{\mathrm r}s$ at the centres $x_I$ of the covers at the scale $s$ & $c_*$, $c_{\mathrm d}$\\
+$c_\tau$ & an admissible box of size $s_+$ contains the $\cN_{x,r}$-ball of radius $c_\tau s_+$ & all above; constants of $\tau^-$; not on $\mathsf e_I$\\
+$\eta$; $\theta_j$ & relative side of the boxes, $\eta\le c/A_2$; enlargements of the sets $O_I$, $j=|I|$; $\theta_1$ small against $c_\tau\theta$; $\theta_{j+1}=\theta_j/32$ & $A_2$, $c_\tau$\\
+$\theta_0$; $c_\eta$; $\theta'_j$ & enlargement for the partitions of unity, small against $c_\tau\eta$ and all $\theta_j$; lower bound for inradius and gaps, relative to the scale, of the sets which are covered; gaps in Section \ref{s:deep} & $\eta,\theta_j,c_\tau$\\
+$\mathsf e_{f,0}$, $\mathsf e_I$ & relative sizes of the sets of the finite covers; $\mathsf e_{f,0}$, one number for each depth $f$, is the scale at which the charts at the $x_I$ of depth $f$ are used, and is chosen before the $\mathsf e_I$ of this depth; $2\mathsf e_I\le c_+c_{\mathrm r}$ with the constants of $\tau_I$ & $c_\eta,\theta_j$ of $\tau$; all of $\tau_I$ up to $\theta'_j$\\
+$R_\tau$ & core size; $\mathsf e_IR_\tau\ge16A_2(\tau_I)R_{\tau_I}$ for all $\tau_I$ which follow $\tau$; $R_\tau\ge32A_2$, so all scales $s_i$ of towers are $\ge1$; $R_\tau\ge56C_{\mathrm L}A_2$, $C_{\mathrm L}$ the Lipschitz constant of $\sigma_P$; $R_\tau\ge4C_\gamma$ (Theorem \ref{t:C2}) & all covers\\
+$R$ & core size in Theorem \ref{t:core}: any constant $\ge A_1$; used with $R_\tau/16\le R\le16R_\tau$ & free\\
+$\eps$, $\eps_\tau$ & last; $\eps_\tau=C\max\eps_{\tau_I}$ & all above\\
+$C(\eps,\theta,R,\fb_\tau)$, $t_0(\eps)$ & constant of Theorem \ref{t:core}; $t\ge t_0(\eps)$ in the transplantation; $t_0(\eps)$ may depend on all types & as written\\\hline
+\multicolumn{3}{@{}l}{\emph{Inside Section \ref{s:q} only; all are chosen before $C_\gamma$}}\\
+$R_*$, $c_7$ & $R_*=|P|+2$, the form $G$ is constructed where all $s_\kappa<R_*$; $c_7=1/4|P|$, a distance of $\mathsf x_\kappa$ from the integers & $\gamma$ only\\
+$C_*$ & for $m\in O_*$ the branch $\lambda$ and the eigenlines are defined where $|\zeta_\kappa|^2\ge C_*$, Section \ref{ss:qx} & $\gamma$, $\cT_0$, $R_*$\\
+$\mathsf f_*$, $c_3$ & a point is near a node at $\kappa$ if $\mathsf f_\kappa<\mathsf f_*$; all conditions on $\mathsf f_*$ are listed at the end of Section \ref{ss:qnear}; the positivity is used where all $|\alpha_\kappa|\ge e^{-c_3r}$ & $\gamma$, $\cT_0$, $R_*$\\\hline
+\multicolumn{3}{@{}l}{\emph{Inside Sections \ref{s:trans}, \ref{s:core} only}}\\
+$c_5$ & $X_+=(c_5t_f)^{2/(m_\kappa+2)}$, the outer end of the neck; small against $c_{\mathrm e}(\tau_\iota)^{2\gamma-1}\hat s_\iota/\hat t$ & the models, $c_{\mathrm e}$\\
+$A_4$ & no scale of the tower lies in $[t^{\eps_j}/A_4,A_4t^{\varpi\eps_j}]$; large, and large against $c_5c_{\mathrm e}(\tau_\iota)^{-(2\gamma-1)}$ & $\tau$, $c_5$\\
+$K_0$ & constant in the definition of tame pairs, \ref{ss:tame}; one value for all points of $M$ and for the pairs of Lemma \ref{l:almost} & $\gamma$, the models\\
+$i_1$, $\mathsf k$, $C_{\mathrm F}$, $C_9$ & number of half-spaces, exponent in the definable family, exponent in Lemma \ref{l:nests}, $C_9=8N(C_{\mathrm F}+3)$; chosen in this order & $\tau$, $R$, $\theta$\\
+$C_2$ & auxiliary, in Step 3 of \ref{ss:onebasis} & $C_{\mathrm L},A_0$\\
+$\varpi$ & integer, large against the constants of Sections \ref{s:trans} and \ref{s:core} & $\tau,R,\theta$\\
+$\eps_j$ & $\eps_{j+1}=2\varpi\eps_j$, $\varpi\eps_{4\gamma-4}\le\eps/C_9$ & $\eps,\varpi,C_9$\\
+$S$, $t_f$ & $S=(\log t)^2t^{\eps_j}$, $t_f=t^{\varpi\eps_j}$; the neck lies between $S$ and $t_f$ & $t,\eps_j$
+\end{longtable}}

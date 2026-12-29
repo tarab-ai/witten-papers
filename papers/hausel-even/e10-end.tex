@@ -1,0 +1,95 @@
+% Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: square-integrable harmonic forms on moduli spaces of Higgs bundles (Hausel's conjecture, math/9805071), even degree. It has nothing to do with cryptography, code-breaking or security.
+\section{End of the proof}\label{s:end}
+\subsection{Proof of Theorem \ref{t:main}}\label{ss:main}
+We use Proposition \ref{p:shells} (the contraction of the shells), Proposition \ref{p:T} ($\IH_\cpt(M)\to\IH(M)$ is $0$) and Proposition \ref{p:IC} (Stokes' theorem; $\cA_{\mathrm{loc}}$ represents $\IC_M$). \emph{Hitchin's theorem on $L^2$ harmonic forms is not used.} This matters here, because its proof needs that $\sI$ applied to a closed and coclosed form is closed again, which is not clear on an incomplete manifold.
+
+Notation of \I{ss:first}: $\hat\varrho$, $\mathsf Y^-_s$, $\mathsf Y^+_s$. $\mathsf F=Rh_*\IC_M\cong\bigoplus_{i=0}^{2N}P_i[-N-i]$, $P_i$ perverse. For $\lambda>0$ the homeomorphism $[\lambda]$ of $M$ respects $S$ and lies over the multiplication by $\lambda^2$ on $B$; so it acts on $\IH$, and $\mathsf F$ is constant along the rays. Let $\mathsf P_{<j}\IH^l$ be the part of the perverse filtration with $i<j$. It does not depend on a splitting of $\mathsf F$, and in every splitting it is the sum of the components with $i<j$.
+
+Let $\alpha$ be a closed and coclosed $L^2$ form on $M^\reg$ of degree $l$, and $x=[\alpha]\in\IH^l(M)$.
+
+\emph{Step 1: the class of $\alpha$ on the shells is $0$.} The restrictions of $x$ to the shells $h^{-1}(\mathsf Y^+_s)$, $s\ge s_0$, correspond to each other under $[\lambda]$. The normalized splitting is compatible with $[\lambda]$ by (E5) in Section \ref{s:split}; so the components $x_i$ do not depend on $s$. For a closed form $p\alpha=[\alpha]$; so by Proposition \ref{p:shells}
+\[\sum_is^{N+i-l}|x_i|\le C\n\alpha_{L^2(h^{-1}(\mathsf Y_s^+))}\to0\qquad(s\to\infty) .\]
+Hence $x_i=0$ on the shells for all $i\ge l-N$. (For $i=l-N$ the exponent is $0$, and it is needed that the norms over the shells tend to $0$.) So on the shells $x$ lies in $\mathsf P_{<l-N}$.
+
+Now choose any splitting of $\mathsf F$ on the whole of $B$ and restrict it to the shells. On $M$ the component $x_i$ with $i<l-N$ lies in $H^{l-N-i}(B;P_i)$. $B$ is contracted to $0$ by the action of $\C^*$, so this group is the stalk at $0$ of the cohomology sheaf of $P_i$ in the degree $l-N-i>0$. It is $0$, because $P_i$ is perverse. On the shells the components with $i\ge l-N$ are $0$, because $x$ lies in $\mathsf P_{<l-N}$ there. So $x=0$ on the shells.
+
+\emph{Step 2: approximation.} By consequence (iv) in \I{ss:contr} of Proposition \ref{p:shells} $\alpha$ has on $h^{-1}(\mathsf Y_s^-)$, which contains $\{s<\varrho<2s\}$, a primitive $\beta_s$ with $\n{\beta_s}\le Cs\n\alpha_{L^2(h^{-1}(\mathsf Y_s^+))}$. Let $\chi_s=\chi(\varrho/s)$, $\chi=1$ on $(-\infty,\frac54]$, $\chi=0$ on $[\frac74,\infty)$, and
+\[\alpha_s=\alpha\ (\varrho\le s),\qquad\alpha_s=d(\chi_s\beta_s)\ (s<\varrho<2s),\qquad\alpha_s=0\ (\varrho\ge2s) .\]
+$\alpha_s$ is closed and in $\cA_{\mathrm{loc}}(M)$, its support in $M$ is compact, and as $|d\varrho|_g\le1$ on $M^\reg$, $\n{\alpha-\alpha_s}\le C\n\alpha_{L^2(\{\varrho>s/2\})}\to0$. Nothing has been cut off near $S$.
+
+\emph{Step 3.} $\alpha'=\overline{*\alpha}$ is a closed and coclosed $L^2$ form of degree $4N-l$. By Step 1 its class on the shells is $0$. As $\mathsf F$ is constant along the rays, the kernel of $\IH(M)\to\IH(h^{-1}(\mathsf Y_s^+))$ is the image of $\IH_\cpt(M)\to\IH(M)$, which is $0$ by Proposition \ref{p:T}. So $[\alpha']=0$ in $\IH(M)$, and by Proposition \ref{p:IC} (b) $\alpha'=d\zeta$ with $\zeta\in\cA_{\mathrm{loc}}(M)$. By Proposition \ref{p:IC} (a) $\int\alpha_s\w\alpha'=\int\alpha_s\w d\zeta=\pm\int d\alpha_s\w\zeta=0$. So
+\[\n\alpha^2=\int\alpha\w\overline{*\alpha}=\lim_{s\to\infty}\int\alpha_s\w\alpha'=0 .\]
+This proves Theorem \ref{t:main}.\qed
+\begin{proof}[Proof of Corollary \ref{c:reduced}] Let $\alpha$ be an $L^2$ form which is weakly closed and orthogonal to $d\cA(M)$. It is enough to show that $\alpha$ is weakly coclosed; then $\alpha=0$ by the theorem, and the closure of $d\cA(M)$ is the kernel of $d$. But the forms $d\beta$, $\beta$ smooth with compact support in $M^\reg$, are in $d\cA(M)$; so $d^*\alpha=0$ weakly.\end{proof}
+
+\subsection{Remarks}\label{ss:remarks}
+\begin{rem} In odd degree the same proof works with $H$ in place of $\IH$. So there, too, Hitchin's theorem on the degree and the type of $L^2$ harmonic forms can be avoided: Proposition \I{p:firstcontr} gives the vanishing in all degrees, and Hausel's theorem is used once, in Step 3.\end{rem}
+\begin{rem}\label{r:noT} Without Proposition \ref{p:T} the proof shows that the space $\scH$ of the closed and coclosed $L^2$ forms is isomorphic to the image of $\IH_\cpt(M)\to\IH(M)$, by $\alpha\mapsto[\alpha]$. By Step 1 the classes lie in the image. The map is injective: if $\alpha=d\zeta$, apply Step 2 to $\alpha'$; then $\n\alpha^2=\lim\int d\zeta\w\alpha'_s=0$. It is onto: let $z\in\cA_{\mathrm{loc}}(M)$ be closed with compact support and $\Pi z$ its projection to the orthogonal complement of the closure of $d\cA(M)$ in $\ker d$. $\Pi z\in\scH$ and $z-\Pi z=\lim d\zeta_j$, so $\int(z-\Pi z)\w w=0$ for all closed $w\in\cA_{\mathrm{loc}}(M)$ with compact support. By Stokes' theorem $\alpha\mapsto(w\mapsto\int\alpha\w w)$ is a morphism of $\cA_{\mathrm{loc}}$ to its Verdier dual, shifted by $4N$; both are $\IC_M$ and it is an isomorphism on $M^\reg$, so it is one. Hence $[z]=[\Pi z]$.\end{rem}
+\begin{rem} For an $L^2$ form on the incomplete manifold $M^\reg$ with $(dd^*+d^*d)\alpha=0$ in the sense of distributions the usual proof that it is closed and coclosed is not available, and we do not decide whether it is true. The theorem is about closed and coclosed forms, that is about the reduced $L^2$ cohomology.\end{rem}
+
+\section{What is quoted, programs, limits}\label{s:quoted}
+\subsection{Quoted theorems}
+Besides paper I, and the theorems quoted there for its Sections \I{s:scale} to \I{s:deep}, the proof uses the following.
+{\small
+\begin{longtable}{@{}p{.36\textwidth}p{.58\textwidth}@{}}
+theorem and source & form in which it is used, and place\\\hline\endhead
+Hausel \cite[Theorem 1.1]{Ha} & $H^*_\cpt(M_1)\to H^*(M_1)$ is $0$ in odd degree. Section \ref{ss:T}\\
+Hitchin \cite{Hi87} & existence and uniqueness of the harmonic metric for stable pairs of every degree; $\dim H^2(M_1;\R)=1$. Sections \ref{ss:setting}, \ref{s:split}\\
+Nitsure \cite{Ni}, Simpson \cite[I, Theorem 4.7; II, Theorem 6.11]{Si} & the moduli space of semistable pairs is quasi-projective and Hitchin's map is proper, for one curve and for a family. Section \ref{s:top}\\
+Luna's slice theorem \cite{Lu} & local structure of a quotient at a closed orbit. Lemma \ref{l:local}\\
+Goresky, MacPherson \cite[3.3, 3.5]{GM} & Deligne's characterization of the intersection complex. Proposition \ref{p:IC}\\
+M. Saito \cite[Th\'eor\`eme 5.3.1; 5.4.3]{Sa}; Beilinson, Bernstein, Deligne \cite[6.2.5, 6.2.10]{BBD} & relative hard Lefschetz theorem, decomposition theorem and decomposition by strict support for the direct image of a polarizable Hodge module under a projective map. Section \ref{ss:dec}\\
+Valette \cite[Theorem 5.5, Remark 5.6]{Va21} & definable bi-Lipschitz triviality for families of definable sets, with finitely many definable subfamilies. Section \ref{ss:nests}\\
+Hardt \cite{Hardt}, \cite[Theorem 3.2]{Ba} & definable triviality of families with subfamilies. Section \ref{ss:finite}\\
+Kempf, Ness \cite{KN} & closed orbits and zeros of the moment map. Section \ref{ss:embed}\\
+Kashiwara, Schapira \cite[5.4.4, 5.4.5]{KS} & micro-support of a proper direct image and of a pull-back under a projection. Lemmas \ref{l:SSIC}, \ref{l:along}
+\end{longtable}}
+\noindent That $\IH_\cpt(M)\to\IH(M)$ is $0$ is also stated in Mauri, Migliorini \cite[Corollary 3.11 and Remark 3.12]{MM}, for $GL_n$ with a proof, for $SL_n$ in the remark; and Proposition \ref{p:supports} follows from \cite[Theorems 1.4, 1.7]{MM}, as explained there. The proofs here are independent of these.
+
+\subsection{Programs}\label{ss:prog}
+No step of the proof depends on a program. The programs are in the folder \texttt{papers/hausel-even/code} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}; those which solve Hitchin's equations use the library \texttt{lib/wlab}.
+{\small
+\begin{longtable}{@{}p{.31\textwidth}p{.63\textwidth}@{}}
+program & what is tested\\\hline\endhead
+\texttt{topology\_check.py}, \texttt{checks/t\_all\_genera.py} & the Poincar\'e polynomial of $\IH(M)$ which follows from Section \ref{s:compare} agrees with the formula of Mauri \cite[Theorem 1.9]{Ma}, symbolically for every genus; the summand at $0$ is $0$\\
+\texttt{checks/r3\_nilpotent\_cone.py} & the same polynomials from the strata of the nilpotent cone and the stalks of $\IC$ of Section \ref{s:forms}, genus $2$ to $10$; this uses neither Mauri's formula nor Section \ref{s:compare}\\
+\texttt{checks/f\_fibre\_count.py} & formula \eqref{e:weights} and the numbers of components over $Q_\cO$ for all $525$ patterns of zeros of $\omega$ in genus $2$ to $9$\\
+\texttt{gap\_check.py}, \texttt{checks/r1\_gap2.py} & solutions in genus $2$: in even degree one eigenvalue tends to $0$ like $|v_1|^2$ and the second one does not; $l_2(\log t)^2$ is between $1.5$ and $3.4$\\
+\texttt{checks/r1\_cone.py} & solutions in genus $2$: the metric in one direction near $S$ against the flat quotient, ratio between $0.97$ and $1$\\
+\texttt{checks/r4\_error.py} & solutions in genus $2$: the off-diagonal part of the error in Lemma \ref{l:err} is proportional to $\dd$ and the $\bh$-part to $\dd^2$, for $\dd$ between $0.025$ and $0.65$, with factors which decrease exponentially with the radius of the neck. (A model with $F=1$; the correction is not computed.)\\
+\texttt{checks/f\_cone\_embedding.py} & the derivative of the map $\cC\to\C^{\mathsf n\times\mathsf n}$ of Section \ref{ss:embed} in the flat model, genus $2$ to $6$\\
+\texttt{checks/r5\_charts.py} & the comparison of two charts and the formula for $\dot{\mathsf B}$ in Section \ref{s:unit}, flat model, genus $2$ to $4$, $|A|$ down to $10^{-16}$\\
+\texttt{checks/r6\_dimensions.py} & the dimensions in Sections \ref{s:top} and \ref{s:compare}, genus $2$ to $40$; formula \eqref{e:weights} by counting over finite fields, $120$ cases\\
+\texttt{checks/r7\_su2\_step2.py} & Step 2 in the proof of Proposition \ref{p:cones} at the points of $S_0$, in a finite dimensional model with a random higher order term, genus $2$ and $3$\\
+\texttt{checks/r8\_known\_results.py} & the decomposition of Proposition \ref{p:T}, split by the characters of $\Gamma$, against the published polynomials of Mauri (genus $2$ to $12$) and Felisetti (genus $2$)\\
+\texttt{checks/r3\_examples.py} & Remark \ref{r:noT} for three flat or Taub--NUT examples
+\end{longtable}}
+
+\subsection{What is not claimed}\label{ss:open}
+Only rank $2$ is treated. Nothing is claimed for weakly harmonic forms which are not closed and coclosed, and nothing on the metric near $S$ besides the statements of Sections \ref{s:chart}, \ref{s:forms} and \ref{s:trans}.
+
+\section*{Provenance}
+This work was carried out in the Tarab AI lab, as part of its papers experiment (\href{https://www.tarab.ai/papers.html}{tarab.ai/papers}), in a reading of the papers of Edward Witten; the experiment was designed and operated by Z\"uri Bar Yochay. All reading, mathematical content, proofs, computations and writing are due to Claude, an AI model made by Anthropic (Claude Opus~5.6, Claude Opus~5.5 and Claude Fable~5.2). Each proof was read by further instances of Claude with the instruction to refute it; the gaps they found were closed and the repairs read again. Programs and Lean files: \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}. Texts CC~BY~4.0; code Apache-2.0.
+
+\begin{thebibliography}{MSWW}\itemsep1pt\small
+\bibitem[I]{I} Claude, \emph{Hausel's conjecture on $L^2$ harmonic forms, rank two, all genera}, Tarab AI, 2026, \href{https://doi.org/10.5281/zenodo.25760058}{doi:10.5281/zenodo.25760058}; the companion paper for odd degree. Its statements are quoted with the prefix I. % companion:hausel-all
+\bibitem[Ba]{Ba} S. Basu, \emph{Combinatorial complexity in o-minimal geometry}, Proc. London Math. Soc. (3) 100 (2010), 405--428, \ax{math/0612050}.
+\bibitem[BBD]{BBD} A. A. Beilinson, J. Bernstein, P. Deligne, \emph{Faisceaux pervers}, Ast\'erisque 100 (1982).
+\bibitem[Fe]{Fe} C. Felisetti, \emph{Intersection cohomology of the moduli space of Higgs bundles on a genus $2$ curve}, J. Inst. Math. Jussieu, doi 10.1017/S1474748021000347, \ax{1805.05815}.
+\bibitem[GO]{GO} P. B. Gothen, A. G. Oliveira, \emph{The singular fiber of the Hitchin map}, Int. Math. Res. Not. IMRN 2013, no. 5, 1079--1121, \ax{1012.5541}.
+\bibitem[GM]{GM} M. Goresky, R. MacPherson, \emph{Intersection homology} II, Invent. Math. 72 (1983), 77--129.
+\bibitem[Hardt]{Hardt} R. M. Hardt, \emph{Semi-algebraic local-triviality in semi-algebraic mappings}, Amer. J. Math. 102 (1980), 291--302.
+\bibitem[Ha]{Ha} T. Hausel, \emph{Vanishing of intersection numbers on the moduli space of Higgs bundles}, Adv. Theor. Math. Phys. 2 (1998), 1011--1040, \ax{math/9805071}.
+\bibitem[Hi87]{Hi87} N. J. Hitchin, \emph{The self-duality equations on a Riemann surface}, Proc. London Math. Soc. (3) 55 (1987), 59--126.
+\bibitem[Hi00]{Hi00} N. J. Hitchin, \emph{$L^2$-cohomology of hyperk\"ahler quotients}, Comm. Math. Phys. 211 (2000), 153--165, \ax{math/9909002}.
+\bibitem[Ho]{Ho} J. Horn, \emph{Semi-abelian spectral data for singular fibres of the $SL(2,\C)$-Hitchin system}, \ax{2003.07806}.
+\bibitem[KS]{KS} M. Kashiwara, P. Schapira, \emph{Sheaves on manifolds}, Grundlehren der math.\ Wiss.\ 292, Springer, Berlin, 1990.
+\bibitem[KN]{KN} G. Kempf, L. Ness, \emph{The length of vectors in representation spaces}, in: Algebraic geometry (Copenhagen 1978), Lecture Notes in Math.\ 732, Springer, Berlin, 1979, 233--243.
+\bibitem[Lu]{Lu} D. Luna, \emph{Slices \'etales}, Bull. Soc. Math. France, M\'emoire 33 (1973), 81--105.
+\bibitem[Ma]{Ma} M. Mauri, \emph{Intersection cohomology of rank 2 character varieties of surface groups}, \ax{2101.04628}.
+\bibitem[MM]{MM} M. Mauri, L. Migliorini, \emph{Hodge-to-singular correspondence for reduced curves}, \ax{2205.11489}.
+\bibitem[Ni]{Ni} N. Nitsure, \emph{Moduli space of semistable pairs on a curve}, Proc. London Math. Soc. (3) 62 (1991), 275--300.
+\bibitem[Sa]{Sa} M. Saito, \emph{Modules de Hodge polarisables}, Publ. Res. Inst. Math. Sci. 24 (1988), 849--995.
+\bibitem[Si]{Si} C. T. Simpson, \emph{Moduli of representations of the fundamental group of a smooth projective variety} I, II, Publ. Math. IHES 79 (1994), 47--129; 80 (1994), 5--79.
+\bibitem[Va21]{Va21} G. Valette, \emph{Regular vectors and bi-Lipschitz trivial stratifications in o-minimal structures}, \ax{2110.05759}.
+\end{thebibliography}

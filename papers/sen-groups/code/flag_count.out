@@ -1,0 +1,19 @@
+m=(1,1) Q=2: number of maps 8, product formula 8, maps where D was not computed 0
+m=(1,1) Q=3: number of maps 54, product formula 54, maps where D was not computed 0
+   character of order 2: sum 0.000000+0.000000i, product formula 0
+m=(1,1) Q=5: number of maps 500, product formula 500, maps where D was not computed 0
+   character of order 2: sum 0.000000+0.000000i, product formula 0
+   character of order 4: sum -0.000000+0.000000i, product formula 0
+m=(2,1) Q=2: number of maps 24, product formula 24, maps where D was not computed 0
+m=(2,1) Q=3: number of maps 432, product formula 432, maps where D was not computed 0
+   character of order 2: sum 0.000000+0.000000i, product formula 0
+m=(1,2) Q=3: number of maps 432, product formula 432, maps where D was not computed 0
+   character of order 2: sum 0.000000+0.000000i, product formula 0
+m=(2,2) Q=2: number of maps 112, product formula 112, maps where D was not computed 0
+m=(2,2) Q=3: number of maps 4050, product formula 4050, maps where D was not computed 0
+   character of order 2: sum 486.000000+0.000000i, product formula 486
+m=(1,1) Q=7: number of maps 2058, product formula 2058, maps where D was not computed 0
+   character of order 2: sum 0.000000+0.000000i, product formula 0
+   character of order 3: sum 0.000000+0.000000i, product formula 0
+   character of order 6: sum -0.000000+0.000000i, product formula 0
+m=(3,1) Q=2: number of maps 96, product formula 96, maps where D was not computed 0

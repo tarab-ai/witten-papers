@@ -1,0 +1,8 @@
+N-dependence of all four coefficients as the inflow formula predicts, and int tr F^2 = integer - c/120: 139 of 139
+dim_H equal to 30 int tr F^2 + Delta eta + 128 as an integer, N = 1,2,3: 139 of 139
+control: the same test with the opposite sign, int tr F^2 = integer + c/120, passes in only 4 cases
+integer part of int tr F^2 at N = 0: [(5, 62), (6, 77)]
+trivial map E8 : int tr F^2 at N=1 = 6  dim_H for N=1,2,3 [308, 338, 368]  (alpha,beta,gamma,delta) at N=1 in units of 1/24, 1/48, 1/5760, 1/5760: 200436 -3372 2156 -1232  tensors 24
+19* SU(2) : int tr F^2 at N=1 = 88/15  dim_H for N=1,2,3 [211, 241, 271]  (alpha,beta,gamma,delta) at N=1 in units of 1/24, 1/48, 1/5760, 1/5760: 146963 -2701 1477 -844  tensors 18
+A SU(2) : int tr F^2 at N=1 = 6  dim_H for N=1,2,3 [215, 245, 275]  (alpha,beta,gamma,delta) at N=1 in units of 1/24, 1/48, 1/5760, 1/5760: 194567 -3121 1505 -860  tensors 19
+B SU(2)×U(1) : int tr F^2 at N=1 = 361/60  dim_H for N=1,2,3 [216, 246, 276]  (alpha,beta,gamma,delta) at N=1 in units of 1/24, 1/48, 1/5760, 1/5760: 201160 -3176 1512 -864  tensors 19

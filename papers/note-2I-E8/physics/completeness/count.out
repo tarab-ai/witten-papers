@@ -1,0 +1,6 @@
+Levi types (E8 has 41 classes of parabolic subgroups of W): 41
+classes of Levi subgroups: 41
+classes with no E-type factor: 130
+classes with an E-type factor (upper bound from Lusztig): {'E6': 2, 'E7': 2, 'A1+E6': 4, 'E8': 1}
+upper bound = lower bound (different data) for every Levi type: True []
+TOTAL number of conjugacy classes: 139

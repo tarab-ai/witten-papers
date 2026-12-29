@@ -1,0 +1,14 @@
+genus 2: formula agrees, top coefficients (odd, even) (2, 17), expected (2, 17)
+   P(M_1) = 2*t**6 + 34*t**5 + 2*t**4 + 4*t**3 + t**2 + 1 
+   IP(M_0) = 17*t**6 + 17*t**4 + t**2 + 1
+genus 3: formula agrees, top coefficients (odd, even) (3, 66), expected (3, 66)
+genus 4: formula agrees, top coefficients (odd, even) (4, 259), expected (4, 259)
+genus 5: formula agrees, top coefficients (odd, even) (5, 1028), expected (5, 1028)
+genus 6: formula agrees, top coefficients (odd, even) (6, 4101), expected (6, 4101)
+genus 7: formula agrees, top coefficients (odd, even) (7, 16390), expected (7, 16390)
+genus 8: formula agrees, top coefficients (odd, even) (8, 65543), expected (8, 65543)
+genus 9: formula agrees, top coefficients (odd, even) (9, 262152), expected (9, 262152)
+genus 10: formula agrees, top coefficients (odd, even) (10, 1048585), expected (10, 1048585)
+genus 11: formula agrees, top coefficients (odd, even) (11, 4194314), expected (11, 4194314)
+genus 12: formula agrees, top coefficients (odd, even) (12, 16777227), expected (12, 16777227)
+ALL AGREE

@@ -1,0 +1,12 @@
+A1+A1          permutations of equal factors induced by N_G(L): 2 of 2;  choices  4 -> classes 3  (count.py: 3)
+A1+A1+A1       permutations of equal factors induced by N_G(L): 6 of 6;  choices  8 -> classes 4  (count.py: 4)
+A1+A1+A2       permutations of equal factors induced by N_G(L): 2 of 2;  choices  8 -> classes 6  (count.py: 6)
+A1+A1+A1+A1    permutations of equal factors induced by N_G(L): 24 of 24;  choices 16 -> classes 5  (count.py: 5)
+A2+A2          permutations of equal factors induced by N_G(L): 2 of 2;  choices  4 -> classes 3  (count.py: 3)
+A1+A2+A2       permutations of equal factors induced by N_G(L): 2 of 2;  choices  8 -> classes 6  (count.py: 6)
+A1+A1+A1+A2    permutations of equal factors induced by N_G(L): 6 of 6;  choices 16 -> classes 8  (count.py: 8)
+A1+A1+A3       permutations of equal factors induced by N_G(L): 2 of 2;  choices  8 -> classes 6  (count.py: 6)
+A1+A1+A4       permutations of equal factors induced by N_G(L): 2 of 2;  choices  4 -> classes 3  (count.py: 3)
+A1+A1+A2+A2    permutations of equal factors induced by N_G(L): 4 of 4;  choices 16 -> classes 9  (count.py: 9)
+A3+A3          permutations of equal factors induced by N_G(L): 2 of 2;  choices  4 -> classes 3  (count.py: 3)
+all permutations of isomorphic factors occur: 41 of 41 types;  product formula = count: 41 of 41 ;  sum 139

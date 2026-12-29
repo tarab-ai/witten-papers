@@ -1,0 +1,48 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# RIGOROUS. lib_check.py 0 80
+distance of N(t0), F(t0) to the cone frame: 9.0e-03 5.9e-03
+cell 0, largest relative difference from the table so far 0.0e+00
+cell 10, largest relative difference from the table so far 0.0e+00
+cell 20, largest relative difference from the table so far 0.0e+00
+cell 30, largest relative difference from the table so far 0.0e+00
+cell 40, largest relative difference from the table so far 0.0e+00
+cell 50, largest relative difference from the table so far 0.0e+00
+cell 60, largest relative difference from the table so far 0.0e+00
+cell 70, largest relative difference from the table so far 0.0e+00
+cell 80, largest relative difference from the table so far 0.0e+00
+cells 0..80 of 223 largest relative difference from the table 0.0e+00
+verified: 2-norms 1685448 (n = 4 or 8), inverses 210683 with |M^{-1} - X|/|X| <= 9.5e-14, smallest singular values 421362, frames 210681 with |Q^T Q - 1| <= 1.8e-15, |N - Q Q^T N|/|N| <= 9.1e-16 ; smallest pivot / trace 2.8e-10
+# lib_check.py 81 155
+distance of N(t0), F(t0) to the cone frame: 9.0e-03 5.9e-03
+cell 90, largest relative difference from the table so far 0.0e+00
+cell 100, largest relative difference from the table so far 0.0e+00
+cell 110, largest relative difference from the table so far 0.0e+00
+cell 120, largest relative difference from the table so far 0.0e+00
+cell 130, largest relative difference from the table so far 0.0e+00
+cell 140, largest relative difference from the table so far 0.0e+00
+cell 150, largest relative difference from the table so far 0.0e+00
+cells 81..155 of 223 largest relative difference from the table 0.0e+00
+verified: 2-norms 1739032 (n = 4 or 8), inverses 217381 with |M^{-1} - X|/|X| <= 9.5e-14, smallest singular values 434758, frames 217379 with |Q^T Q - 1| <= 1.9e-15, |N - Q Q^T N|/|N| <= 1.0e-15 ; smallest pivot / trace 2.4e-10
+# lib_check.py 156 222
+distance of N(t0), F(t0) to the cone frame: 9.0e-03 5.9e-03
+cell 160, largest relative difference from the table so far 0.0e+00
+cell 170, largest relative difference from the table so far 0.0e+00
+cell 180, largest relative difference from the table so far 0.0e+00
+cell 190, largest relative difference from the table so far 0.0e+00
+cell 200, largest relative difference from the table so far 0.0e+00
+cell 210, largest relative difference from the table so far 0.0e+00
+   layer: relative change of om 1.4e-04    layer: relative change of om 1.4e-04 cell 220, largest relative difference from the table so far 0.0e+00
+   layer: relative change of om 1.4e-04    layer: relative change of om 1.4e-04 cells 156..222 of 223 largest relative difference from the table 0.0e+00
+verified: 2-norms 2863064 (n = 4 or 8), inverses 357885 with |M^{-1} - X|/|X| <= 9.5e-14, smallest singular values 715766, frames 357883 with |Q^T Q - 1| <= 2.1e-15, |N - Q Q^T N|/|N| <= 1.1e-15 ; smallest pivot / trace 2.5e-10
+# lib_check.py layer
+distance of N(t0), F(t0) to the cone frame: 9.0e-03 5.9e-03
+|Delta| <= 9.19e-05, |d Delta| <= 4.95e-03, |d_t(s Delta)| <= 1.14e-03, |P||tau| <= 1.0e-09
+cell 219 t 5.8333..5.9167  new/table: ia 0.98655 ic 0.99021 ib 0.99786 om 0.99995 cT 0.99072 ratio_om 0.67176 D0 0.63523 D1 0.60445   D0 4.31e-03 + 4.4e-07, D1 3.42e-03 + 3.4e-07
+cell 220 t 5.9167..5.9583  new/table: ia 0.98648 ic 0.99020 ib 0.99783 om 0.99995 cT 0.99063 ratio_om 0.66954 D0 0.62691 D1 0.59497   D0 3.64e-03 + 3.8e-07, D1 2.91e-03 + 3.0e-07
+cell 221 t 5.9583..5.9792  new/table: ia 0.98647 ic 0.99020 ib 0.99782 om 0.99995 cT 0.99061 ratio_om 0.66865 D0 0.62152 D1 0.59138   D0 3.40e-03 + 3.5e-07, D1 2.73e-03 + 2.8e-07
+cell 222 t 5.9792..6.0000  new/table: ia 0.98651 ic 0.99020 ib 0.99782 om 0.99995 cT 0.99061 ratio_om 0.66864 D0 0.62160 D1 0.59111   D0 3.34e-03 + 3.5e-07, D1 2.68e-03 + 2.8e-07
+sup |N~| <= 1.1194, |d N| <= 5.282, |N_t| <= 0.296
+the factor 2 in junction.layer: needed for |d|: sqrt2 |N| + sup(|kap|/|d kap|) |d N| = 1.798 <= 2 ; for the tau-part 13.2|N| + |N_t| + 1.85|N| = 17.1 <= 30
+largest quotients: ia 0.98655 ic 0.99021 ib 0.99786 om 0.99995 cT 0.99072 ratio_om 0.67176 D0 0.63523 D1 0.60445
+verified: 2-norms 212652 (n = 4 or 8), inverses 23630 with |M^{-1} - X|/|X| <= 9.5e-14, smallest singular values 47256, frames 23628 with |Q^T Q - 1| <= 1.9e-15, |N - Q Q^T N|/|N| <= 1.0e-15 ; smallest pivot / trace 2.8e-10

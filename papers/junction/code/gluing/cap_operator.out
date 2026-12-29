@@ -1,0 +1,6 @@
+# Context (true and complete): mathematics, calibrated geometry (Cayley four-folds in flat eight-space, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+vacuum w = 0 e^{-s}: ratio defect / formula in [0.99988, 1.00018]
+vacuum w = 0.01 e^{-s}: ratio defect / formula in [0.96664, 1.01077]
+vacuum w = 0.001 e^{-s}: ratio defect / formula in [0.99947, 1.00054]
+3. fit of the linear terms by the 16 minors of order 3: samples 128, residual 6.7e-15 relative to 5.1e+00; rank 16; coefficients in {0,+-1}: True

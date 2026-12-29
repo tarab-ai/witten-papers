@@ -1,0 +1,49 @@
+--- case 3 of 7 (10.6 s)
+l    7 n 16 |alpha| 2.0e-03 s 0.0  D 9.9450e-02  D/|alpha| 49.7298  D/(D0 cosh 4s) 1.0000  lambda_1 A/D 1.0026  lambda_2 0.1928
+l    7 n 16 |alpha| 2.0e-03 s 0.1  D 1.0723e-01  D/|alpha| 53.6226  D/(D0 cosh 4s) 0.9974  lambda_1 A/D 1.0028  lambda_2 0.1928
+l    7 n 16 |alpha| 2.0e-03 s 0.2  D 1.3167e-01  D/|alpha| 65.8431  D/(D0 cosh 4s) 0.9900  lambda_1 A/D 1.0035  lambda_2 0.1928
+l    7 n 16 |alpha| 2.0e-03 s 0.4  D 2.4620e-01  D/|alpha| 123.1115  D/(D0 cosh 4s) 0.9605  lambda_1 A/D 1.0065  lambda_2 0.1928
+l    7 n 16 |alpha| 2.0e-03 s 0.6  D 4.9884e-01  D/|alpha| 249.4457  D/(D0 cosh 4s) 0.9027  lambda_1 A/D 1.0133  lambda_2 0.1928
+l    7 n 16 |alpha| 2.0e-03 s 0.8  D 9.7645e-01  D/|alpha| 488.2736  D/(D0 cosh 4s) 0.7991  lambda_1 A/D 1.0260  lambda_2 0.1928
+--- case 1 of 7 (11.2 s)
+l    7 n 16 |alpha| 2.0e-02 s 0.0  D 9.0390e-01  D/|alpha| 45.2385  D/(D0 cosh 4s) 1.0000  lambda_1 A/D 1.0241  lambda_2 0.1936
+l    7 n 16 |alpha| 2.0e-02 s 0.1  D 9.5654e-01  D/|alpha| 47.8733  D/(D0 cosh 4s) 0.9789  lambda_1 A/D 1.0255  lambda_2 0.1936
+l    7 n 16 |alpha| 2.0e-02 s 0.2  D 1.1142e+00  D/|alpha| 55.7635  D/(D0 cosh 4s) 0.9217  lambda_1 A/D 1.0297  lambda_2 0.1936
+l    7 n 16 |alpha| 2.0e-02 s 0.4  D 1.7302e+00  D/|alpha| 86.5951  D/(D0 cosh 4s) 0.7427  lambda_1 A/D 1.0463  lambda_2 0.1936
+l    7 n 16 |alpha| 2.0e-02 s 0.6  D 2.6546e+00  D/|alpha| 132.8599  D/(D0 cosh 4s) 0.5285  lambda_1 A/D 1.0713  lambda_2 0.1936
+l    7 n 16 |alpha| 2.0e-02 s 0.8  D 3.6788e+00  D/|alpha| 184.1169  D/(D0 cosh 4s) 0.3312  lambda_1 A/D 1.0990  lambda_2 0.1935
+--- case 5 of 7 (9.9 s)
+l    7 n 16 |alpha| 2.0e-04 s 0.0  D 1.0046e-02  D/|alpha| 50.2288  D/(D0 cosh 4s) 1.0000  lambda_1 A/D 1.0003  lambda_2 0.1927
+l    7 n 16 |alpha| 2.0e-04 s 0.1  D 1.0857e-02  D/|alpha| 54.2866  D/(D0 cosh 4s) 0.9997  lambda_1 A/D 1.0003  lambda_2 0.1927
+l    7 n 16 |alpha| 2.0e-04 s 0.2  D 1.3422e-02  D/|alpha| 67.1084  D/(D0 cosh 4s) 0.9990  lambda_1 A/D 1.0004  lambda_2 0.1927
+l    7 n 16 |alpha| 2.0e-04 s 0.4  D 2.5784e-02  D/|alpha| 128.9220  D/(D0 cosh 4s) 0.9958  lambda_1 A/D 1.0007  lambda_2 0.1927
+l    7 n 16 |alpha| 2.0e-04 s 0.6  D 5.5213e-02  D/|alpha| 276.0664  D/(D0 cosh 4s) 0.9891  lambda_1 A/D 1.0015  lambda_2 0.1927
+l    7 n 16 |alpha| 2.0e-04 s 0.8  D 1.2029e-01  D/|alpha| 601.4455  D/(D0 cosh 4s) 0.9746  lambda_1 A/D 1.0032  lambda_2 0.1927
+--- case 2 of 7 (26.4 s)
+l    7 n 24 |alpha| 2.0e-02 s 0.0  D 9.0370e-01  D/|alpha| 45.2286  D/(D0 cosh 4s) 1.0000  lambda_1 A/D 1.0241  lambda_2 0.1936
+l    7 n 24 |alpha| 2.0e-02 s 0.1  D 9.5633e-01  D/|alpha| 47.8627  D/(D0 cosh 4s) 0.9789  lambda_1 A/D 1.0255  lambda_2 0.1936
+l    7 n 24 |alpha| 2.0e-02 s 0.2  D 1.1139e+00  D/|alpha| 55.7509  D/(D0 cosh 4s) 0.9217  lambda_1 A/D 1.0297  lambda_2 0.1936
+l    7 n 24 |alpha| 2.0e-02 s 0.4  D 1.7298e+00  D/|alpha| 86.5745  D/(D0 cosh 4s) 0.7427  lambda_1 A/D 1.0463  lambda_2 0.1936
+l    7 n 24 |alpha| 2.0e-02 s 0.6  D 2.6540e+00  D/|alpha| 132.8267  D/(D0 cosh 4s) 0.5285  lambda_1 A/D 1.0713  lambda_2 0.1935
+l    7 n 24 |alpha| 2.0e-02 s 0.8  D 3.6778e+00  D/|alpha| 184.0692  D/(D0 cosh 4s) 0.3312  lambda_1 A/D 1.0990  lambda_2 0.1935
+--- case 4 of 7 (26.8 s)
+l    7 n 24 |alpha| 2.0e-03 s 0.0  D 9.9429e-02  D/|alpha| 49.7191  D/(D0 cosh 4s) 1.0000  lambda_1 A/D 1.0026  lambda_2 0.1928
+l    7 n 24 |alpha| 2.0e-03 s 0.1  D 1.0721e-01  D/|alpha| 53.6111  D/(D0 cosh 4s) 0.9974  lambda_1 A/D 1.0028  lambda_2 0.1928
+l    7 n 24 |alpha| 2.0e-03 s 0.2  D 1.3165e-01  D/|alpha| 65.8290  D/(D0 cosh 4s) 0.9900  lambda_1 A/D 1.0035  lambda_2 0.1928
+l    7 n 24 |alpha| 2.0e-03 s 0.4  D 2.4615e-01  D/|alpha| 123.0848  D/(D0 cosh 4s) 0.9605  lambda_1 A/D 1.0065  lambda_2 0.1928
+l    7 n 24 |alpha| 2.0e-03 s 0.6  D 4.9873e-01  D/|alpha| 249.3903  D/(D0 cosh 4s) 0.9027  lambda_1 A/D 1.0132  lambda_2 0.1928
+l    7 n 24 |alpha| 2.0e-03 s 0.8  D 9.7623e-01  D/|alpha| 488.1612  D/(D0 cosh 4s) 0.7991  lambda_1 A/D 1.0260  lambda_2 0.1927
+--- case 6 of 7 (23.4 s)
+l    7 n 24 |alpha| 2.0e-04 s 0.0  D 1.0044e-02  D/|alpha| 50.2181  D/(D0 cosh 4s) 1.0000  lambda_1 A/D 1.0003  lambda_2 0.1927
+l    7 n 24 |alpha| 2.0e-04 s 0.1  D 1.0855e-02  D/|alpha| 54.2750  D/(D0 cosh 4s) 0.9997  lambda_1 A/D 1.0003  lambda_2 0.1927
+l    7 n 24 |alpha| 2.0e-04 s 0.2  D 1.3419e-02  D/|alpha| 67.0941  D/(D0 cosh 4s) 0.9990  lambda_1 A/D 1.0004  lambda_2 0.1927
+l    7 n 24 |alpha| 2.0e-04 s 0.4  D 2.5779e-02  D/|alpha| 128.8945  D/(D0 cosh 4s) 0.9958  lambda_1 A/D 1.0007  lambda_2 0.1927
+l    7 n 24 |alpha| 2.0e-04 s 0.6  D 5.5201e-02  D/|alpha| 276.0073  D/(D0 cosh 4s) 0.9891  lambda_1 A/D 1.0015  lambda_2 0.1927
+l    7 n 24 |alpha| 2.0e-04 s 0.8  D 1.2026e-01  D/|alpha| 601.3160  D/(D0 cosh 4s) 0.9746  lambda_1 A/D 1.0032  lambda_2 0.1927
+--- case 7 of 7 (15.8 s)
+l   14 n 16 |alpha| 2.0e-04 s 0.0  D 1.0043e-02  D/|alpha| 50.2149  D/(D0 cosh 4s) 1.0000  lambda_1 A/D 1.0002  lambda_2 0.0483
+l   14 n 16 |alpha| 2.0e-04 s 0.1  D 1.0854e-02  D/|alpha| 54.2680  D/(D0 cosh 4s) 0.9997  lambda_1 A/D 1.0003  lambda_2 0.0483
+l   14 n 16 |alpha| 2.0e-04 s 0.2  D 1.3414e-02  D/|alpha| 67.0727  D/(D0 cosh 4s) 0.9987  lambda_1 A/D 1.0003  lambda_2 0.0483
+l   14 n 16 |alpha| 2.0e-04 s 0.4  D 2.5750e-02  D/|alpha| 128.7531  D/(D0 cosh 4s) 0.9948  lambda_1 A/D 1.0006  lambda_2 0.0483
+l   14 n 16 |alpha| 2.0e-04 s 0.6  D 5.5049e-02  D/|alpha| 275.2449  D/(D0 cosh 4s) 0.9864  lambda_1 A/D 1.0013  lambda_2 0.0483
+l   14 n 16 |alpha| 2.0e-04 s 0.8  D 1.1950e-01  D/|alpha| 597.5250  D/(D0 cosh 4s) 0.9685  lambda_1 A/D 1.0028  lambda_2 0.0483

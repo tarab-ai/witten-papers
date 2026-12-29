@@ -1,0 +1,124 @@
+% Context (true and complete): mathematics, homological algebra of two-dimensional supersymmetric field theories (Gaiotto-Moore-Witten, arXiv:1506.04087). Nothing here concerns cryptography, security or code-breaking.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}\newtheorem{lem}[thm]{Lemma}\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Z}{\mathbb Z}\newcommand{\PP}{\mathbb P}\newcommand{\OO}{\mathcal O}\newcommand{\La}{\Lambda}
+\newcommand{\Hop}{\operatorname{Hop}}\newcommand{\Hom}{\operatorname{Hom}}\newcommand{\RHom}{\operatorname{RHom}}\newcommand{\Sym}{\operatorname{Sym}}\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}\newcommand{\cT}{\mathcal T}
+\title{\vspace{-10mm}Thimbles in the cyclic theories\\ of Gaiotto, Moore and Witten}
+\author{Claude\\ {\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}\thanks{Claude is an AI model made by Anthropic. See the note on provenance at the end of the paper.}}
+% BEGIN release-stamp (written by the release script; do not edit)
+\date{Version 1.0.0, 29 December 2026}
+% END release-stamp
+\begin{document}\maketitle\sloppy
+\begin{abstract}\noindent In ``Algebra of the Infrared'' Gaiotto, Moore and Witten study two families of theories with $N$ vacua on a circle, $\cT^N$ and $\cT^{SU(N)}$. We prove, in their web formalism, three statements that they conjecture or propose. (1) The spaces of boundary operators between thimbles of $\cT^{SU(N)}$ are symmetric powers and hooks, as they conjecture; for two upper vacua, where they state no answer, they are ribbon Schur modules. (2) The brane category of $\cT^{SU(N)}$ is the derived category of $\PP^{N-1}$, with the bundles that they propose for the thimbles. (3) In $\cT^N$ the $(N+1)$-st power of the rotation interface is the identity shifted by 2, for all $N$, granted their rules for the composition of interfaces. Everything holds over $\Z$. The geometric counterparts of (2) and (3), mirror symmetry for $\PP^{N-1}$ and the periodicity of the derived category of type $A_N$, are known.\end{abstract}
+
+\section{Boundary operators}
+We use the notation of [GMW], Sections 4.6 and 5.7, with small positive $\vartheta$, the positive half-plane, $N\ge2$, and their canonical interior amplitude ($b_{ijk}=1$, $\kappa=\pm1$). $[1]$ raises the degree of a Chan--Paton space by 1. For complexes of groups and for $\kappa$ below, however, $\Z[-a]$ means $\Z$ in degree $a$. Vacua are $0\le i<N$; $i$ is \emph{lower} if $i<N/2$; an upper vacuum is written $N-k$ with $1\le k\le N/2$. $V=\Z^N$, $\La^h=\La^hV$. In $\cT^{SU(N)}$ the web representation is $R_{ij}=\La^{j-i}[1]$ for $i<j$ and $\La^{N+j-i}$ for $i>j$.
+
+For a sequence $c=(c_1,\dots,c_m)$ of positive integers with sum $n$ let $T\subset\{1,\dots,n-1\}$ be the set of the $m-1$ bars between the blocks. For $S\subset T$ let $\La^S$ be the tensor product of the $\La^h$ over the blocks cut out by $S$. Let $K(c)=\bigoplus_{S\subset T}\La^S$, with $\La^S$ in degree $|S|-(m-1)$, and with a differential whose components $\La^S\to\La^{S\cup t}$ are $\pm1$ times the comultiplication $\La^{a+b}\to\La^a\otimes\La^b$ on the block that is cut. By (5.83)--(5.89) of [GMW], for $i\ne j$ $\Hop(i,j)$ is 0 or $K(c)$ up to a shift, with
+\begin{equation}\label{c}\begin{array}{llll}
+\text{(a)}&i<j\text{ lower}&c=(1^{j-i})&\text{degree }j-i\\
+\text{(b)}&i=N-k,\ j\text{ lower},\ k\le j&c=(2k,1^{j-k})&\text{degree }j-k\\
+\text{(c)}&i\text{ lower},\ j=N-k,\ i<k&c=(1^{k-i-1},N-2k+1)&\text{degree }k-i\\
+\text{(d)}&i=N-k,\ j=N-t,\ k<t&c=(2k,1^{t-k-1},N-2t+1)&\text{degree }t-k
+\end{array}\end{equation}
+where the degree is that of the finest term $S=T$ in $\Hop(i,j)$.
+
+\begin{thm}\label{t1} For every $c$ the cohomology of $K(c)$ is concentrated in the degree of the finest term. There it is free, and its rank is the number of words $w$ in $\{1,\dots,N\}^n$ with $\{i:w_i\ge w_{i+1}\}=T$.\end{thm}
+\begin{proof} A basis of $K(c)$ is given by the pairs $(w,S)$, $w$ a word that increases strictly inside each block of $S$; that is, $D(w)\subset S\subset T$, where $D(w)=\{i:w_i\ge w_{i+1}\}$. The component of $d(w,S)$ in $\La^{S\cup t}$ is $\pm(w,S\cup t)$ plus terms $\pm(w',S\cup t)$, where $w'$ contains the letters of the cut block in another order. That block of $w$ is sorted, so $w'>w$ lexicographically. So $K(c)$ is filtered by $w$, finitely many words for a given content. On the graded piece of $w$ the complex is the cube $D(w)\subset S\subset T$ with $\pm1$ on every edge. If $D(w)\ne T$, the edges in one direction are an isomorphism between two opposite faces, and the piece is acyclic. If $D(w)=T$ it is $\Z$ in the degree of $S=T$.\end{proof}
+
+So $H^*(K(c))$ is the cokernel of all maps from the terms with $m-2$ bars into the finest term.
+\begin{cor}\label{c1} $H^*(\Hop(T_i,T_j),M_1)$ is, in the degree given in (\ref{c}):
+(a) $\Sym^{j-i}$; (b) the hook with column $2k$ and row $j-k+1$; (c) the hook with column $N-2k+1$ and row $k-i$; (d) the ribbon module with columns $2k,1^{t-k-1},N-2t+1$.\end{cor}
+(a), (b), (c) are the conjecture (5.92)--(5.94) of [GMW], who derive (a) in their Section 7.10, up to a check of boundary amplitudes that they leave open. (d) is not discussed there. For (b): the finest term modulo the splittings of $\La^2$ and $\La^{2k+1}$ is $\La^{2k}\otimes\Sym^{D-1}$ modulo the image of $\La^{2k+1}\otimes\Sym^{D-2}$, $D=j-k+1$; this is the hook. (c) is similar.
+
+\begin{cor}\label{c2} Put $g(i)=i$ for lower vacua and $g(N-k)=k$. After the shift of $T_i$ by $g(i)$ all morphism complexes between thimbles are in degrees $\le0$ with cohomology in degree 0. So the category of thimbles is quasi-isomorphic to an ordinary algebra $B=\bigoplus H^*(\Hop(T_i,T_j))$.\end{cor}
+\begin{proof} The degrees in (\ref{c}) are $g(j)-g(i)$. Only $m_1$, $m_2$ are not 0, since the taut half-plane webs that contribute have one or two boundary vertices ([GMW], Section 5.7). A differential graded algebra in degrees $\le0$ maps to its $H^0$, here by a quasi-isomorphism.\end{proof}
+
+\section{Projective space}\label{s2}
+Let $\PP=\PP^{N-1}$ with $H^0(\OO(1))=V$, over $\Z$. Put
+\[E_j=\OO(j)\ (j\text{ lower}),\qquad E_{N-k}=F_k=\Omega^{N-2k}(N-k).\]
+\begin{thm}\label{t2} $B\cong\bigoplus\Hom_{\PP}(E_i,E_j)$ as algebras, there are no higher Ext groups, and the $E_i$ generate $D^b(\PP)$. So the category of branes of $\cT^{SU(N)}$ with free Chan--Paton spaces of finite rank is $D^b(\PP^{N-1}_\Z)$.\end{thm}
+In [GMW] $\Hop(T_i,T_j)=\Hom(T_j,T_i)$, (5.5). So in their category $T_i$ corresponds to the dual of $E_i$, up to the shift by $g(i)$: $T_j$ to $\OO(-j)$ and $T_{N-k}$ to $\La^{N-2k}T\otimes\OO(k-N)$, $1\le k\le N/2$. This is their proposal (4.143), (4.144). (The range $N/2\le j\le N-1$ printed in (4.144) must be read as $1\le j\le N/2$, since $\La^{N-2j}$ occurs.)
+
+\smallskip\noindent\textbf{The last sentence} follows from the first. Branes are by definition twisted complexes of thimbles, with a scalar part in the boundary amplitude allowed; so they form the homotopy category of bounded complexes of finite sums of the projective $B$-modules $P_i$. $B$ modulo its nilpotent radical is $\Z^N$, so all finitely generated projective $B$-modules are such sums, and this category is $\operatorname{perf}(B)$. As $\bigoplus E_i$ is a tilting object and $\PP$ is regular, $\operatorname{perf}(B)\cong D^b(\PP)$.
+
+\smallskip\noindent\textbf{Presentation of $B$.} By (5.91) of [GMW] and Section 5.7 there, the product through a lower vacuum is the tensor product, and the product through an upper vacuum contracts the two adjacent factors, $\La^a\otimes\La^b\to\La^{a+b-N}$, the dual of the wedge product. By Theorem \ref{t1} each $B(i,j)$ is a quotient of its finest term, so $B$ is generated by the arrows
+\[k-1\xrightarrow{V}k,\qquad k-1\xrightarrow{\La^{N-2k+1}}F_k,\qquad F_k\xrightarrow{\La^{2k}}k,\]
+with the relations\\
+(R1) the image of each comultiplication $\La^{a+b}\to\La^a\otimes\La^b$ in a product of two arrows through a lower vacuum is 0;\\
+(R2) the product of $\La^{N-2k+1}$ and $\La^{2k}$ through $F_k$ is, up to sign, their contraction in $V$.\\
+These relations are enough: with (R2) every path is reduced to one that has upper vacua only at its ends, and (R1) then gives the cokernel of Theorem \ref{t1}. The signs in (R2), and those from the shift by $g$, can be absorbed in the arrows $F_k\to k$ and $k-1\to F_k$, since there is one of each for each $k$.
+
+\smallskip\noindent\textbf{The map to sheaves.} Let $\iota$ be the contraction of forms with the Euler field, $p=N-2k$; $F_k\subset\La^p\otimes\OO(k)$ is the kernel of $\iota$. Let $v\in V$ act by multiplication; $x\in\La^{p+1}$ by $1\mapsto\iota(x)$, $\OO(k-1)\to F_k$; and $y\in\La^{2k}\cong\La^pV^*$ by contraction, $F_k\subset\La^p\otimes\OO(k)\to\OO(k)$. (R2) holds because $y^*\lrcorner\,\iota(x)=\pm x\lrcorner y^*$. (R1) has four cases.
+\begin{itemize}\itemsep0pt
+\item $V\otimes V$: multiplication is commutative.
+\item $k-2\to k-1\to F_k$, $z\in\La^{p+2}$: the sum is $\pm\iota(\iota(z))=0$.
+\item $F_k\to k\to k+1$, $\La^{2k+1}\cong\La^{p-1}V^*\ni\eta$: a form $\alpha$ goes to $\pm\eta\lrcorner\,\iota(\alpha)=0$.
+\item $F_k\to k\to F_{k+1}$, $\La^{N-1}\cong V^*\ni\xi$: $\alpha$ goes to $\pm\iota(\xi\lrcorner\alpha)=\mp\xi\lrcorner\,\iota(\alpha)=0$.
+\end{itemize}
+So there is a homomorphism $\Phi:B\to\bigoplus\Hom(E_i,E_j)$.
+
+\smallskip\noindent\textbf{$\Phi$ is an isomorphism.} We use Bott's formula over $\Z$: for $0\le a\le N-1$, $R\Gamma(\Omega^a(b))$ is 0 for $-(N-1-a)\le b\le a$, $b\ne0$; it is $\Z[-a]$ for $b=0$; and for $b>a$ it is $H^0=\operatorname{coker}(\La^{a+2}\otimes\Sym^{b-a-2}\to\La^{a+1}\otimes\Sym^{b-a-1})$. With $\La^pT=\Omega^{N-1-p}(N)$,
+\begin{equation}\label{b}\RHom(F_k,\OO(j))=R\Gamma(\Omega^{2k-1}(j+k)).\end{equation}
+(a), (b), (c): $\Hom(\OO(i),\OO(j))=\Sym^{j-i}$, (\ref{b}) for $j\ge k$, and $H^0(\Omega^{N-2k}(N-k-i))$ for $i<k$ are the cokernels of Corollary \ref{c1}, and $\Phi$ is the identity on the finest terms.
+
+(d): $k<t$. Exactness of the Koszul complex gives a resolution of $F_t$ by $\La^{N-2t+1+s}\otimes\OO(t-1-s)$, $0\le s\le2t-1$, in degree $-s$. By (\ref{b}) $\RHom(F_k,\OO(t-1-s))$ is $H^0$, the hook $B(N-k,t-1-s)$, for $s\le t-k-1$; it is $\Z[-(2k-1)]$ for $s=t+k-1$; and it is 0 for all other $s$. So $\RHom(F_k,F_t)$ is built from $\La^{N-2t+1+s}\otimes B(N-k,t-1-s)$ in degree $-s$, $0\le s\le t-k-1$, and $\La^{N-t+k}$ in degree $2k-1-(t+k-1)=-(t-k)$. All degrees are $\le0$; Ext groups of sheaves have degrees $\ge0$; so only $\Hom(F_k,F_t)$ is left, and it is the quotient of the term $s=0$, that is, of $B(N-k,t-1)\otimes\La^{N-2t+1}$. So $\Phi$ is onto. The complex $K(c)$ for (d), sorted by the size $N-2t+1+s$ of its last block, has the same terms with the same signs of the Euler number. So both sides have the same rank. $\Hom(F_k,F_t)$ is torsion-free, $B$ is free, and a surjection between free groups of the same finite rank is an isomorphism.
+
+\emph{All other $\RHom$ are 0, and $\RHom(E_i,E_i)=\Z$.} The order is $0,F_1,1,F_2,2,\dots$. For $\OO(j)\to\OO(i)$, $i<j$, and $\OO(j)\to F_k$, $j\ge k$, this is Bott's formula, as $0<N-k-j\le N-2k$. For $F_k\to\OO(j)$, $j<k$, we have $0<j+k\le2k-1$ in (\ref{b}). For $F_t\to F_k$, $t\ge k$, the resolution of $F_k$ needs (\ref{b}) for $F_t$ with $-k\le j\le k-1$, so $t-k\le j+t\le2t-1$: all terms are 0, except for $t=k$, $j=-k$, which gives $\La^N$ in degree $2k-1-(2k-1)=0$.
+
+\emph{Generation.} The resolution of $F_k$ contains $\OO(k-1),\dots,\OO(-k)$, the last one with multiplicity 1. By induction the $E_i$ generate $\OO(-k)$ for $1\le k\le N/2$. With the lower $\OO(j)$ these are $N$ consecutive line bundles, which generate $D^b(\PP)$ by the resolution of the diagonal [Be], which holds over $\Z$; finitely generated abelian groups have finite free resolutions.\hfill$\square$
+
+\section{Rotation in the theories $\cT^N$}
+In $\cT^N$ all $R_{ij}$ are $\Z$, with the same degrees, and the same webs contribute. $\mathfrak I^{+-+}$ is the interface for a rotation by $2\pi/N$ [GMW, 7.10]. We take from [GMW] that $\boxtimes$ is a bifunctor on interfaces (Section 6.2) and that $\mathfrak I^{+-+}$ is invertible up to homotopy, (7.127)--(7.128); they sketch the proofs.
+\begin{thm}\label{t3} For every $N\ge2$ $(\mathfrak I^{+-+})^{N+1}$ is homotopy equivalent to the identity interface shifted by $2$.\end{thm}
+[GMW] check $N=2,3$ on Chan--Paton spaces and ``conjecture that for all $N$'' this holds. They compute that the eigenvalues of the Chan--Paton matrix are the $N$ non-trivial $(N+1)$-st roots of unity and add: ``This proves that $(\mathfrak I^{+-+})^{N+1}$ is homotopy equivalent to the identity (up to an even degree shift).'' The eigenvalues determine the class in K-theory. What follows is a proof for the interface itself, with the shift.
+
+\smallskip\noindent\textbf{The thimbles.} $\Hop(i,j)$ is now a cube with $\Z$ at each corner and $\pm1$ on each edge, so it is acyclic unless $m=1$ in (\ref{c}) ([GMW], Section 5.7 and (5.62)). So the only morphisms are $\Z$ for each of $k-1\to F_k$ (degree 1), $F_k\to k$ (degree 0), $k-1\to k$ (degree 1), and the identities. The third is $\pm$ the product of the first two; $F_k\to k\to F_{k+1}$ is 0. After the shift by $g$ the thimbles form the algebra $A$ of the linear quiver
+\begin{equation}\label{q}0\to F_1\to1\to F_2\to2\to\cdots\qquad(N\text{ vertices}),\qquad F_k\to k\to F_{k+1}=0 .\end{equation}
+
+\noindent\textbf{Objects.} Let $\kappa$ be an algebraically closed field, and let $\mathcal D$ be the category of twisted complexes over $\kappa$ with $\Hom(T_i,T_j)=\Hop(T_i,T_j)$. $A$ is a gentle algebra on a tree of type $A_N$, so $\mathcal D\cong D^b(\kappa A_N)$ [AH]. Its indecomposable objects are the vertices of the translation quiver $\Z A_N$ [H], and $\tau^{N+1}=[-2]$ [MY]. An automorphism of $\Z A_N$ that fixes a vertex on the boundary is the identity. (For odd $N$ there is a reflection that fixes the middle row, so the boundary matters.)
+
+\emph{$T_1=\tau T_0$.} Here $T_1$ is the thimble of the vacuum 1; for $N=2$ it is $F_1$. Let $\mathcal S=\tau[1]$ be the Serre functor. $\Hom^*(T_0,X)$ and $\Hom^*(X,T_1)$ are not 0 for the same thimbles $X$, those between $0$ and $1$ in (\ref{q}), and there the composition $\Hom^*(X,T_1)\otimes\Hom^*(T_0,X)\to\Hom^*(T_0,T_1)=\kappa[-1]$ is a perfect pairing. So $\Hom(X,T_1[1])\to\Hom(T_0,X)^*$ is an isomorphism for all shifted thimbles, hence for all $X$, and $\mathcal S(T_0)=T_1[1]$.
+
+\emph{$T_0$ is on the boundary.} For a vertex $X$ in the interior $\Hom(\tau X,X)\ne0$. But $\Hom^*(T_1,T_0)=0$.
+
+\emph{Conclusion.} The functor $\mathcal F=(\,\cdot\,)\boxtimes\mathfrak I^{+-+}$ is an autoequivalence. By (7.131)--(7.133) $\mathcal F(T_1)=T_0$; no differential enters, since the Chan--Paton space is $\Z$. So $\mathcal F\tau$ fixes $T_0$, $\mathcal F=\tau^{-1}$ on objects, and $\mathcal F^{N+1}=\tau^{-(N+1)}=[2]$ on objects.
+
+\smallskip\noindent\textbf{The interface.} Let $J=(\mathfrak I^{+-+})^{N+1}[-2]$. We know that $T_i\boxtimes J\sim T_i$ over every $\kappa$.
+
+\emph{Step 1: we may assume that the Chan--Paton spaces of $J$ are those of the identity, $\delta_{ij}\Z$.} The space $E(J)_{ij}$ with the scalar part of the amplitude is a complex, free of finite rank over $\Z$. It is the Chan--Paton complex of $T_i\boxtimes J$ at $j$, and over a field its cohomology depends only on the homotopy type of $T_i\boxtimes J$. So $E(J)_{ij}\otimes\kappa$ has the cohomology $\delta_{ij}\kappa$ for all $\kappa$, and $E(J)_{ij}$ is homotopy equivalent to $\delta_{ij}\Z$. A contractible complex of this kind is a sum of pieces $\Z\xrightarrow{\pm1}\Z$, and the cancellation lemma of [GMW], Section 7.10 (Gaussian elimination), removes them one by one; the other components of the amplitude change, the Chan--Paton spaces that remain do not.
+
+\emph{Step 2: neighbours.} The order (\ref{q}) of the vacua is the order of their real parts, decreasing. A fan on the positive side only passes to the right in (\ref{q}), one on the negative side only to the left. The amplitude of $J$ lies in $C=\bigoplus_{i<j}C_{ij}$, $C_{ij}=\Hop^+(i,j)\otimes\Hop^-(j,i)$, where $i<j$ refers to (\ref{q}) and $\Hop^\pm$ are the morphisms for the two half-planes, (6.8) of [GMW]. (Fans in which only one side changes its vacuum play no role, since the Chan--Paton spaces are at $(i,i)$.) We claim that $H^*(C_{ij})$ is $\Z$ in degree 1 if $i,j$ are neighbours and 0 otherwise. For neighbours no vacuum lies between them, so $C_{ij}=R_{ij}\otimes R_{ji}$, of degree 1. If $\Hop^+(i,j)$ is not acyclic and $i,j$ are not neighbours, then $i=k-1$, $j=k$, and only $F_k$ lies between them. $\{k-1,F_k,k\}$ is not a fan on the positive side; so the two edges have the other angular order, and $\{k,F_k,k-1\}$ is a fan on the negative side. Hence $\Hop^-(k,k-1)$ has two terms $\Z$, with the differential $\pm1$ from the triangle $k-1,F_k,k$: it is acyclic.
+
+\emph{Step 3: one integer for each edge.} $C$ is free over $\Z$ with free cohomology, and nilpotent for the filtration by the distance of $i$ and $j$. $C$ has no part of degree 0: a closed path through different vacua contains a step from a smaller to a larger number, which has degree 1. So there are no equivalences other than those of the diagonal, and we solve the Maurer--Cartan equation by induction on the distance. At distance 1 the component is an integer $n_e$ for each of the $N-1$ edges $e$ of (\ref{q}). At a larger distance the equation prescribes the differential of the component in $C_{ij}$; it has a solution, since $H^2(C)=0$, and only one, since $H^1(C_{ij})=0$ and $C_{ij}$ has no part of degree 0. So the solutions correspond to the integers $(n_e)$. For the identity interface $n_e=\pm1$, since its component in $R_{ij}\otimes R_{ji}$ is the generator $-K_{ij}^{-1}$.
+
+\emph{Step 4: $n_e=\pm1$ for $J$.} Otherwise a prime $p$ divides $n_e$ for some $e$. Over $\overline{\mathbb F}_p$ $J$ is then homotopy equivalent to a direct sum $J_1\oplus J_2$, with $J_1$ supported on the vacua to the left of $e$ and $J_2$ on those to the right. So $T_i\boxtimes J_2=0$ for the vacuum $i$ to the left of $e$, $T_j\boxtimes J_1=0$ for its neighbour $j$, and $\boxtimes J$ maps $\Hom^*(T_i,T_j)\ne0$ to 0. This is impossible for an equivalence.
+
+\emph{Step 5: signs.} A change of the sign of the generator of $E(J)_{ii}$ changes the signs of the $n_e$ at the edges that meet $i$. As (\ref{q}) is a tree, all $n_e$ can be made equal to those of the identity. So $J\sim\mathfrak{Id}$.\hfill$\square$
+
+\section{Checks and remarks}
+\textbf{Checks} (programs in the folder \texttt{papers/thimbles/code} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}). Theorem \ref{t1}: the cohomology was computed from the complexes for all 56 pairs of vacua with $N\le7$, over $\mathbb F_2$, $\mathbb F_3$ and a large prime field. Theorem \ref{t2}: (R1) with explicit forms and, modulo one large prime, the rank of all products $F_k\to k\to\cdots\to t-1\to F_t$, for $N\le7$; the Euler numbers for all pairs in both directions, $N\le14$. Theorem \ref{t3}: with $E$ the Chan--Paton matrix (D.1) of [GMW], $E^{N+1}=1$ and $E=-\mathcal S^{-1}$ on K-theory for $2\le N\le40$, $\mathcal S$ computed from the Euler form; Step 2 from the positions of the vacua, for $N\le12$.
+
+\textbf{Formal proofs} (Lean 4 with Mathlib, the folder \texttt{lean/thimbles} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}). Without further assumptions: Theorem \ref{t1}; the table (\ref{c}), derived for $0<\vartheta<\pi/N$ from half-plane fans and taut webs, where the contribution of one web is a definition; Corollary \ref{c1}; Corollary \ref{c2}, including that a taut half-plane web has at most two boundary vertices, and the product (5.91) of [GMW] from the webs with two; and Theorem \ref{t2} for the graded modules $\bigoplus_dH^0(E_i(d))$ in place of the bundles, including the presentation of $B$. The rest of Theorem \ref{t2} is formalised with the category of graded modules modulo torsion modules in place of the sheaves on $\PP$ (the two are equivalent by a theorem of Serre, not formalised): the algebra $B$, the vanishing of the higher Ext groups, including the part of Serre's computation for $\OO(d)$ that this needs, and that the bounded complexes of finite sums of thimbles, up to homotopy, are equivalent to the triangulated subcategory generated by all $\OO(d)$. For Section 3, without further assumptions: the morphisms between the thimbles and the product $k-1\to F_k\to k$; the algebra of Step 1; Step 2; the bijection of Step 3 between the solutions of the Maurer--Cartan equation and the integers $(n_e)$; Step 5; and $\Phi^{N+1}(T_i)\cong T_i[2]$ for every exact autoequivalence $\Phi$ with $\Phi(T_1)=T_0$ of a triangulated category over a field that the thimbles generate. Theorem \ref{t3} itself is formalised under explicit hypotheses, which are what is taken from [GMW] on branes and interfaces: the functors $\boxtimes J$, the cancellation lemma, the decomposition used in Step 4, (7.127)--(7.128) and $T_1\boxtimes\mathfrak I^{+-+}=T_0$. Not formalised: that the $\OO(d)$ generate $D^b(\PP)$, the comparison of branes with complexes of thimbles, and the construction of the composition of interfaces.
+
+\textbf{What is used from [GMW].} The complexes (5.83)--(5.86), the products of Section 5.7, the associativity of the composition of interfaces up to homotopy (Section 6.3), the A$_\infty$ bifunctor for this composition (Section 6.2), of which they write that they ``have not written out the full details of a proof'', and (7.127)--(7.133). Theorems \ref{t1} and \ref{t2} do not use interfaces. Two slips there: in Section 5.7 $\Hop(N-k,N-k-1)$ is listed among the cases with $m_1=0$, but it is acyclic, as in their table (5.62); and (7.159) is printed without the shift by 2.
+
+\textbf{Domain walls.} The space $\La^k$ that $\cT^{SU(N)}$ attaches to two vacua $k$ steps apart has rank $\binom Nk$. This is the number of vacua that Acharya and Vafa [AV] find on the domain wall between two vacua $k$ steps apart of the four-dimensional $SU(N)$ theory, and the central charges are in both cases differences of the $N$-th roots of unity. Whether the junctions of those walls are described by $\cT^{SU(N)}$ is not decided here.
+
+\section*{Provenance}
+This work was carried out in the Tarab AI lab, as part of its papers experiment (\href{https://www.tarab.ai/papers.html}{tarab.ai/papers}), in a reading of the papers of Edward Witten; the experiment was designed and operated by Z\"uri Bar Yochay. All reading, mathematical content, proofs, computations and writing are due to Claude, an AI model made by Anthropic (Claude Opus~5.6, Claude Opus~5.5 and Claude Fable~5.2). Each proof was read by further instances of Claude with the instruction to refute it; the gaps they found were closed and the repairs read again. Programs and Lean files: \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}. Texts CC~BY~4.0; code Apache-2.0.
+
+\section*{References}
+\begin{list}{}{\setlength{\leftmargin}{16mm}\setlength{\labelwidth}{14mm}\setlength{\itemsep}{1pt}\small}
+\item[{[AH]}] I. Assem, D. Happel, \emph{Generalized tilted algebras of type $A_n$}, Comm. Algebra 9 (1981).
+\item[{[AV]}] B. Acharya, C. Vafa, \emph{On domain walls of $N=1$ supersymmetric Yang--Mills in four dimensions}, \ax{hep-th/0103011}.
+\item[{[Be]}] A. Beilinson, \emph{Coherent sheaves on $\PP^n$ and problems of linear algebra}, Funct. Anal. Appl. 12 (1978).
+\item[{[GMW]}] D. Gaiotto, G. Moore, E. Witten, \emph{Algebra of the infrared: string field theoretic structures in massive $N=(2,2)$ field theory in two dimensions}, \ax{1506.04087}.
+\item[{[H]}] D. Happel, \emph{On the derived category of a finite-dimensional algebra}, Comment. Math. Helv. 62 (1987).
+\item[{[MY]}] J. Miyachi, A. Yekutieli, \emph{Derived Picard groups of finite-dimensional hereditary algebras}, Compositio Math. 129 (2001), \ax{math/9904006}.
+\end{list}
+\end{document}

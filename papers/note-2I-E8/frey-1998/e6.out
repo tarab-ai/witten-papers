@@ -1,0 +1,38 @@
+Part 1. Order of characters: 1 3 3' 4 5 2 2' 4' 6
+  361 centraliser dim  1  Frey (subgroups, embeddings) (1, 1)  here (1, 1)  Levi types ['D5'] 
+  302 centraliser dim  2  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['D4'] 
+  557 centraliser dim  4  Frey (subgroups, embeddings) (1, 1)  here (1, 1)  Levi types ['A4'] 
+  753 centraliser dim  7  Frey (subgroups, embeddings) (2, 2)  here (1, 1)  Levi types ['A3']  <<< DIFFERENT
+ 1341 centraliser dim  8  Frey (subgroups, embeddings) (1, 1)  here (1, 1)  Levi types ['A2+A2'] 
+  694 centraliser dim  8  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['D4'] 
+ 1312 centraliser dim 14  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A2+A2'] 
+  769 centraliser dim 16  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A2'] 
+  786 centraliser dim  1  Frey (subgroups, embeddings) (1, 2)  here (2, 4)  Levi types ['A1+A2+A2', 'A1+A4']  <<< DIFFERENT
+ 3141 centraliser dim  1  Frey (subgroups, embeddings) (1, 1)  here (1, 1)  Levi types ['D5'] 
+ 3105 centraliser dim  2  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A1+A2'] 
+ 3089 centraliser dim  2  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A1+A2'] 
+  785 centraliser dim  3  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A2+A2'] 
+  800 centraliser dim  3  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A2+A2'] 
+ 1556 centraliser dim  3  Frey (subgroups, embeddings) (1, 1)  here (1, 1)  Levi types ['A5'] 
+ 1368 centraliser dim  4  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A3'] 
+ 1504 centraliser dim  4  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A3'] 
+ 3088 centraliser dim  4  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A1+A2'] 
+  934 centraliser dim  7  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A1+A1'] 
+ 1419 centraliser dim  9  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A2'] 
+ 1401 centraliser dim  9  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A2'] 
+  951 centraliser dim 11  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A1+A1'] 
+ 4438 centraliser dim 11  Frey (subgroups, embeddings) (1, 1)  here (1, 1)  Levi types ['A3'] 
+ 3868 centraliser dim 16  Frey (subgroups, embeddings) (1, 1)  here (1, 1)  Levi types ['A1+A1'] 
+ 3847 centraliser dim 22  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1+A1'] 
+ 2294 centraliser dim 35  Frey (subgroups, embeddings) (1, 2)  here (1, 2)  Levi types ['A1'] 
+  272 centraliser dim  0  is the class of type E6, (2,6) in SL2 x SL6: here (1, 2), from Lusztig
+patterns that agree: 25 of 27 ;  embeddings in E6: here 48 , Frey 47
+Part 2. SL2 x SL6 modulo (-1,-1) in E6: (2; 5+1) against (2; 3+3')
+  order  4: 5+1 [0, 0, 0, 0, 30, 30]  3+3' [0, 0, 30, 30, 30, 30]   conjugate after multiplying by (-1,-1)
+  order  3: 5+1 [0, 0, 20, 20, 40, 40]  3+3' [0, 0, 20, 20, 40, 40]   conjugate in SL2 x SL6
+  order  6: 5+1 [0, 0, 20, 20, 40, 40]  3+3' [0, 0, 20, 20, 40, 40]   conjugate in SL2 x SL6
+  order  5: 5+1 [0, 0, 12, 24, 36, 48]  3+3' [0, 0, 12, 24, 36, 48]   conjugate in SL2 x SL6
+  order 10: 5+1 [0, 0, 12, 24, 36, 48]  3+3' [0, 0, 12, 24, 36, 48]   conjugate in SL2 x SL6
+  E8, SL3 x E6: restriction of 248 (his Table 7.2: 769 with 786 gives 188/174)
+   (3; 2; 5+1) [3, 7, 5, 8, 13, 6, 4, 8, 10]    (3; 2; 3+3') [3, 7, 5, 8, 13, 6, 4, 8, 10] equal   pattern 188
+   (3'; 2; 5+1) [3, 6, 6, 8, 13, 4, 4, 6, 12]    (3'; 2; 3+3') [3, 6, 6, 8, 13, 4, 4, 6, 12] equal   pattern 174

@@ -1,0 +1,21 @@
+genus 2 r 1e+00: dim 4 (8g-12 = 4), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e+00..4.0e+00
+genus 2 r 1e-03: dim 4 (8g-12 = 4), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e-06..4.0e-06
+genus 3 r 1e+00: dim 12 (8g-12 = 12), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e+00..4.0e+00
+genus 3 r 1e-03: dim 12 (8g-12 = 12), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e-06..4.0e-06
+genus 4 r 1e+00: dim 20 (8g-12 = 20), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e+00..4.0e+00
+genus 4 r 1e-03: dim 20 (8g-12 = 20), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e-06..4.0e-06
+genus 5 r 1e+00: dim 28 (8g-12 = 28), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e+00..4.0e+00
+genus 5 r 1e-03: dim 28 (8g-12 = 28), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e-06..4.0e-06
+genus 6 r 1e+00: dim 36 (8g-12 = 36), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e+00..4.0e+00
+genus 6 r 1e-03: dim 36 (8g-12 = 36), least singular value of dmu/r 1.000, eigenvalues for v v*/|v|: 1.000000, 2.000000..2.000000; for v v*: 2.0e-06..4.0e-06
+genus 2, |z|/|w| = 1.00: eigenvalues of |dB|^2: 0.5000 .. 2.0000, different values [np.float64(0.5), np.float64(1.0), np.float64(2.0)]
+genus 2, |z|/|w| = 1.21: eigenvalues of |dB|^2: 0.5091 .. 2.0364, different values [np.float64(0.5091), np.float64(0.9821), np.float64(2.0364)]
+genus 3, |z|/|w| = 1.00: eigenvalues of |dB|^2: 0.5000 .. 2.0000, different values [np.float64(0.5), np.float64(1.0), np.float64(2.0)]
+genus 3, |z|/|w| = 1.21: eigenvalues of |dB|^2: 0.5091 .. 2.0364, different values [np.float64(0.5091), np.float64(0.8264), np.float64(0.9821), np.float64(1.21)]
+genus 4, |z|/|w| = 1.00: eigenvalues of |dB|^2: 0.5000 .. 2.0000, different values [np.float64(0.5), np.float64(1.0), np.float64(2.0)]
+genus 4, |z|/|w| = 1.21: eigenvalues of |dB|^2: 0.5091 .. 2.0364, different values [np.float64(0.5091), np.float64(0.8264), np.float64(0.9821), np.float64(1.21)]
+genus 5, |z|/|w| = 1.00: eigenvalues of |dB|^2: 0.5000 .. 2.0000, different values [np.float64(0.5), np.float64(1.0), np.float64(2.0)]
+genus 5, |z|/|w| = 1.21: eigenvalues of |dB|^2: 0.5091 .. 2.0364, different values [np.float64(0.5091), np.float64(0.8264), np.float64(0.9821), np.float64(1.21)]
+genus 6, |z|/|w| = 1.00: eigenvalues of |dB|^2: 0.5000 .. 2.0000, different values [np.float64(0.5), np.float64(1.0), np.float64(2.0)]
+genus 6, |z|/|w| = 1.21: eigenvalues of |dB|^2: 0.5091 .. 2.0364, different values [np.float64(0.5091), np.float64(0.8264), np.float64(0.9821), np.float64(1.21)]
+ALL RIGHT

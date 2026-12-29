@@ -1,0 +1,9 @@
+N=4 F_1 -> F_2: composites 24, rank 20, ribbon count 20 ok
+N=5 F_1 -> F_2: composites 100, rank 95, ribbon count 95 ok
+N=6 F_1 -> F_2: composites 300, rank 294, ribbon count 294 ok
+N=6 F_1 -> F_3: composites 540, rank 210, ribbon count 210 ok
+N=6 F_2 -> F_3: composites 90, rank 84, ribbon count 84 ok
+N=7 F_1 -> F_2: composites 735, rank 728, ribbon count 728 ok
+N=7 F_1 -> F_3: composites 3087, rank 1638, ribbon count 1638 ok
+N=7 F_2 -> F_3: composites 735, rank 728, ribbon count 728 ok
+tests 249, failures 0

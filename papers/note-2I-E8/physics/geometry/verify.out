@@ -1,0 +1,82 @@
+VERIFIED  NEW, SU(2) row:  2:su2 3:g2 1 3:g2 2:su2 2 1 12:e8
+  D1 -2: ord(f,g,Delta)=(1,2,3) III  su2   want su2   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -2: ord(f,g,Delta)=(2,2,4) IV   su2   want su2   non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -2: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -1: ord(f,g,Delta)=(2,0,0) I0   None  want None  non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -12: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D8 (corner with D7 included): 0  ok
+  corner D8 cap D9: multiplicity (f,g)=(4,5) ok
+VERIFIED  NEW, SU(2)xU(1) row:  2:su2 3:so7 1 3:g2 2:su2 2 1 12:e8
+  D1 -2: ord(f,g,Delta)=(1,2,3) III  su2   want su2   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -3: ord(f,g,Delta)=(2,3,6) I0*  so7   want so7   non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -2: ord(f,g,Delta)=(2,2,4) IV   su2   want su2   non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -2: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -1: ord(f,g,Delta)=(2,0,0) I0   None  want None  non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -12: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D8 (corner with D7 included): 0  ok
+  corner D8 cap D9: multiplicity (f,g)=(4,5) ok
+VERIFIED  published #37 (+control):  3:g2 1 3:g2 2:su2 2 1 11:e8
+  D1 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -2: ord(f,g,Delta)=(2,2,4) IV   su2   want su2   non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -2: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -1: ord(f,g,Delta)=(2,0,0) I0   None  want None  non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -11: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D7 (corner with D6 included): 1  <- the extra E-string  ok
+  corner D7 cap D8: multiplicity (f,g)=(4,5) ok
+VERIFIED  published #38 (+control):  3:so7 2:su2 1 5:f4 1 3:g2 2:su2 2 1 12:e8
+  D1 -3: ord(f,g,Delta)=(2,3,6) I0*  so7   want so7   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -2: ord(f,g,Delta)=(1,2,3) III  su2   want su2   non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -5: ord(f,g,Delta)=(3,4,8) IV*  f4    want f4    non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -1: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -3: ord(f,g,Delta)=(3,3,6) I0*  g2    want g2    non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -2: ord(f,g,Delta)=(3,2,4) IV   su2   want su2   non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -2: ord(f,g,Delta)=(3,1,2) II   None  want None  non-minimal points on D8 (corner with D7 included): 0  ok
+  D9 -1: ord(f,g,Delta)=(3,0,0) I0   None  want None  non-minimal points on D9 (corner with D8 included): 0  ok
+  D10 -12: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D10 (corner with D9 included): 0  ok
+  corner D10 cap D11: multiplicity (f,g)=(4,5) ok
+VERIFIED  published #74 corrected (+control):  3:so7 1 3:g2 2:su2 2 1 11:e8
+  D1 -3: ord(f,g,Delta)=(2,3,6) I0*  so7   want so7   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -2: ord(f,g,Delta)=(2,2,4) IV   su2   want su2   non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -2: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -1: ord(f,g,Delta)=(2,0,0) I0   None  want None  non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -11: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D7 (corner with D6 included): 1  <- the extra E-string  ok
+  corner D7 cap D8: multiplicity (f,g)=(4,5) ok
+VERIFIED  published #12 (+control):  3:g2 1 4:so8 1 3:g2 2:su2 2 1 12:e8
+  D1 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -4: ord(f,g,Delta)=(2,3,6) I0*  so8   want so8   non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -2: ord(f,g,Delta)=(2,2,4) IV   su2   want su2   non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -2: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -1: ord(f,g,Delta)=(2,0,0) I0   None  want None  non-minimal points on D8 (corner with D7 included): 0  ok
+  D9 -12: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D9 (corner with D8 included): 0  ok
+  corner D9 cap D10: multiplicity (f,g)=(4,5) ok
+VERIFIED  published #69 (+control):  3:so7 1 4:so8 1 3:g2 2:su2 2 1 12:e8
+  D1 -3: ord(f,g,Delta)=(2,3,6) I0*  so7   want so7   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -4: ord(f,g,Delta)=(2,3,6) I0*  so8   want so8   non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -2: ord(f,g,Delta)=(2,2,4) IV   su2   want su2   non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -2: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -1: ord(f,g,Delta)=(2,0,0) I0   None  want None  non-minimal points on D8 (corner with D7 included): 0  ok
+  D9 -12: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D9 (corner with D8 included): 0  ok
+  corner D9 cap D10: multiplicity (f,g)=(4,5) ok
+VERIFIED  last number 11 (NOT a control: the local model does not see the last number; contraction fixes it):  2:su2 3:g2 1 3:g2 2:su2 2 1 11:e8
+  D1 -2: ord(f,g,Delta)=(1,2,3) III  su2   want su2   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -1: ord(f,g,Delta)=(0,0,0) I0   None  want None  non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -2: ord(f,g,Delta)=(2,2,4) IV   su2   want su2   non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -2: ord(f,g,Delta)=(2,1,2) II   None  want None  non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -1: ord(f,g,Delta)=(2,0,0) I0   None  want None  non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -11: ord(f,g,Delta)=(4,5,10) II*  e8    want e8    non-minimal points on D8 (corner with D7 included): 1  <- the extra E-string  ok
+  corner D8 cap D9: multiplicity (f,g)=(4,5) ok

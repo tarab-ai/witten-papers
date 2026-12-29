@@ -1,0 +1,6 @@
+periodic all N=2..40
+tau_inv_rows all N=2..40
+tau_inv_cols fails at N=[2, 3, 4, 5, 6, 7, 8, 9]
+isometry all N=2..40
+tau_periodic all N=2..40
+T1_to_T0 all N=2..40

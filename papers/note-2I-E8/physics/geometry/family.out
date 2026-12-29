@@ -1,0 +1,33 @@
+f s^0 t^1: orders along D0..D9 [0, 1, 2, 1, 3, 4, 5, 6, 5, 14]
+g s^1 t^2: orders along D0..D9 [1, 2, 3, 1, 4, 5, 6, 7, 7, 17]
+g s^3 t^3: orders along D0..D9 [3, 3, 3, 0, 3, 3, 3, 3, 6, 9]
+g s^6 t^5: orders along D0..D9 [6, 5, 4, 1, 3, 2, 1, 0, 5, 0]
+rays in the basis v0,v1: [(1, 0), (0, 1), (-1, 2), (-3, 5), (-2, 3), (-3, 4), (-4, 5), (-5, 6), (-1, 1), (-7, 6)]
+c = 0 VERIFIED
+  D1 -2: ord(f,g,Delta)=(1,2,3) III  su2   want su2   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -3: ord(f,g,Delta)=(2,3,6) I0*  g2    want g2    non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -1: ord(f,g,Delta)=(1,1,2) II   None  want None  non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -3: ord(f,g,Delta)=(3,3,6) I0*  g2    want g2    non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -2: ord(f,g,Delta)=(4,2,4) IV   su2   want su2   non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -2: ord(f,g,Delta)=(5,1,2) II   None  want None  non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -1: ord(f,g,Delta)=(6,0,0) I0   None  want None  non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -12: ord(f,g,Delta)=(5,5,10) II*  e8    want e8    non-minimal points on D8 (corner with D7 included): 0  ok
+  corner D8 cap D9: multiplicity (f,g)=(19,5) ok
+   with the other algebra on D2 (must fail): False
+c = 2 VERIFIED
+   with the other algebra on D2 (must fail): False
+c = -1 VERIFIED
+   with the other algebra on D2 (must fail): False
+c = 5 VERIFIED
+   with the other algebra on D2 (must fail): False
+c = 1 VERIFIED
+  D1 -2: ord(f,g,Delta)=(1,2,3) III  su2   want su2   non-minimal points on D1 (corner with D0 included): 0  ok
+  D2 -3: ord(f,g,Delta)=(2,3,6) I0*  so7   want so7   non-minimal points on D2 (corner with D1 included): 0  ok
+  D3 -1: ord(f,g,Delta)=(1,0,0) I0   None  want None  non-minimal points on D3 (corner with D2 included): 0  ok
+  D4 -3: ord(f,g,Delta)=(3,3,6) I0*  g2    want g2    non-minimal points on D4 (corner with D3 included): 0  ok
+  D5 -2: ord(f,g,Delta)=(4,2,4) IV   su2   want su2   non-minimal points on D5 (corner with D4 included): 0  ok
+  D6 -2: ord(f,g,Delta)=(5,1,2) II   None  want None  non-minimal points on D6 (corner with D5 included): 0  ok
+  D7 -1: ord(f,g,Delta)=(6,0,0) I0   None  want None  non-minimal points on D7 (corner with D6 included): 0  ok
+  D8 -12: ord(f,g,Delta)=(5,5,10) II*  e8    want e8    non-minimal points on D8 (corner with D7 included): 0  ok
+  corner D8 cap D9: multiplicity (f,g)=(19,5) ok
+   with the other algebra on D2 (must fail): False

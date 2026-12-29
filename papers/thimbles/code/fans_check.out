@@ -1,0 +1,8 @@
+1. y=1 row 0: [1, 1, 2, 4, 8, 16, 8, 4, 2, 1] True  row 9: [0, 1, 2, 4, 8, 16, 8, 4, 2, 1] True
+2. order by real part, N=2..12: True
+3. only neighbours, total degree 1, N=2..12: True
+4. N=3: automorphisms fixing a boundary vertex [(0, 0)], non-trivial ones fixing an interior vertex [(-2, 1)]
+4. N=4: automorphisms fixing a boundary vertex [(0, 0)], non-trivial ones fixing an interior vertex []
+4. N=5: automorphisms fixing a boundary vertex [(0, 0)], non-trivial ones fixing an interior vertex [(-3, 1)]
+4. N=8: automorphisms fixing a boundary vertex [(0, 0)], non-trivial ones fixing an interior vertex []
+4. N=9: automorphisms fixing a boundary vertex [(0, 0)], non-trivial ones fixing an interior vertex [(-5, 1)]

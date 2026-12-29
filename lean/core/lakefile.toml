@@ -1,0 +1,16 @@
+# Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge theory on moduli spaces of monopoles and Higgs bundles). Nothing here concerns cryptography, code-breaking or security.
+name = "lean-core"
+allowNonModules = true
+defaultTargets = ["LeanCore"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "LeanCore"

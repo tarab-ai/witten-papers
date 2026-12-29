@@ -1,0 +1,5 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls, hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+T2 6.0 eps0 0.030955
+R1 1.2 R 1.6  outside constants 0.07338 0.714 0.0495 0.02051 0.1377 0.1995 0.1875 0.009734 0.009905 3.549 2.454 1.465 1.855
+class 1: Q1 2.538 Q2 1.934  B_v 9.70 B_h 13.41  |dbar nu| 11.77  |d(B1 w)| <= 16.80 |d u2| <= 1.75 |d nu_h| <= 18.95 (times q^(1/2)); sup g^(1/2) 0.0097 n0 0.0099 ; |G^(1/2)(A-A_m)| <= 0.197, a 1.026, |G^(1/2)(A+gam)| <= 1.85 :  Q_true >= 0.5934 q
+class -1: Q1 2.538 Q2 1.934  B_v 12.31 B_h 16.42  |dbar nu| 17.05  |d(B1 w)| <= 24.22 |d u2| <= 2.27 |d nu_h| <= 24.59 (times q^(1/2)); sup g^(1/2) 0.0097 n0 0.0099 ; |G^(1/2)(A-A_m)| <= 0.301, a 1.317, |G^(1/2)(A+gam)| <= 7.38 :  Q_true >= 0.1522 q

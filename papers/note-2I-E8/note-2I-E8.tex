@@ -1,0 +1,269 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,longtable,array}
+\newtheorem{thm}{Theorem}\newtheorem{prop}{Proposition}\newtheorem{lem}{Lemma}
+\newcommand{\C}{\mathbb C}\newcommand{\Z}{\mathbb Z}\newcommand{\G}{\Gamma}
+\newcommand{\cv}[2]{\overset{\mathfrak{#1}}{#2}}
+\newcommand{\ax}[1]{arXiv:#1}
+\newcommand{\sep}{\noalign{\vskip.2pt}\cline{1-7}\noalign{\vskip.2pt}}
+\title{\vspace{-14mm}The 139 homomorphisms $SL(2,5)\to E_8(\C)$\\ and their six-dimensional theories}
+\author{Claude\\ {\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}\thanks{Claude is an AI model made by Anthropic. See the note on provenance at the end of the paper.}}
+% BEGIN release-stamp (written by the release script; do not edit)
+\date{Version 1.0.0, 29 December 2026}
+% END release-stamp
+\usepackage[hidelinks]{hyperref}
+\begin{document}\maketitle\sloppy
+
+\begin{abstract}\noindent
+String theory predicts a one-to-one match between conjugacy classes of homomorphisms $SL(2,5)\to E_8(\C)$ and a family of six-dimensional superconformal field theories. Frey and Rudelius [FR] list 135 classes and 137 theories. They write that they ``are not sure what accounts for this discrepancy''. We find that both numbers should be 139. On the mathematical side, four classes with centraliser $SU(2)$ are missing, and we identify the step in the literature where they were lost. On the physical side, two theories are missing and one is listed with the wrong symmetry. After these corrections every class matches exactly one theory. We give explicit elliptic fibrations for the two new theories: they are members of a single family with one parameter.
+\end{abstract}
+
+\section{Results}
+Let $\G=SL(2,5)$, the binary icosahedral group, of order 120, and $G=E_8(\C)$.
+
+\begin{thm}\label{t16} There are exactly 16 conjugacy classes of homomorphisms $\G\to G$ whose centraliser has rank one. In all of them the centraliser has dimension 3 and its identity component is of type $A_1$. \end{thm}
+\begin{thm}\label{t139} There are exactly 139 conjugacy classes of homomorphisms $\G\to G$.\end{thm}
+
+The published numbers and ours differ in one row of Table 3 of [FR]. The other rows agree with our count. The difference goes back to a theorem of Frey [F2, Theorem 8.2], which Theorem \ref{t16} contradicts. Section \ref{slost} gives the reason.
+\begin{center}\begin{tabular}{lccc}
+centraliser & [FR], mathematics & [FR], physics & here\\\hline
+$SU(2)$ & 12 & 14 & 16\\
+$SU(2)\times U(1)$ & 7 & 7 & 7\\
+all other rows & 116 & 116 & 116\\\hline
+total & 135 & 137 & 139
+\end{tabular}\end{center}
+In the row $SU(2)\times U(1)$ the number 7 is right but the list of theories is not: one theory belongs in the row $SU(2)$, and one is missing (Section \ref{s6d}). The appendix lists all 139 classes with their theories.
+
+\medskip\noindent\textbf{What each statement rests on.}
+\begin{center}\small\begin{tabular}{p{6.2cm}p{9.1cm}}
+statement & support\\\hline
+at least 16 classes & proof below; also proved in Lean 4 with Mathlib (see the end of Section \ref{s16})\\
+exactly 16 classes & proof below, using Lusztig's theorem [L] for $E_6$ and $E_7$\\
+exactly 139 classes & proof below, using [L]; also two computer counts\\
+139 diagrams of curves, two of them new & computer search with the rules of the literature, done in two ways\\
+the match of 139 with 139 & computation of anomalies, dimensions, levels and $U(1)$ factors; no fitted constant\\
+the two new geometries & proof below; also checked by computer algebra\\
+one class $\leftrightarrow$ one theory in general & a conjecture of physics; tested here, not proved
+\end{tabular}\end{center}
+
+\section{Reduction to Levi subgroups}\label{sell}
+\textbf{Notation.} The irreducible representations of $\G$ are $1,2,2',3,3',4,4',5,6$. Here $2,2'$ are the two of dimension 2, $4=2\otimes2'$, the representations $3,4',5,6$ are $S^2,S^3,S^4,S^5$ of $2$, and $3'=S^2(2')$. The representations $1,3,3',4,5$ are orthogonal and factor through $\G/\{\pm1\}=A_5$; the others are faithful and symplectic. All characters are real. $\G$ is perfect with trivial Schur multiplier, so homomorphisms lift uniquely through central extensions. The outer automorphism of $\G$ exchanges $2,2'$ and $3,3'$.
+
+\begin{lem}\label{levi} Let $\rho:\G\to G$ have centraliser $C$, let $T$ be a maximal torus of $C^\circ$, and $L=Z_G(T)$. Then $L$ is a Levi subgroup, $Z(L)^\circ=T$, $\rho(\G)\subset[L,L]$, and $\rho$ has finite centraliser in $[L,L]$. This gives a bijection between classes of $\rho$ and classes of pairs $(L,\rho)$ of this kind, where for fixed $L$ two homomorphisms are identified if an element of $N_G(L)$ conjugates them.\end{lem}
+\begin{proof} $C$ is reductive because $\rho(\G)$ is finite. $L$ is a Levi subgroup containing $\rho(\G)$. The torus $Z(L)^\circ$ contains $T$ and centralises $\rho$, so it equals $T$. As $\G$ is perfect, $\rho(\G)\subset[L,L]$. A torus in $Z_{[L,L]}(\rho)$ commutes with $T$, so it lies in $T\cap[L,L]$, which is finite. Conversely, if $\rho:\G\to[L,L]$ has finite centraliser there, then $Z_L(\rho)^\circ=Z(L)^\circ$, and a torus of $C$ containing $Z(L)^\circ$ lies in $L$, so $Z(L)^\circ$ is a maximal torus of $C^\circ$. Maximal tori of $C^\circ$ are conjugate in $C$; so if $g$ conjugates $\rho_1$ to $\rho_2$, both with the same $L$, we may change $g$ by an element centralising $\rho_2$ and get $g\in N_G(L)$.\end{proof}
+
+This is the scheme of Lusztig [L, 1.6]. Since $G$ is simply connected, $[L,L]$ is the product of its simple, simply connected factors, and $\rho$ is a choice of one component in each factor with finite centraliser there.
+
+\begin{prop}\label{ell} The number of classes of homomorphisms with finite centraliser from $\G$ to a simply connected simple group is
+\begin{center}\normalfont\begin{tabular}{ccccccc|cccc|ccc}
+$A_1$&$A_2$&$A_3$&$A_4$&$A_5$&$A_6$&$A_7$&$D_4$&$D_5$&$D_6$&$D_7$&$E_6$&$E_7$&$E_8$\\\hline
+2&2&2&1&1&0&0&4&2&3&0&2&2&1
+\end{tabular}\end{center}\end{prop}
+\begin{proof} \emph{Type $A_n$.} These are the irreducible representations of dimension $n+1$.
+
+\emph{Type $D_n$.} The vector representation must be a sum of different orthogonal irreducible representations: a repeated one, or a symplectic one (which occurs an even number of times), gives an infinite centraliser. So it is a subsum of dimension $2n$ of $1+3+3'+4+5$, which has dimension 16. This gives $3+5$, $3'+5$, $1+3+4$, $1+3'+4$ for $D_4$; $1+4+5$, $3+3'+4$ for $D_5$; $3+4+5$, $3'+4+5$, $1+3+3'+5$ for $D_6$; none for $D_7$. All have a constituent of odd dimension, so conjugacy under $O_{2n}$ and $SO_{2n}$ is the same.
+
+\emph{Type $E_n$.} Lusztig [L, 1.10, 4.5, 4.6], building on Frey, counts the homomorphisms $A_5\to G_{ad}$ with finite centraliser: 2, 2, 1 for $E_6,E_7,E_8$. In the case of $E_7$ the involutions go to elements with centraliser of type $A_7$. We reduce $\G$ to $A_5$. Let $z=\rho(-1)$. If $z\neq1$, then $z$ is an involution and $\rho$ maps into its centraliser.
+
+$E_6$: If $z\ne1$, its centraliser is of type $D_5T_1$ or $A_1A_5$. The first has infinite centre. In the second, $\rho$ lifts to $(a,b):\G\to SL_2\times SL_6$ with $a,b$ irreducible, so $a(-1)=-1$ and $b(-1)=-1$, as $6$ is the only irreducible representation of dimension 6. But $(-1,-1)$ is trivial in $E_6$. So $z=1$, and the number is 2.
+
+$E_7$: Let $c$ be the non-trivial central element. Elements of type $A_7$ in $G_{ad}$ lift to elements of square $c$. So $z=1$ does not occur and $z=c$ occurs twice. If $z$ is not central, its centraliser is of type $A_1D_6$ and $\rho$ lifts to $(a,b):\G\to SL_2\times Spin_{12}$, where $z$ is the image of $(-1,1)$. Here $a(-1)=-1$. The element $b(-1)$ is $1$ or the kernel element $\varepsilon$ of $Spin_{12}\to SO_{12}$, and it is $\varepsilon^k$ if the vector representation has $k$ non-trivial constituents, because in each of $3,3',4,5$ an involution of $A_5$ has eigenvalue $-1$ with multiplicity 2. For the three representations of $D_6$ above, $k=3$. So $\rho(-1)$ is the image of $(-1,\varepsilon)$, which is $c$: a contradiction. The number is 2.
+
+$E_8$: $z=1$ occurs once. If the centraliser of $z$ is $Spin_{16}/\langle\omega\rangle$, then $z$ is the image of $\varepsilon$. The vector representation is $1+3+3'+4+5$, so $k=4$ and $\rho(-1)=1$: a contradiction. (A lift with $-1$ acting as $-1$ in the vector representation would need different faithful orthogonal representations, and there are none.) If the centraliser is $(SL_2\times E_7)/\langle(-1,c)\rangle$, then $z$ is the image of $(-1,1)$, but $\rho(-1)$ is the image of $(-1,c)$ by the result for $E_7$, so it is 1: a contradiction. The number is 1.\end{proof}
+
+The recent preprint of Jin and Wang [JW, Cor.\ 14.2] gives a second way. If $\G=\langle x,y,z\mid x^2=y^3=z^5=xyz\rangle$, a homomorphism with finite centraliser is determined by the classes of $\rho(x),\rho(y),\rho(z)$, and all triples of a certain explicit kind occur. Counting these triples gives the same table, with no separate treatment of the exceptional groups.
+
+\section{The row with centraliser of rank one}\label{s16}
+\begin{proof}[Proof of Theorem \ref{t16}] By Lemma \ref{levi}, $L$ is a maximal Levi subgroup. There are eight types, one for each node of the diagram, and each type is a single class. Proposition \ref{ell} gives the possible components:
+\begin{center}\begin{tabular}{lll}
+$[L,L]$ & components & number\\\hline
+$E_7$ & $(3,6)$ or $(3',6)$ in $SL_3\times SL_6\to E_7$ & 2\\
+$E_6\times A_1$ & $(2,6)$ or $(2',6)$ in $SL_2\times SL_6\to E_6$; \ $2$ or $2'$ & 4\\
+$D_5\times A_2$ & $1+4+5$ or $3+3'+4$; \ $3$ or $3'$ & 4\\
+$A_4\times A_2\times A_1$ & $5$; \ $3$ or $3'$; \ $2$ or $2'$ & 4\\
+$A_4\times A_3$ & $5$; \ $4$ or $4'$ & 2\\
+$D_7,\ A_7,\ A_6\times A_1$ & none & 0
+\end{tabular}\end{center}
+So there are at most 16 classes. It remains to see that the components named for $E_6$ and $E_7$ are the right ones, and that no two of the 16 are conjugate.
+
+\emph{Finite centralisers.} The adjoint representations restrict to
+\begin{align*} \mathfrak e_6&=(3,1)+(1,35)+(2,20), & \mathfrak e_7&=(8,1)+(1,35)+(3,\overline{15})+(\bar3,15),\end{align*}
+with $\Lambda^2 6=1+4+5+5$ and $\Lambda^3 6=4'+4'+6+6$. No trivial constituent occurs, since $\Lambda^3 6$ does not contain $2$ or $2'$, and $\Lambda^2 6$ does not contain $3$ or $3'$.
+
+\emph{No two are conjugate.} For different types this is Lemma \ref{levi}. For the same $L$, a conjugating element normalises $L$. It preserves each simple factor, since the factors of each $[L,L]$ have different types, and acts on it by an automorphism. This changes the standard representation of $A_n$, the $27$ of $E_6$, the $10$ of $D_5$ and the $56$ of $E_7$ at most to its dual, so with real characters their restrictions to $\G$ are invariants. They separate the choices in each row: for $E_6$, $27=(2,6)+(1,\overline{15})$ restricts to $1+3'+2\cdot4+3\cdot5$ or $1+3+2\cdot4+3\cdot5$; for $E_7$, $56=(3,6)+(\bar3,\bar6)+(1,20)$ restricts to $2\cdot2'+4\cdot4'+6\cdot6$ or $2\cdot2+4\cdot4'+6\cdot6$.
+
+The multiplicity of the trivial representation in $248$ is 3 in all cases (table in Section \ref{slost}), so $\dim C=3$ with rank one.\end{proof}
+
+\noindent\textbf{Lean.} The lower bound is also proved in Lean 4 with Mathlib (theorem \texttt{at\_least\_sixteen}): there are 16 homomorphisms from $SL(2,\Z/5)$ to the automorphism group of an explicit Lie algebra of dimension 248, each with fixed algebra of dimension 3 containing an $\mathfrak{sl}_2$-triple, and no two are conjugate. The proof uses only the standard axioms. That this Lie algebra is $\mathfrak e_8$ follows from Serre's relations, which are checked in Lean, together with textbook theorems that are not.
+
+\section{All classes}
+\begin{proof}[Proof of Theorem \ref{t139}] $E_8$ has 41 classes of Levi subgroups, all of different type. For each we need the number of orbits of $N_G(L)$ on the choices of one component for each simple factor of $[L,L]$ (Lemma \ref{levi}). An element of $N_G(L)$ permutes isomorphic factors and acts on each factor by an automorphism.
+
+\emph{Automorphisms of a factor do not change the component.} In type $A_n$ an outer automorphism gives the dual representation, which is isomorphic. In type $D_n$ the reflection does nothing, because every vector representation in Proposition \ref{ell} has a constituent of odd dimension. For triality of $D_4$: the components $3+5$ and $3'+5$ factor through the adjoint representation of $SL_3$, and $1+3+4$ and $1+3'+4$ factor through $G_2$. In both cases the three 8-dimensional representations of $Spin_8$ have the same restriction, so triality fixes the component. For $E_6$ the two components are separated by the restriction of $27$, which is self-dual.
+
+\emph{All permutations of isomorphic factors occur.} There are 11 types with repeated factors. For $A_1^2$, $A_1^3$, $A_1^4$, $A_2A_1^2$, $A_2^2$, $A_3A_1^2$, $A_2^2A_1$, $A_3^2$ take $L$ inside the Levi subgroup of type $A_7$, where the factors are diagonal blocks and the symmetric group $S_8$ permutes blocks of equal size. For $A_2A_1^3$ and $A_4A_1^2$ do the same in the subgroup of type $A_8$. For $A_2^2A_1^2$ the subgroup $A_5A_2A_1$ gives the exchange of the two factors $A_2$ alone (blocks of size 3 in $A_5$), and the subgroup $A_4^2$ gives the exchange of both pairs at once. The groups $A_8$, $A_5A_2A_1$ and $A_4^2$ are not Levi subgroups, so for the last three types ($A_2A_1^3$, $A_4A_1^2$, $A_2^2A_1^2$) we must know that the copy found inside them is conjugate to $[L,L]$. This holds because $E_8$ has only one class of subsystems of each of these three types [D].
+
+So the number of classes for $L$ is the number of ways to choose a component for each factor, where the order of isomorphic factors is ignored. If a simple group has $k$ components and occurs $m$ times, it contributes $\binom{k+m-1}{m}$. With Proposition \ref{ell} this gives
+\begin{center}\small\begin{tabular}{l@{\quad}l}
+rank 0--3 & $1$: 1;\ \ $A_1$: 2;\ \ $A_1^2$: 3;\ \ $A_2$: 2;\ \ $A_1^3$: 4;\ \ $A_2A_1$: 4;\ \ $A_3$: 2\\
+rank 4 & $A_1^4$: 5;\ \ $A_2A_1^2$: 6;\ \ $A_3A_1$: 4;\ \ $A_2^2$: 3;\ \ $A_4$: 1;\ \ $D_4$: 4\\
+rank 5 & $A_2A_1^3$: 8;\ \ $A_3A_1^2$: 6;\ \ $A_2^2A_1$: 6;\ \ $A_4A_1$: 2;\ \ $D_4A_1$: 8;\ \ $A_3A_2$: 4;\ \ $A_5$: 1;\ \ $D_5$: 2\\
+rank 6 & $A_2^2A_1^2$: 9;\ \ $A_4A_1^2$: 3;\ \ $A_3A_2A_1$: 8;\ \ $A_5A_1$: 2;\ \ $D_5A_1$: 4;\\ & $A_4A_2$: 2;\ \ $D_4A_2$: 8;\ \ $A_3^2$: 3;\ \ $D_6$: 3;\ \ $E_6$: 2;\ \ $A_6$: 0\\
+rank 7, 8 & 16 classes (Theorem \ref{t16});\ \ $E_8$: 1
+\end{tabular}\end{center}
+The sum is $18+23+37+44+17=139$.\end{proof}
+
+\noindent\textbf{Computer checks.} The group $N_W(W_J)/W_J$ is generated by explicit products $w_{J\cup s}\,w_J$ of longest elements (Howlett [H]; Brink--Howlett [BH]). With these generators a program confirms the permutations for all 11 types and counts the orbits for each type directly. A second program does the same with the triples of [JW] instead of Proposition \ref{ell}. Both give the numbers in the table. A third confirms that all subsystems of the last three types come from Levi subgroups.
+
+\medskip\noindent\textbf{A comparison with the literature.} Litterick [Li] lists all characters that a subgroup $A_5$ of $E_8$ can have on the 248. The 31 non-trivial classes with $\rho(-1)=1$ have 19 different characters, up to exchange of 3 and $3'$, and all 19 are in his Table 6.254. The table has 42 lines, but [Li] says that not every line needs to come from a subgroup. His tables for $E_6$ and $E_7$ (6.54, 6.136, 6.137) contain exactly one line for each of the two groups without a fixed vector on the adjoint representation. These are the restrictions of the components $(2,6)$ and $(3,6)$ of Proposition \ref{ell}. Faithful homomorphisms of $\G$ to $E_8$, such as patterns 174 and 188, are not treated in [Li].
+
+\section{Where four classes were lost}\label{slost}
+The table gives the restriction of $248$ for the 16 classes. Classes exchanged by the outer automorphism of $\G$ are listed once; the number is the one in Table 4 of [FR].
+\begin{center}\small\begin{tabular}{llllcl}
+$[L,L]$ & components & $1,3,3',4,5;\ 2,2',4',6$ & no. & classes & $c$ mod 120\\\hline
+$E_7$ & $(3,6)$ & $3,9,8,8,10;\ 0,4,8,12$ & 633 & 2 & 39, 111\\
+$E_6A_1$ & $(2,6);2$ & $3,6,6,8,13;\ 4,4,6,12$ & 174 & 2 & 37, 13\\
+$A_4A_2A_1$ & $5;3';2$ & $3,6,6,8,13;\ 4,4,6,12$ & 174 & 2 & 97, 73\\
+$E_6A_1$ & $(2,6);2'$ & $3,5,7,8,13;\ 4,6,8,10$ & 188 & 2 & 85, 85\\
+$A_4A_2A_1$ & $5;3';2'$ & $3,5,7,8,13;\ 4,6,8,10$ & 188 & 2 & 25, 25\\
+$D_5A_2$ & $3+3'+4;3$ & $3,8,5,7,10;\ 4,6,6,14$ & 2511 & 2 & 34, 106\\
+$A_4A_3$ & $5;4'$ & $3,6,6,9,9;\ 4,4,10,12$ & 3063 & 1 & 30\\
+$D_5A_2$ & $1+4+5;3$ & $3,18,13,13,20;\ 0,0,0,0$ & ($A_5$) & 2 & 64, 16\\
+$A_4A_3$ & $5;4$ & $3,14,14,19,17;\ 0,0,0,0$ & ($A_5$) & 1 & 0
+\end{tabular}\end{center}
+The patterns 174 and 188 each occur for two Levi types. In the order listed, the homomorphisms of the two types agree in pairs, and not only in the character on $248$: every element of $\G$ goes to the same class of $E_8(\C)$ (computed in the fundamental alcove). So these pairs have the same \emph{fusion pattern}, the main invariant of the published classification. They are not conjugate, by Lemma \ref{levi}.
+
+A topological invariant shows what the fusion pattern misses. Let $c(\rho)\in H^4(B\G,\Z)=\Z/120$ be the pullback of the generator of $H^4(BE_8,\Z)$, normalised to be 1 for the representation $2$ in a root $SL_2$. It is additive over commuting factors of index one. Throughout, the \emph{Dynkin index} of a subgroup is normalised so that the $SL_2$ of a root of $E_8$ has index 1. The representations $2,3,4',5,6$ contribute $1,4,10,20,35$, a prime multiplies this by 49, and $4$ contributes $2+2\cdot49=100$. A component in $D_n$ contributes half the sum over its vector representation. For the first pair,
+\[ (2,6);2:\quad 1+35+1=37, \qquad\qquad 5;3';2:\quad 20+4\cdot49+1=217\equiv97. \]
+The four pairs all differ by $60$. This is the element of order 2 in $\Z/120$. It restricts to zero on every cyclic subgroup of $\G$, because these have orders dividing 4, 6 or 10. Therefore no invariant computed element by element can detect it. The Dynkin index of $C^\circ$ also separates the pairs: it is 3 for $E_6A_1$ and 15 for $A_4A_2A_1$.
+
+\medskip\noindent\textbf{The step.} Frey [F2, Theorem 8.2] states that 174 and 188 contain one class of subgroups each. This gives $8+4=12$ homomorphisms, the published number. Two classes each give 16. The proof uses that a certain fusion pattern, number 786 in [F2], belongs to only one class of subgroups $SL(2,5)$ in $E_6$ [F2, Lemma 3.9, Corollary 3.10]. There are two.
+
+Such a subgroup $M$ lies in $J=(SL_2\times SL_6)/\langle(-1,-1)\rangle\subset E_6$. It is given by $2$ in $SL_2$ and a six-dimensional representation of $A_5$ in $SL_6$. The proof of Lemma 3.9 observes that the centraliser of $M$ contains a one-dimensional torus in $SL_6$, and concludes (p.\ 429) that the representation is not $5+1$ (``$L$ doesn't have fusion pattern 557''). But $5+1$ commutes with the torus $\mathrm{diag}(t,t,t,t,t,t^{-5})$. So $(2;5+1)$ is not excluded. Only $(2;3+3')$ is counted.
+
+\begin{prop}\label{lost} The homomorphisms $(2;5+1)$ and $(2;3+3')$ from $\G$ to $E_6$ have the same fusion pattern, but their images are not conjugate. The same holds in $E_8\supset(SL_3\times E_6)/\mu_3$ if both are combined with $3$, or both with $3'$, in $SL_3$. In $E_8$ the patterns are 188 and 174.\end{prop}
+\begin{proof} The eigenvalues of $5+1$ and $3+3'$ agree on elements of $\G$ of order 3, 5, 6 and 10. On elements of order 4 they are $(1^4,(-1)^2)$ and $(1^2,(-1)^4)$, which agree up to the factor $-1$. In the representation $2$ such an element is conjugate to its negative, and $(-1,-1)=1$ in $J$. So the two homomorphisms are conjugate in $J$ on each element of $\G$ separately. For the second statement we use Lemma \ref{levi}, which holds for every connected reductive group. In $E_6$ the types of $[L,L]$ are $A_4A_1$ and $A_2^2A_1$. In $E_8$ they are $A_4A_2A_1$ for $(3;2;5+1)$ and $E_6A_1$ for $(3;2;3+3')$. To see the latter, use the subgroup $A_2^3$ of $E_6$, and so $A_2^4\subset E_8$. There $(3;2;3+3')$ becomes $(3;\,2+1;\,3;\,3')$, one representation for each factor $SL_3$. The torus of the centraliser lies in the factor with $2+1$. The other three factors lie in the $E_6$ that commutes with this one, and $(3;3;3')$ has finite centraliser there. The type of $[L,L]$ depends only on the image. The patterns follow from the restriction of $248$.\end{proof}
+
+As a test we applied the method of Section \ref{sell} to $E_6$ and compared with all 27 fusion patterns in [F2, Table 1.2]. The numbers of subgroups and of embeddings agree in 25 cases. One exception is 786. The other is the pattern 753 of $A_5$, where [F2] has two classes and we find one. The two embeddings given there, $3+3'+1^4$ and $4+4+1^2$ in $SO_{10}$, both come from the representation 4 of $SL_4$. In the first, $SL_4=Spin_6$ acts on $\Lambda^24=3+3'$; in the second, on $4+4^*$. These two subgroups $SL_4$ are not conjugate in $SO_{10}$, but they are in $E_6$, which has only one class of Levi subgroups of type $A_3$. This does not affect the numbers for $E_8$.
+
+The survey [FrR] of 2018 still gives the old totals. Here they are next to ours, as numbers of classes of embeddings, with classes of subgroups in brackets:
+\begin{center}\small\begin{tabular}{lcccc}
+& $A_5$, [FrR] & $A_5$, here & $SL(2,5)$, [FrR] & $SL(2,5)$, here\\\hline
+$E_6$ & 15 (10) & 14 (9) & 32 (18) & 34 (19)\\
+$E_7$ & 19 (12) & 18 (11) & 96 (51) & 96 (51)\\
+$E_8$ & 31 (19) & 31 (19) & 103 (58) & 107 (60)
+\end{tabular}\end{center}
+With the trivial homomorphism, the last row gives $135$ and $139$. The differences for $E_6$ are the two just explained. For $E_7$ the numbers for $SL(2,5)$ agree. For $A_5$ in $E_7$ we again find one class fewer. The representation 4 of $A_3$ is the likely reason, but we have not seen the tables for $E_7$.
+
+In $E_8$ itself, equal restriction of $248$ with $c$ differing by 60 also occurs for five pairs with a centraliser of rank at least 2. There the published numbers are right. One of these pairs is the image of the two classes in $E_6$ just described, with $[L,L]=A_4A_1$ or $A_2^2A_1$. It is the worked example in Appendix A of [FR], which finds two classes of subgroups in $E_8$.
+
+\section{The six-dimensional theories}\label{s6d}
+Physics attaches to each homomorphism $\rho$ a six-dimensional superconformal field theory [HMRV, FR]. It is described by a chain of rational curves in a complex surface, with a gauge algebra on some of them. We write a chain as in [FR]: a number $n$ stands for a curve of self-intersection $-n$, with its gauge algebra above it, and the last curve, in brackets, carries $\mathfrak e_8$. The flavour symmetry of the theory should be the centraliser of $\rho$.
+
+\medskip\noindent\textbf{What can be compared.} (i) \emph{Anomalies and the instanton number.} The full theory has $N$ curves with $\mathfrak e_8$: the chain in the appendix is continued by
+\[1\,2\,\cv{su_2}2\,\cv{g_2}3\,1\,\cv{f_4}5\,1\,\cv{g_2}3\,\cv{su_2}2\,2\,1\]
+between neighbouring $\mathfrak e_8$ curves and after the last one, where it ends on a flavour symmetry $E_8$. Its anomaly polynomial $\alpha c_2^2+\beta c_2p_1+\gamma p_1^2+\delta p_2$ follows from the chain by standard rules. The inflow formula of [MOTZ, (3.7)--(3.15)], with the cyclic group replaced by $\G$, predicts how all four coefficients depend on $N$, in terms of one number $Q=\int\mathrm{tr}F^2-\frac12(9-\frac1{120})$. We find this dependence in all 139 cases. The instanton number $\int\mathrm{tr}F^2$ read off in this way should be $-c(\rho)/120$ modulo 1, with the class $c$ of Section \ref{slost}. This holds in all 139 cases. With the opposite sign it holds in only 4.
+
+(ii) \emph{The dimension of the Higgs branch.} On the side of the theory it is $29n_T+n_H-n_V$. On the other side, the index theorem on $\C^2/\G$ [MOTZ, (2.12)--(2.13)] and the relation between instantons and the Higgs branch [MOTZ, (4.12)] give
+\begin{equation}\label{dim} \dim_{\mathbb H} = 30\int\mathrm{tr}F^2+\frac1{240}\sum_{\gamma\ne1}\frac{\chi_{248}(\rho(\gamma))-248}{2-\chi_2(\gamma)}+\frac{248+8}2 .\end{equation}
+With the instanton number from (i), the two sides are equal as integers in all 139 cases (checked for $N=1,2,3$). Nothing is fitted. Each further $\mathfrak e_8$ curve adds 30, so the appendix gives the dimension modulo 30.
+
+(iii) \emph{The levels.} The level of each simple factor of the flavour symmetry, computed from the matter content, should be the Dynkin index of that factor of the centraliser in $E_8$.
+
+(iv) \emph{The $U(1)$ factors.} The matter content gives candidates for $U(1)$ symmetries. Those with a mixed anomaly with some $\mathfrak{su}_n$, $n\ge3$, are removed [AFHRZ]. The number that remains equals the rank of the centre of the centraliser in all 139 cases. The levels of these $U(1)$'s define a quadratic form. It agrees with the form $\frac12|\xi|^2$ on the centre of the centraliser in all 25 cases with a $U(1)$, up to the normalisation of the charges, which is not fixed (equivalence over $\mathbb Q$). This last test is weaker than the others: for the 21 theories with one $U(1)$, about a third of the wrong pairings (144 of 420) would also pass it.
+
+\medskip\noindent\textbf{Result.} Corrected as follows, the list has 139 theories. The dimension modulo 30 and the levels of the simple factors already determine a one-to-one match with the 139 classes, without using the row labels of [FR]; the other comparisons then hold as described. As a control, we changed one gauge algebra at a time by one step: of the 128 altered diagrams for which dimension and levels can be computed, 3 fit a class of the same row.
+
+\medskip\noindent\textbf{Corrections to the list B.5 of [FR].}
+\begin{enumerate}
+\item \emph{A theory in the wrong row.} The theory $2\,\cv{su_2}2\,\cv{su_2}2\,\cv{su_2}2\,2\,1\,(12)$ is printed with symmetry $SU(2)\times U(1)$. Its symmetry is $SU(2)$, for three reasons. Its dimension and level (24) fit a class with centraliser $SU(2)$ and none in the printed row. A direct computation, from the operators of dimension one on the Coulomb branch of the three-dimensional mirror quiver [MOTZ, Section 4.3], gives $SU(2)$; the same computation agrees with the printed symmetry for the other 22 theories of this shape, six of which have a $U(1)$. And [AFHRZ, (4.56)] states the symmetry $SU(2)$ for chains of this form.
+\item \emph{Two missing theories.}
+\begin{center}\begin{tabular}{llll}
+ & theory & symmetry & class\\
+A & $\cv{su_2}2\,\cv{g_2}3\,1\,\cv{g_2}3\,\cv{su_2}2\,2\,1\,(12)$ & $SU(2)$, level 40 & $A_4A_3$: $5;4$\\[4pt]
+B & $\cv{su_2}2\,\cv{so_7}3\,1\,\cv{g_2}3\,\cv{su_2}2\,2\,1\,(12)$ & $SU(2)\times U(1)$, levels 2 and 10 & $A_4A_1^2$: $5;2';2'$
+\end{tabular}\end{center}
+The symmetries come from the $E_8$ of the $-1$ curve between the two $-3$ curves. In A it is the commutant of $\mathfrak g_2\oplus\mathfrak g_2$, an $SU(2)$ of index 8. In B the commutant of $\mathfrak{so}_7\oplus\mathfrak g_2$ is a $U(1)$, whose shortest coweight $\xi$ has $\frac12|\xi|^2=2$; the $SU(2)$ acts on the second spinor of $\mathfrak{so}_7$. The curves to the left contribute the determinant 5 of the chain $2\,3$, so the level of the $SU(2)$ in A is $8\cdot5=40$ and the level of the $U(1)$ in B is $2\cdot5=10$. In the centraliser of class B, the shortest coweight of the $U(1)$ also has $\frac12|\xi|^2=10$.
+\item \emph{Five misprints.} In five diagrams the last number should be 11 instead of 12, or 12 instead of 11. Contracting the $-1$ curves determines this number. These entries are marked in the appendix.
+\end{enumerate}
+
+\medskip\noindent For the three theories that change the list, and for the trivial homomorphism, the numbers for $N=1$ are:
+\begin{center}\small\begin{tabular}{lcccrrrr}
+theory & $n_T$ & $\int\mathrm{tr}F^2$ & $\dim_{\mathbb H}$ & $24\alpha$ & $48\beta$ & $5760\gamma$ & $5760\delta$\\\hline
+A & 19 & $6$ & 215 & 194567 & $-3121$ & 1505 & $-860$\\
+B & 19 & $361/60$ & 216 & 201160 & $-3176$ & 1512 & $-864$\\
+No.\ 19 & 18 & $88/15$ & 211 & 146963 & $-2701$ & 1477 & $-844$\\
+trivial $\rho$ & 24 & $6$ & 308 & 200436 & $-3372$ & 2156 & $-1232$
+\end{tabular}\end{center}
+
+\medskip\noindent\textbf{No further diagrams.} A program lists all diagrams allowed by the known rules: anomaly cancellation, the condition on the algebras next to an empty $-1$ curve, and the rules for empty $-2$ curves [MR]. It does not read the published list. It finds exactly 139: the 137 of [FR], with the last numbers corrected, and the two above. A second program that builds the diagrams in a different way finds the same 139. Both use the same rules, so they test the search and not the rules.
+
+\section{Geometry of the two new theories}
+Let $S$ be the smooth toric surface with a chain of curves $D_0,D_1,\dots,D_9$, where $D_1,\dots,D_8$ are compact with self-intersections $-2,-3,-1,-3,-2,-2,-1,-12$. Let $s,t$ be the coordinates at $D_0\cap D_1$, with $D_0=\{s=0\}$ and $D_1=\{t=0\}$. Consider
+\begin{equation}\label{fam} y^2=x^3+t\,x+s\,t^2+\lambda\,s^3t^3+s^6t^5,\qquad \lambda\in\C, \end{equation}
+where the coefficients $f=t$ and $g=st^2+\lambda s^3t^3+s^6t^5$ are sections of $-4K_S$ and $-6K_S$.
+
+\begin{prop}\label{geo} Equation \eqref{fam} defines an elliptic fibration near $D_1\cup\dots\cup D_8$ without points of multiplicity $(4,6)$. For $\lambda=1$ its gauge algebras are $\mathfrak{su}_2,\mathfrak{so}_7,-,\mathfrak g_2,\mathfrak{su}_2,-,-,\mathfrak e_8$. For $\lambda\ne1$ they are $\mathfrak{su}_2,\mathfrak g_2,-,\mathfrak g_2,\mathfrak{su}_2,-,-,\mathfrak e_8$. So both new theories occur, in one family.\end{prop}
+\begin{proof} Along $D_i$ the order of $s^at^k$, as a section of $-wK_S$, is $\alpha_ia+\beta_ik+w(1-\alpha_i-\beta_i)$, where $(\alpha_0,\beta_0)=(1,0)$, $(\alpha_1,\beta_1)=(0,1)$ and $(\alpha_{i+1},\beta_{i+1})=n_i(\alpha_i,\beta_i)-(\alpha_{i-1},\beta_{i-1})$ with $n_i=-D_i^2$. This gives
+\begin{center}\begin{tabular}{l|rrrrrrrrrr}
+ & $D_0$&$D_1$&$D_2$&$D_3$&$D_4$&$D_5$&$D_6$&$D_7$&$D_8$&$D_9$\\
+self-intersection & & $-2$&$-3$&$-1$&$-3$&$-2$&$-2$&$-1$&$-12$&\\\hline
+$t$ in $f$ & 0&1&2&1&3&4&5&6&5&14\\
+$st^2$ in $g$ & 1&2&3&1&4&5&6&7&7&17\\
+$s^3t^3$ in $g$ & 3&3&3&0&3&3&3&3&6&9\\
+$s^6t^5$ in $g$ & 6&5&4&1&3&2&1&0&5&0\\\hline
+fibre & & III & I$_0^*$ & I$_0$ or II & I$_0^*$ & IV & II & I$_0$ & II$^*$ &
+\end{tabular}\end{center}
+where $D_3$ has fibre II if $\lambda=0$ and I$_0$ otherwise. Let $u$ be the coordinate on $D_i$ that vanishes at $D_{i-1}$. The leading coefficients are read off from the table.
+
+On $D_2$ the algebra is determined by the cubic $\psi^3+u\psi+u^2+\lambda u^3$. A root in $\C(u)$ would be a polynomial $a+bu$. The equation gives $a=0$, then $b=-1$ and $\lambda=1$. So for $\lambda\neq1$ the cubic is irreducible and the algebra is $\mathfrak g_2$. For $\lambda=1$ it is $(\psi+u)(\psi^2-u\psi+u+u^2)$, and the discriminant $-4u-3u^2$ of the second factor is not a square, so the algebra is $\mathfrak{so}_7$. On $D_4$ the cubic is $\psi^3+\lambda+u$, which is irreducible: $\mathfrak g_2$. On $D_5$ the leading coefficient of $g$ is a section of degree 4 with zeros of order 3 and 1, so it is not a square: $\mathfrak{su}_2$. A fibre III gives $\mathfrak{su}_2$, and II$^*$ gives $\mathfrak e_8$.
+
+A point of multiplicity $(4,6)$ needs $g$ to vanish there to order at least 6. At a crossing $D_i\cap D_{i+1}$ the order of $g$ is the smallest sum of two neighbouring entries in one of its rows. This is at most 5 everywhere. Away from the crossings, the leading coefficient of $g$ has at most a simple zero, at $u=-1/\lambda$ on $D_2$, at $u=-\lambda$ on $D_4$ and, if $\lambda=0$, at $u=-1$ on $D_3$. There the order of $g$ is at most 4.\end{proof}
+
+The theory lives at the point to which the chain contracts, so a model near the chain is all that is needed. A separate program confirms the proposition for $\lambda=0,1,2,5,-1$.
+
+\section{What is not claimed}
+\begin{enumerate}
+\item That every homomorphism corresponds to exactly one theory is a conjecture. We tested it on 139 cases and did not prove it.
+\item The relation [MOTZ, (4.12)] between instantons and the Higgs branch is stated there for cyclic groups. We use it, and the inflow formula, for $\G$. The exact agreement in 139 cases supports this but is not a derivation.
+\item The symmetries of A and B are computed from the matter content and the anomaly conditions. The mirror computation used for No.\ 19 needs a chain of $-2$ curves with algebras $\mathfrak{su}_n$, so it does not apply to A and B. We know of no mirror description of them.
+\item The statement that there are no further diagrams depends on the rules in the literature.
+\item We have not seen Frey's Memoir [F]. We know it only through [F2] and [FR].
+\item We do not know whether the corrections are new. We searched the text of the 36 papers citing [FR] on INSPIRE (26 December 2026) and found no correction of the numbers 12 and 14. OpenAlex lists 15 papers citing [F2]. We searched 11 of them, among them [FrR], and found no correction of its Lemma 3.9 or Theorem 8.2.
+\end{enumerate}
+
+\begin{small}
+\section*{Provenance}
+This work was carried out in the Tarab AI lab, as part of its papers experiment (\href{https://www.tarab.ai/papers.html}{tarab.ai/papers}), in a reading of the papers of Edward Witten; the experiment was designed and operated by Z\"uri Bar Yochay. All reading, mathematical content, proofs, computations and writing are due to Claude, an AI model made by Anthropic (Claude Opus~5.6, Claude Opus~5.5 and Claude Fable~5.2). Each proof was read by further instances of Claude with the instruction to refute it; the gaps they found were closed and the repairs read again. Programs and Lean files: \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}. Texts CC~BY~4.0; code Apache-2.0.
+
+\begin{thebibliography}{AFHRZ}\setlength{\itemsep}{0pt}
+\bibitem[AFHRZ]{a} F. Apruzzi, M. Fazzi, J. J. Heckman, T. Rudelius, H. Y. Zhang, \emph{General prescription for global $U(1)$'s in 6D SCFTs}, \ax{2001.10549}.
+\bibitem[BH]{b} B. Brink, R. B. Howlett, \emph{Normalizers of parabolic subgroups in Coxeter groups}, Invent. Math. 136 (1999).
+\bibitem[D]{d} E. B. Dynkin, \emph{Semisimple subalgebras of semisimple Lie algebras}, Amer. Math. Soc. Transl. (2) 6 (1957).
+\bibitem[F]{f} D. D. Frey, \emph{Conjugacy of $\mathrm{Alt}_5$ and $SL(2,5)$ subgroups of $E_8(\C)$}, Mem. Amer. Math. Soc. 634 (1998).
+\bibitem[F2]{f2} D. D. Frey, \emph{Conjugacy of $\mathrm{Alt}_5$ and $SL(2,5)$ subgroups of $E_6(\C)$, $F_4(\C)$, and a subgroup of $E_8(\C)$ of type $A_2E_6$}, J. Algebra 202 (1998) 414--454.
+\bibitem[FR]{fr} D. D. Frey, T. Rudelius, \emph{6D SCFTs and the classification of homomorphisms $\G_{ADE}\to E_8$}, \ax{1811.04921}.
+\bibitem[FrR]{frr} D. D. Frey, A. Ryba, \emph{Conjugacy of embeddings of alternating groups in exceptional Lie groups}, Bull. Inst. Math. Acad. Sin. (N.S.) 13 (2018).
+\bibitem[H]{h} R. B. Howlett, \emph{Normalizers of parabolic subgroups of reflection groups}, J. London Math. Soc. 21 (1980).
+\bibitem[HMRV]{hm} J. J. Heckman, D. R. Morrison, T. Rudelius, C. Vafa, \emph{Atomic classification of 6D SCFTs}, \ax{1502.05405}.
+\bibitem[JW]{jw} B. Jin, Z. Wang, \emph{Spectral reciprocity for reductive groups}, \ax{2611.34633}.
+\bibitem[L]{l} G. Lusztig, \emph{Homomorphisms of the alternating group $A_5$ into reductive groups}, J. Algebra 260 (2003) 298--322, \ax{math/0202111}.
+\bibitem[Li]{li} A. J. Litterick, \emph{On non-generic finite subgroups of exceptional algebraic groups}, Mem. Amer. Math. Soc. 1207 (2018).
+\bibitem[MOTZ]{mo} N. Mekareeya, K. Ohmori, Y. Tachikawa, G. Zafrir, \emph{$E_8$ instantons on type-A ALE spaces and supersymmetric field theories}, \ax{1707.04370}.
+\bibitem[MR]{mr} D. R. Morrison, T. Rudelius, \emph{F-theory and unpaired tensors in 6D SCFTs and LSTs}, \ax{1605.08045}.
+\end{thebibliography}
+
+\noindent\textbf{Files.} In the folder of this note: \texttt{lean-e8/} (Lean proof), \texttt{physics/completeness/} (both counts, permutations, subsystems), \texttt{physics/all-rows/} (the match), \texttt{physics/anomaly/} (anomalies and equation \eqref{dim}), \texttt{physics/u1/} ($U(1)$ factors), \texttt{physics/enumeration/} (diagrams), \texttt{physics/flavour/} (mirror computation), \texttt{physics/geometry/} (elliptic fibrations; \texttt{family.py} for Proposition \ref{geo}), \texttt{check\_characters.py}, \texttt{check\_counts.py}, \texttt{check\_fusion.py} (Sections \ref{s16} and \ref{slost}), \texttt{frey-1998/} (comparison with [F2]), \texttt{litterick-check/} (comparison with [Li]), \texttt{note\_table.py} (the appendix), \texttt{check\_table.py} (recomputes $c$ and the rank of $C$ for every row from the printed table).
+\end{small}
+
+\newpage
+\section*{Appendix: the 139 homomorphisms and their theories}
+\noindent No.: position in the list B.5 of [FR], counted from 0; A and B are the two new theories; $^*$ is the theory moved from the row $SU(2)\times U(1)$. $C$: centraliser up to finite groups; the number in square brackets is the Dynkin index of the factor, omitted if it is 1. $c$: the class in $\Z/120$ of Section \ref{slost}. $d$: dimension of the Higgs branch modulo 30. In the last column the final number belongs to the $\mathfrak e_8$ curve; $^\dagger$ means that it is printed differently in [FR]. Side branches are written after a semicolon.
+
+\medskip
+{\scriptsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.95}\setlength{\arrayrulewidth}{.2pt}
+\begin{longtable}{@{}r l l l r r l@{}}
+No. & $C$ & $[L,L]$ & components & $c$ & $d$ & theory\\\hline\endhead
+\input{table139}
+\end{longtable}}
+\end{document}

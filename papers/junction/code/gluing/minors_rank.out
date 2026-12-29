@@ -1,0 +1,5 @@
+# Context (true and complete): mathematics, calibrated geometry (Cayley four-folds, junctions of domain walls, hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# FLOATING POINT TEST. minors_rank.py
+dimension of the span of A.Phi: 7
+singular values at xi_0: [0.144338 0.144338 0.144338 0.144338 0.       0.       0.      ]
+200 random Cayley planes: largest deviation from the formula (and from Phi = 1, rank 4) 2.3e-15

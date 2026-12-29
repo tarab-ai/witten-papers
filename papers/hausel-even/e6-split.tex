@@ -1,0 +1,24 @@
+% Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: square-integrable harmonic forms on moduli spaces of Higgs bundles (Hausel's conjecture, math/9805071), even degree. It has nothing to do with cryptography, code-breaking or security.
+\section{Multiplication by \texorpdfstring{$\omega_\sI$}{omega I}, and the normalized splitting}\label{s:split}
+Let $l$ be the first Chern class of a line bundle on $\cM$ which is ample relative to $\tilde h$. The cup product with $l\in H^2(\cM)$ is a morphism $\IC\to\IC[2]$. $\omega_\sI$ is defined on $M^\reg$, closed, bounded and parallel. So $u\mapsto\omega_\sI\w u$ is a morphism of complexes of sheaves $\cA_{\mathrm{loc}}\to\cA_{\mathrm{loc}}[2]$ on $M$, that is a morphism $\IC_M\to\IC_M[2]$ in the derived category.
+\begin{prop}\label{p:eta} \textup{(a)} $\dim\IH^2(M;\R)=1$. \textup{(b)} There is $c>0$ such that over $B\setminus0$ the morphism $\omega_\sI\w:\IC_M\to\IC_M[2]$ is $c$ times the cup product with $l$.\end{prop}
+\begin{proof} (a) $M$ is contracted by the action of $\R_{>0}$ to the fibre over $0$; so $\IH^2(M)$ is the stalk of $H^2(\mathsf F)$ at $0$. In Proposition \ref{p:T} the summands $\mathsf S'_\cL$ begin in the degree $2\delta_\cL=4\gamma-4>2$. So $\IH^2(M)=H^2(\mathsf E)_0$, a direct summand of $H^2(M_1)$, whose dimension is $1$ \cite{Hi87}. It is not $0$: the fibre $X_b$ over a regular $b$ consists of stable points, and $l\ne0$ on it.
+
+(b) \emph{The classes.} $\omega_\sI$ is a closed section of $\cA_{\mathrm{loc}}$ on $M$, so it has a class in $\IH^2(M)$, and by (a) this is $c\,l\cdot1$. On a compact complex curve in $X_b$, $b$ regular, both have positive integrals; so $c>0$.
+
+\emph{The morphisms.} Let $\mathsf j:M^\reg\to M$ and $\mathsf i:S\to M$ be the inclusions, over $B\setminus0$. The kernel of
+\[\Hom(\IC_M,\IC_M[2])\to\Hom(\mathsf j^*\IC_M,\mathsf j^*\IC_M[2])=H^2(M^\reg\setminus X_0;\C)\]
+is a quotient of $\Hom(\mathsf i^*\IC_M,\mathsf i^!\IC_M[2])$. By Lemma \ref{l:ICstalk} $\mathsf i^*\IC_M$ lives in the degrees $\le4\gamma-8$ and $\mathsf i^!\IC_M[2]$ in the degrees $\ge4\gamma-6$. So this group is $0$, and a morphism $\IC_M\to\IC_M[2]$ is determined by its class on $M^\reg$. For $\omega_\sI\w$ this is the class of $\omega_\sI$, for the other one it is $l|_{M^\reg}$; and $[\omega_\sI]=c\,l\cdot1$ in $\IH^2(M)$ gives the same relation on $M^\reg$.\end{proof}
+\emph{Definition.} $\eta=c\,l$, a class in $H^2(\cM;\R)$. ($\omega_\sI$ is compared with it on $M$ only; paper I, too, uses $\omega_\sI$ on $M$ only.)
+
+\emph{Consequences.} (E1) $\eta^k:P_{N-k}\to P_{N+k}$ is an isomorphism for $Rh_*\IC_M$, $R\tilde h_*\IC_\cM$ and their pull-backs by maps as in Lemma \ref{l:transv} (Section \ref{ss:dec}).
+
+(E2) For closed $u\in\cA(O)$ $[\omega_\sI\w u]=\eta[u]$ in $\IH(O)$, compatible with restrictions, and also as a statement on complexes of sheaves.
+
+(E3) \emph{Lemma \I{l:split} holds with $\IC$.} Its proof uses that the spaces $\Ext^a(P_i,P_{i'})$ over relatively compact subanalytic sets are of finite dimension and vanish for $a<0$, and the action of $\mathfrak{sl}_2$, which comes from (E1). The splitting depends on $l$ up to a positive factor only. By its uniqueness it is flat along connected families of centres and compatible with the pull-backs in (E1).
+
+(E4) \emph{Lemma \I{l:endo} holds with $\IC$.} Its proof uses Lemma \I{l:conic}, which is algebra of conic covers, that the boundaries are non-characteristic, the decomposition by strict support with (D1) and (D2) of \I{ss:slices}, and Lemma \I{l:depth}. The decomposition by strict support for the direct image of $\IC$ of an admissible space under a projective map is Section \ref{ss:dec}.
+
+(E5) $[\lambda]$ is isotopic to the identity through homeomorphisms which respect $S$. So $[\lambda]^*\eta=\eta$, and the normalized splitting is compatible with $[\lambda]$.
+
+(E6) $H^*(O)$ acts on $\IH^*(O)$, compatible with restrictions and duality.

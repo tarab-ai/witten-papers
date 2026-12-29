@@ -1,0 +1,28 @@
+1 U(1)×U(1) physics [[3, 2], [2, 13/3]] centraliser [[3, -12], [-12, 51]] class (1, (2, 3)) (1, (2, 3)) agree
+2 U(1)×U(1) physics [[8, 4], [4, 8]] centraliser [[2, -15], [-15, 114]] class (3, (2, 3)) (3, (2, 3)) agree
+3 U(1)×U(1) physics [[6, 3], [3, 6]] centraliser [[2, -15], [-15, 114]] class (3, (2, 3)) (3, (2, 3)) agree
+4 U(1)×U(1) physics [[3, 0], [0, 15]] centraliser [[15, -40], [-40, 115]] class (5, (2, 5)) (5, (2, 5)) agree
+20 SU(2)×U(1) physics [[10]] centraliser [[10]] class (10,) (10,) agree
+21 SU(2)×U(1) physics [[18]] centraliser [[2]] class (2,) (2,) agree
+22 SU(2)×U(1) physics [[24]] centraliser [[6]] class (6,) (6,) agree
+23 SU(2)×U(1) physics [[6]] centraliser [[6]] class (6,) (6,) agree
+24 SU(2)×U(1) physics [[6]] centraliser [[6]] class (6,) (6,) agree
+25 SU(2)×U(1) physics [[6]] centraliser [[6]] class (6,) (6,) agree
+47 SU(2)×SU(2)×U(1) physics [[6]] centraliser [[6]] class (6,) (6,) agree
+48 SU(2)×SU(2)×U(1) physics [[3/2]] centraliser [[6]] class (6,) (6,) agree
+53 SU(3)×U(1) physics [[3]] centraliser [[3]] class (3,) (3,) agree
+54 SU(3)×U(1) physics [[5/3]] centraliser [[15]] class (15,) (15,) agree
+55 SU(3)×U(1) physics [[15]] centraliser [[15]] class (15,) (15,) agree
+56 SU(3)×U(1) physics [[3]] centraliser [[3]] class (3,) (3,) agree
+73 Sp(2)×U(1) physics [[2]] centraliser [[2]] class (2,) (2,) agree
+74 Sp(2)×U(1) physics [[6]] centraliser [[6]] class (6,) (6,) agree
+75 Sp(2)×U(1) physics [[24]] centraliser [[6]] class (6,) (6,) agree
+76 Sp(2)×U(1) physics [[2]] centraliser [[2]] class (2,) (2,) agree
+96 SO(7)×U(1) physics [[3/2]] centraliser [[6]] class (6,) (6,) agree
+97 SO(7)×U(1) physics [[6]] centraliser [[6]] class (6,) (6,) agree
+99 SU(4)×U(1) physics [[3/2]] centraliser [[6]] class (6,) (6,) agree
+100 SU(4)×U(1) physics [[54]] centraliser [[6]] class (6,) (6,) agree
+B SU(2)×U(1) physics [[10]] centraliser [[10]] class (10,) (10,) agree
+number of U(1) factors agrees: 139 of 139
+level form agrees over Q: 25 of 25
+control: among the 21 theories with one U(1), a theory and the centraliser of a different one agree in 144 of 420 pairs

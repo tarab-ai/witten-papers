@@ -1,0 +1,55 @@
+A. lattice at the strata
+genus 2 : type of Gamma [1, 2, 2]
+  line: image of v -> <v,c_k>: elementary divisors [1], splits over Z
+     fibre [1, 5, 11, 14, 11, 5, 1]  invariants of Lambda^q [1, 5, 11, 14, 11, 5, 1]  rest [0, 0, 0, 0, 0, 0, 0]
+  conic: image of v -> <v,c_k>: elementary divisors [1], splits over Z
+     fibre [1, 5, 12, 18, 17, 9, 2]  invariants of Lambda^q [1, 5, 11, 14, 11, 5, 1]  rest [0, 0, 1, 4, 6, 4, 1]
+  crossing: image of v -> <v,c_k>: elementary divisors [1, 2], DOES NOT SPLIT: component group of order 2
+     fibre [1, 4, 8, 10, 9, 6, 2]  invariants of Lambda^q [1, 4, 8, 10, 8, 4, 1]  rest [0, 0, 0, 0, 1, 2, 1]
+  deep: <c1,c2> = -1 (unimodular block, splits); order of the total monodromy 4
+     fibre [1, 4, 8, 12, 13, 8, 2]  invariants of Lambda^q [1, 4, 7, 8, 7, 4, 1]  rest [0, 0, 1, 4, 6, 4, 1]
+6 points : type of Gamma [1, 1, 1]
+  line: image of v -> <v,c_k>: elementary divisors [1], splits over Z
+     fibre [1, 5, 12, 18, 17, 9, 2]  invariants of Lambda^q [1, 5, 11, 14, 11, 5, 1]  rest [0, 0, 1, 4, 6, 4, 1]
+  conic: image of v -> <v,c_k>: elementary divisors [1], splits over Z
+     fibre [1, 5, 11, 14, 11, 5, 1]  invariants of Lambda^q [1, 5, 11, 14, 11, 5, 1]  rest [0, 0, 0, 0, 0, 0, 0]
+  crossing: image of v -> <v,c_k>: elementary divisors [1, 1], splits over Z
+     fibre [1, 4, 10, 16, 17, 12, 4]  invariants of Lambda^q [1, 4, 8, 10, 8, 4, 1]  rest [0, 0, 2, 6, 9, 8, 3]
+  deep: <c1,c2> = -1 (unimodular block, splits); order of the total monodromy 4
+     fibre [1, 4, 8, 12, 13, 8, 2]  invariants of Lambda^q [1, 4, 7, 8, 7, 4, 1]  rest [0, 0, 1, 4, 6, 4, 1]
+5 points : type of Gamma [1, 1]
+  line: image of v -> <v,c_k>: elementary divisors [1], splits over Z
+     fibre [1, 3, 5, 5, 2]  invariants of Lambda^q [1, 3, 4, 3, 1]  rest [0, 0, 1, 2, 1]
+B. summands with smaller support (rest minus the stalks of larger supports)
+genus 2: conic: rest = t^2 (1+t)^4: True ; lines: rest 0: True
+  crossing: rest = t^4 (1+t)^2: True ; deep: rest = stalk of the conic part: True
+6 points: line: rest = t^2 (1+t)^4: True ; conic: rest 0: True
+  crossing: rest minus the two line parts = t^4(1+t)^2: True ; deep: = stalk of the line part: True
+5 points: line: rest = t^2 (1+t)^2: True
+C. action of the inversion on the components (eps_k = 1: the sheet of S passes through the node)
+  genus 2 conic eps=(1,): classes x = [(1/4,), (3/4,)], inversion permutes them by [1, 0]
+  genus 2 crossing eps=(0, 1): classes x = [(0, 1/2), (0, 3/2)], inversion permutes them by [1, 0]
+  genus 2 crossing eps=(1, 0): classes x = [(1/2, 0), (1/2, 1)], inversion permutes them by [1, 0]
+  6 points line eps=(0,): classes x = [(0,), (1/2,)], inversion permutes them by [0, 1]
+  6 points crossing eps=(0, 0): classes x = [(0, 0), (0, 1/2), (1/2, 0), (1/2, 1/2)], inversion permutes them by [0, 1, 2, 3]
+  5 points line eps=(0,): classes x = [(0,), (1/2,)], inversion permutes them by [0, 1]
+D. H^*(P^2,j_*Lambda^2)
+  relations hold in the braid group (Artin action), both reading directions: True , number 15
+  matrices satisfy the relations: True ; h^0 = 1 ; h^1 <= 0 (classes on P^2-D that vanish at the generic points of D)
+  genus 2: stalk ranks [15, 11, 8, 7], Euler number 4, h^* = [1, 0, 2, 0, 1]
+  6 points: stalk ranks [15, 11, 8, 7], Euler number 4, h^* = [1, 0, 2, 0, 1]
+  6 points, line D_j, Lambda^2 of the rank 4 lattice: Euler number 2 , h^* = [1, 0, 1]
+  5 points, Lambda^2: Euler number 2 , h^* = [1, 0, 1]
+E. Betti numbers
+  genus 2, WITHOUT the 15 crossing lines
+    M: from the list [1, 0, 1, 4, 2, 4, 2] , known [1, 0, 1, 4, 2, 34, 2] , difference [0, 0, 0, 0, 0, 30, 0] -> ** CONTRADICTION **
+    M-X_0: from the list [1, 0, 1, 4, 2, 6, 6, 2, 4, 1, 0, 1] ; from the sequence of (M,M-X_0) with rank 0 : [1, 0, 1, 4, 2, 36, 36, 2, 4, 1, 0, 1] False
+  genus 2, complete list
+    M: from the list [1, 0, 1, 4, 2, 34, 2] , known [1, 0, 1, 4, 2, 34, 2] , difference [0, 0, 0, 0, 0, 0, 0] -> summand at 0 only in the middle degree
+    M-X_0: from the list [1, 0, 1, 4, 2, 36, 36, 2, 4, 1, 0, 1] ; from the sequence of (M,M-X_0) with rank 0 : [1, 0, 1, 4, 2, 36, 36, 2, 4, 1, 0, 1] True
+  6 points
+    M: from the list [1, 0, 7, 0, 23, 0, 23] , known [1, 0, 7, 0, 23, 0, 49] , difference [0, 0, 0, 0, 0, 0, 26] -> summand at 0 only in the middle degree
+    M-X_0: from the list [1, 0, 7, 0, 23, 23, 23, 23, 0, 7, 0, 1] ; from the sequence of (M,M-X_0) with rank 26 : [1, 0, 7, 0, 23, 23, 23, 23, 0, 7, 0, 1] True
+  5 points
+    M: from the list [1, 0, 6, 0, 6] , known [1, 0, 6, 0, 17] , difference [0, 0, 0, 0, 11] -> summand at 0 only in the middle degree
+    M-X_0: from the list [1, 0, 6, 6, 6, 6, 0, 1] ; from the sequence of (M,M-X_0) with rank 11 : [1, 0, 6, 6, 6, 6, 0, 1] True

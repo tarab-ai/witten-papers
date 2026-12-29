@@ -1,0 +1,20 @@
+# Context (true and complete): mathematics, calibrated geometry (Cayley four-folds in flat eight-space, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# caps_test.py (floating point, not rigorous)
+0. coefficients of the minors (rows) in N1, N2 (columns), residual 4.9e-15, rank 4:
+[[-2.-0.j -0.+0.j]
+ [-2.+0.j  0.-0.j]
+ [ 0.-0.j -2.-0.j]
+ [-0.-0.j  2.+0.j]]
+1. 2(1-Phi/vol) / (|N1|^2/m^2+|N2|^2/m), th = 1e-2, t = 0..6: min    0.99    0.99    0.98    0.99    0.99    0.98    0.99  max    1.01    1.01    1.02    1.02    1.01    1.02    1.01
+2. log a = 4, size a^-1.9, t = 0..6 : old    2.18    3.94   10.50   28.38   77.07  209.47  591.62 | new    2.14    2.77    2.92    2.97    2.97    2.94    2.99 | new, adjoint    1.73    2.17    2.40    2.43    2.43    2.37    2.37
+2. log a = 4, size 0.05, t = 0..6 : old    2.22    4.06   11.09   35.16  127.61  594.35 3364.02 | new    2.19    2.80    2.91    2.91    3.02    2.96    2.94 | new, adjoint    1.73    2.26    2.38    2.44    2.47    2.43    2.45
+2. log a = 8, size a^-1.9, t = 0..6 : old    2.16    3.94   10.47   28.33   76.73  209.89  570.03 | new    2.17    2.81    2.89    2.98    2.90    2.91    2.99 | new, adjoint    1.73    2.22    2.40    2.41    2.40    2.43    2.43
+2. log a = 8, size 0.05, t = 0..6 : old    2.20    3.96   10.92   34.04  128.99  588.27 3337.01 | new    2.17    2.80    2.90    2.93    2.92    2.96    2.92 | new, adjoint    1.73    2.27    2.35    2.41    2.42    2.37    2.45
+2. size 0.05, t = -4..-1        : new    0.11    0.21    0.41    1.03 | adjoint    0.09    0.17    0.37    0.87
+3. size 1e-03, t = 0..6 : |E|/table    1.21    2.40    2.47    2.54    2.63    2.65    2.70
+3. size 1e-02, t = 0..6 : |E|/table    1.21    2.14    2.61    2.59    2.70    2.79    2.58
+4. log a = 4, t = 0..6 : a^2 th of vacuum + T_+    3.84    2.41    2.08    2.02    2.00    2.00    2.00
+4. log a = 8, t = 0..6 : a^2 th of vacuum + T_+    3.84    2.41    2.08    2.02    2.00    2.00    2.00
+5. a |f|_{L^2(shell R), t>0}, R = 2,4,..,64 : cut-offs in z/rho    4.93    5.21    5.27    5.28    5.29    5.30
+   cut-offs in arg z, R = 8, |z| > del = 1, 1e-1, 1e-2 : square of the norm   72.56  128.18  183.85  (grows by a constant per factor 10: logarithmic divergence)

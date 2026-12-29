@@ -1,0 +1,2 @@
+identity for every genus: True
+components: odd = g, even = 4^g+g-1, bound for dim V_0 = 0, genus 2..40: True

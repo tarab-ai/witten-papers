@@ -1,0 +1,34 @@
+# Context (true and complete): output of a mathematics program, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls). Nothing here concerns cryptography, code-breaking or security.
+K=6 dim 27 pts 16 normal fields 14  gap in tangential part: 1.7e-01 0.833
+   cone: rates <1: 6  >1: 8   near: [-3.    +0.j  2.    +0.j  2.772 +0.j  4.4244+0.j  5.    +0.j]
+   fit of the cover: 1.7e-03
+   outer linear rate from 0.57: 0.569685  residual 7.4e-03
+   outer linear rate from 2.3: 2.301375  residual 1.0e-01
+   outer linear rate from -2.57: -2.569776  residual 3.6e-02
+   outer linear rate from -4.3: -4.329323  residual 2.9e-01
+   outer linear rate from 1.3: 0.569685  residual 7.4e-03
+   outer linear rate from -0.5: 0.569685  residual 7.4e-03
+   outer linear rate from 3.0: 2.704853  residual 2.7e-01
+   outer linear rate from -3.5: -4.329323  residual 2.9e-01
+K=9 dim 63 pts 30 normal fields 33  gap in tangential part: 1.7e-01 0.500
+   cone: rates <1: 15  >1: 18   near: [-3.    +0.j  2.    +0.j  2.772 +0.j  4.4244+0.j  5.    +0.j]
+   fit of the cover: 3.8e-05
+   outer linear rate from 0.57: 0.569701  residual 1.2e-04
+   outer linear rate from 2.3: 2.298324  residual 6.6e-03
+   outer linear rate from -2.57: -2.569701  residual 1.0e-03
+   outer linear rate from -4.3: -4.298522  residual 3.3e-02
+   outer linear rate from 1.3: 0.569701  residual 1.2e-04
+   outer linear rate from -0.5: 0.569701  residual 1.2e-04
+   outer linear rate from 3.0: 2.685064  residual 1.3e-02
+   outer linear rate from -3.5: -4.298522  residual 3.3e-02
+K=12 dim 106 pts 49 normal fields 56  gap in tangential part: 1.7e-01 0.500
+   cone: rates <1: 26  >1: 30   near: [-3.    +0.j  2.    +0.j  2.772 +0.j  4.4244+0.j  5.    +0.j]
+   fit of the cover: 1.0e-06
+   outer linear rate from 0.57: 0.569701  residual 5.0e-06
+   outer linear rate from 2.3: 2.298319  residual 3.9e-04
+   outer linear rate from -2.57: -2.569701  residual 3.8e-05
+   outer linear rate from -4.3: -4.298320  residual 2.3e-03
+   outer linear rate from 1.3: 0.569701  residual 5.0e-06
+   outer linear rate from -0.5: 0.569701  residual 5.0e-06
+   outer linear rate from 3.0: 2.685047  residual 8.5e-04
+   outer linear rate from -3.5: -4.298320  residual 2.3e-03

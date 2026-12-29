@@ -1,0 +1,34 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# RIGOROUS. outer_hp.py 44 1200
+  1/H: defect 3.9e-20   m: radius 2.0e-19
+   refinement 0: residual 3.7e-15
+   refinement 1: residual 1.9e-30
+   refinement 2: residual 7.6e-41
+   refinement 3: residual 6.5e-41
+   refinement 4: residual 6.3e-41
+  orbits 481  ||A|| 3.235  Y 1.99e-15  Z finite 1.29e-01  Z tail 0.048  radius 2.29e-15
+z E = [1.99999999999999930968024314094, 2.00000000000000069031975685906]  radius 2.3e-15
+   refinement 0: residual 6.8e-15
+   refinement 1: residual 4.3e-30
+   refinement 2: residual 7.3e-41
+   refinement 3: residual 6.0e-41
+   refinement 4: residual 6.3e-41
+  orbits 481  ||A|| 1.652  Y 2.00e-16  Z finite 2.98e-02  Z tail 0.011  radius 2.06e-16
+v E = [0.894259425447839440840889749598, 0.894259425447839565383193342262]  radius 2.1e-16
+  lam = [0.569700624215878187986495162384, 0.569700624215878246200120906483]
+   refinement 0: residual 2.8e-15
+   refinement 1: residual 2.2e-30
+   refinement 2: residual 6.5e-41
+   refinement 3: residual 5.2e-41
+   refinement 4: residual 4.7e-41
+  orbits 481  ||A|| 1.652  Y 2.00e-16  Z finite 2.98e-02  Z tail 0.011  radius 2.06e-16
+vbar E = [0.894259425447839440840889749598, 0.894259425447839565383193342262]  radius 2.1e-16
+| |z|^2 + h^2 - 1 | <= 3.6e-14  (check, all terms enclosed)
+z double centre: radius 8.05e-15
+h double centre: radius 6.30e-16
+v double centre: radius 2.04e-15
+vb double centre: radius 2.04e-15
+m double centre: radius 1.44e-15
+m2 double centre: radius 3.26e-15
+lam = 0.56970062421587819 +- 5.3e-17

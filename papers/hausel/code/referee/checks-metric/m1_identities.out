@@ -1,0 +1,14 @@
+1. sum_i w_sf^i w_mod^(n-i) = (n+1)! (1-lam h''/2) for n = 1..6: true
+   v(1-lam h''/2) - h - d/dx(-lam h h'/2+lam^2 h'^3/12) = 0   => E(v) = const*int h dx = 0
+2. determinant of the complex Hessian, relative to the semi-flat one, for K_sf+v (must be 1) and K_sf+v/2 (need not be):
+   n = 1 centres ['0.5'] |Z1| = 0.249  mod: -1.26e-12   half: 0.000524   v = -0.00153
+   n = 1 centres ['0.5'] |Z1| = 0.342  mod: -4.16e-14   half: 0.000224   v = 5.97e-5
+   n = 1 centres ['0.0', '0.5'] |Z1| = 0.188  mod: 4.49e-13   half: 0.000176   v = -0.000169
+   n = 1 centres ['0.0', '0.5'] |Z1| = 0.318  mod: 2.05e-14   half: 4.68e-6   v = 1.19e-5
+   n = 2 centres ['0.5'] |Z1| = 0.334  mod: -6.74e-14   half: 0.000276   v = 0.000141
+   n = 2 centres ['0.5'] |Z1| = 0.13  mod: -1.52e-11   half: 0.00294   v = -0.00411
+   n = 2 centres ['0.0', '0.5'] |Z1| = 0.278  mod: 6.28e-14   half: 1.35e-5   v = 6.36e-5
+   n = 2 centres ['0.0', '0.5'] |Z1| = 0.377  mod: -2.23e-14   half: 9.9e-7   v = -1.45e-5
+3. glued shell: max|f| = 0.0679, int|f| = 0.000154, int f = 1.04e-10
+   |Z| = 0.15  e(v) =  0.000210667   E(chi v)-(chi-chi^2)e(v) for chi=.3,.7,1: ['1.8e-24', '1.0e-24', '5.8e-24']
+   |Z| = 0.3  e(v) =  1.86141e-5   E(chi v)-(chi-chi^2)e(v) for chi=.3,.7,1: ['9.0e-26', '1.2e-24', '-1.8e-25']

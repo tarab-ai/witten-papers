@@ -1,0 +1,81 @@
+--- case 1 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 3.6e-01  |V|/(|v| dist) <= 0.369  |dV|/|v| <= 0.578  least eigenvalue of the scaled B B^T >= 0.831  residual/(|v| dist) 7e-17
+--- case 2 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.6e-02  |V|/(|v| dist) <= 0.388  |dV|/|v| <= 0.608  least eigenvalue of the scaled B B^T >= 0.965  residual/(|v| dist) 7e-17
+--- case 3 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.6e-03  |V|/(|v| dist) <= 0.388  |dV|/|v| <= 0.610  least eigenvalue of the scaled B B^T >= 0.967  residual/(|v| dist) 1e-16
+--- case 4 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.6e-05  |V|/(|v| dist) <= 0.388  |dV|/|v| <= 0.610  least eigenvalue of the scaled B B^T >= 0.967  residual/(|v| dist) 5e-17
+--- case 5 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.6e-07  |V|/(|v| dist) <= 0.388  |dV|/|v| <= 0.610  least eigenvalue of the scaled B B^T >= 0.967  residual/(|v| dist) 7e-17
+--- case 6 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 3.5e-01  |V|/(|v| dist) <= 0.368  |dV|/|v| <= 0.583  least eigenvalue of the scaled B B^T >= 0.832  residual/(|v| dist) 6e-17
+--- case 7 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.6e-02  |V|/(|v| dist) <= 0.387  |dV|/|v| <= 0.612  least eigenvalue of the scaled B B^T >= 0.992  residual/(|v| dist) 6e-17
+--- case 8 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.6e-03  |V|/(|v| dist) <= 0.388  |dV|/|v| <= 0.613  least eigenvalue of the scaled B B^T >= 0.997  residual/(|v| dist) 8e-17
+--- case 9 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.6e-05  |V|/(|v| dist) <= 0.388  |dV|/|v| <= 0.613  least eigenvalue of the scaled B B^T >= 0.997  residual/(|v| dist) 9e-17
+--- case 10 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.6e-07  |V|/(|v| dist) <= 0.388  |dV|/|v| <= 0.613  least eigenvalue of the scaled B B^T >= 0.997  residual/(|v| dist) 1e-16
+--- case 11 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 3.2e-01  |V|/(|v| dist) <= 0.556  |dV|/|v| <= 0.683  least eigenvalue of the scaled B B^T >= 0.810  residual/(|v| dist) 1e-16
+--- case 12 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.0e-02  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.688  least eigenvalue of the scaled B B^T >= 0.954  residual/(|v| dist) 1e-16
+--- case 13 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.0e-03  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.689  least eigenvalue of the scaled B B^T >= 0.954  residual/(|v| dist) 9e-17
+--- case 14 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.0e-05  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.689  least eigenvalue of the scaled B B^T >= 0.954  residual/(|v| dist) 1e-16
+--- case 15 of 40 (0.1 s)
+genus 2 |v| 5e-02 dist/|v| 7.0e-07  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.689  least eigenvalue of the scaled B B^T >= 0.954  residual/(|v| dist) 1e-16
+--- case 16 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 3.3e-01  |V|/(|v| dist) <= 0.555  |dV|/|v| <= 0.685  least eigenvalue of the scaled B B^T >= 0.810  residual/(|v| dist) 9e-17
+--- case 17 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.0e-02  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.690  least eigenvalue of the scaled B B^T >= 0.991  residual/(|v| dist) 7e-17
+--- case 18 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.0e-03  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.690  least eigenvalue of the scaled B B^T >= 0.995  residual/(|v| dist) 6e-17
+--- case 19 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.0e-05  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.690  least eigenvalue of the scaled B B^T >= 0.995  residual/(|v| dist) 6e-17
+--- case 20 of 40 (0.1 s)
+genus 2 |v| 5e-03 dist/|v| 7.0e-07  |V|/(|v| dist) <= 0.561  |dV|/|v| <= 0.690  least eigenvalue of the scaled B B^T >= 0.995  residual/(|v| dist) 1e-16
+--- case 22 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.4e-02  |V|/(|v| dist) <= 0.284  |dV|/|v| <= 0.346  least eigenvalue of the scaled B B^T >= 0.976  residual/(|v| dist) 6e-17
+--- case 21 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 3.9e-01  |V|/(|v| dist) <= 0.250  |dV|/|v| <= 0.315  least eigenvalue of the scaled B B^T >= 0.841  residual/(|v| dist) 8e-17
+--- case 24 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.4e-05  |V|/(|v| dist) <= 0.285  |dV|/|v| <= 0.348  least eigenvalue of the scaled B B^T >= 0.977  residual/(|v| dist) 7e-17
+--- case 23 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.4e-03  |V|/(|v| dist) <= 0.285  |dV|/|v| <= 0.348  least eigenvalue of the scaled B B^T >= 0.977  residual/(|v| dist) 1e-16
+--- case 25 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.4e-07  |V|/(|v| dist) <= 0.285  |dV|/|v| <= 0.348  least eigenvalue of the scaled B B^T >= 0.977  residual/(|v| dist) 5e-17
+--- case 26 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 3.9e-01  |V|/(|v| dist) <= 0.249  |dV|/|v| <= 0.312  least eigenvalue of the scaled B B^T >= 0.841  residual/(|v| dist) 8e-17
+--- case 27 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.4e-02  |V|/(|v| dist) <= 0.284  |dV|/|v| <= 0.344  least eigenvalue of the scaled B B^T >= 0.992  residual/(|v| dist) 7e-17
+--- case 28 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.4e-03  |V|/(|v| dist) <= 0.285  |dV|/|v| <= 0.346  least eigenvalue of the scaled B B^T >= 0.998  residual/(|v| dist) 9e-17
+--- case 29 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.4e-05  |V|/(|v| dist) <= 0.285  |dV|/|v| <= 0.346  least eigenvalue of the scaled B B^T >= 0.998  residual/(|v| dist) 1e-16
+--- case 30 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.4e-07  |V|/(|v| dist) <= 0.285  |dV|/|v| <= 0.346  least eigenvalue of the scaled B B^T >= 0.998  residual/(|v| dist) 8e-17
+--- case 32 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.4e-02  |V|/(|v| dist) <= 0.176  |dV|/|v| <= 0.341  least eigenvalue of the scaled B B^T >= 0.975  residual/(|v| dist) 8e-17
+--- case 31 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 3.9e-01  |V|/(|v| dist) <= 0.162  |dV|/|v| <= 0.324  least eigenvalue of the scaled B B^T >= 0.845  residual/(|v| dist) 8e-17
+--- case 33 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.5e-03  |V|/(|v| dist) <= 0.176  |dV|/|v| <= 0.342  least eigenvalue of the scaled B B^T >= 0.979  residual/(|v| dist) 7e-17
+--- case 34 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.5e-05  |V|/(|v| dist) <= 0.176  |dV|/|v| <= 0.359  least eigenvalue of the scaled B B^T >= 0.979  residual/(|v| dist) 9e-17
+--- case 35 of 40 (0.2 s)
+genus 3 |v| 5e-02 dist/|v| 8.5e-07  |V|/(|v| dist) <= 0.176  |dV|/|v| <= 0.359  least eigenvalue of the scaled B B^T >= 0.979  residual/(|v| dist) 1e-16
+--- case 36 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 3.9e-01  |V|/(|v| dist) <= 0.164  |dV|/|v| <= 0.324  least eigenvalue of the scaled B B^T >= 0.846  residual/(|v| dist) 1e-16
+--- case 37 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.4e-02  |V|/(|v| dist) <= 0.177  |dV|/|v| <= 0.342  least eigenvalue of the scaled B B^T >= 0.992  residual/(|v| dist) 1e-16
+--- case 38 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.5e-03  |V|/(|v| dist) <= 0.178  |dV|/|v| <= 0.359  least eigenvalue of the scaled B B^T >= 0.998  residual/(|v| dist) 9e-17
+--- case 39 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.5e-05  |V|/(|v| dist) <= 0.178  |dV|/|v| <= 0.359  least eigenvalue of the scaled B B^T >= 0.998  residual/(|v| dist) 7e-17
+--- case 40 of 40 (0.2 s)
+genus 3 |v| 5e-03 dist/|v| 8.5e-07  |V|/(|v| dist) <= 0.178  |dV|/|v| <= 0.359  least eigenvalue of the scaled B B^T >= 0.998  residual/(|v| dist) 9e-17
+largest |V|/(|v| dist) 0.561, largest |dV|/|v| 0.690, least eigenvalue 0.810

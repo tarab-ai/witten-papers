@@ -1,0 +1,6 @@
+A2+3A1    roots in the subsystem 12;  roots in its span: number of completions {12: 540}  every one is of Levi type
+A4+2A1    roots in the subsystem 24;  roots in its span: number of completions {24: 15}  every one is of Levi type
+2A2+2A1   roots in the subsystem 16;  roots in its span: number of completions {16: 6480}  every one is of Levi type
+4A1       roots in the subsystem  8;  roots in its span: number of completions {24: 315, 8: 3780}  more than one kind
+A3+2A1    roots in the subsystem 16;  roots in its span: number of completions {40: 10, 16: 60}  more than one kind
+claim holds for the three types: True ;  control finds two kinds for 4A1 and A3+2A1: True

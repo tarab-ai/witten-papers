@@ -1,0 +1,40 @@
+--- case 2 of 20 (2.5 s)
+even degree, windings (0,0)        l    7 |alpha| 2e-02  |f(0)| 0.2000 0.2000  x [0. 0.]  eigenvalues [0.010612 0.193625 0.545286 0.934801 0.995371]  lambda_1/|alpha| 0.5311  |x_1| least/largest 0.877
+--- case 4 of 20 (2.6 s)
+even degree, windings (0,0)        l    7 |alpha| 2e-04  |f(0)| 0.0200 0.0200  x [0. 0.]  eigenvalues [0.000115 0.192711 0.547224 0.937182 0.937731]  lambda_1/|alpha| 0.5760  |x_1| least/largest 0.999
+--- case 3 of 20 (2.6 s)
+even degree, windings (0,0)        l    7 |alpha| 2e-03  |f(0)| 0.0632 0.0632  x [0. 0.]  eigenvalues [0.001143 0.192794 0.547046 0.937465 0.942753]  lambda_1/|alpha| 0.5716  |x_1| least/largest 0.987
+--- case 1 of 20 (3.1 s)
+even degree, windings (0,0)        l    7 |alpha| 1e-01  |f(0)| 0.4472 0.4472  x [0. 0.]  eigenvalues [0.040079 0.197291 0.537751 0.92288  1.072421]  lambda_1/|alpha| 0.4027  |x_1| least/largest 0.556
+--- case 5 of 20 (3.1 s)
+odd degree, windings (1,0)         l    7 |alpha| 1e-01  |f(0)| 0.6989 0.4472  x [0.5 0. ]  eigenvalues [0.059723 0.197202 0.537287 0.921674 1.072374]  lambda_1/|alpha| 0.6001  |x_1| least/largest 0.000
+--- case 6 of 20 (3.0 s)
+even degree, windings (1,1)        l    7 |alpha| 1e-01  |f(0)| 0.6989 0.6989  x [0.5 0.5]  eigenvalues [0.08082  0.197113 0.536826 0.920467 1.072344]  lambda_1/|alpha| 0.8121  |x_1| least/largest 0.000
+--- case 7 of 20 (3.1 s)
+odd degree, windings (1,0)         l    7 |alpha| 2e-02  |f(0)| 0.6770 0.2000  x [0.5 0. ]  eigenvalues [0.043056 0.193503 0.544596 0.933086 1.02927 ]  lambda_1/|alpha| 2.1549  |x_1| least/largest 0.000
+--- case 8 of 20 (3.0 s)
+even degree, windings (1,1)        l    7 |alpha| 2e-02  |f(0)| 0.6770 0.6770  x [0.5 0.5]  eigenvalues [0.080062 0.193381 0.54391  0.931367 1.072325]  lambda_1/|alpha| 4.0070  |x_1| least/largest 0.000
+--- case 9 of 20 (2.6 s)
+odd degree, windings (1,0)         l    7 |alpha| 2e-03  |f(0)| 0.6758 0.0632  x [0.5 0. ]  eigenvalues [0.037581 0.192664 0.546294 0.935617 0.996916]  lambda_1/|alpha| 18.7925  |x_1| least/largest 0.000
+--- case 10 of 20 (3.1 s)
+even degree, windings (1,1)        l    7 |alpha| 2e-03  |f(0)| 0.6758 0.6758  x [0.5 0.5]  eigenvalues [0.080045 0.192534 0.545548 0.933765 1.072324]  lambda_1/|alpha| 40.0262  |x_1| least/largest 0.000
+--- case 11 of 20 (5.3 s)
+even degree, windings (0,0)        l   14 |alpha| 1e-01  |f(0)| 0.4472 0.4472  x [0. 0.]  eigenvalues [0.009269 0.048827 0.136221 0.233928 0.268417]  lambda_1/|alpha| 0.0929  |x_1| least/largest 0.507
+--- case 12 of 20 (5.3 s)
+even degree, windings (0,0)        l   14 |alpha| 2e-02  |f(0)| 0.2000 0.2000  x [0. 0.]  eigenvalues [0.002635 0.048369 0.137077 0.235125 0.268421]  lambda_1/|alpha| 0.1318  |x_1| least/largest 0.854
+--- case 13 of 20 (4.0 s)
+even degree, windings (0,0)        l   14 |alpha| 2e-03  |f(0)| 0.0632 0.0632  x [0. 0.]  eigenvalues [0.000291 0.048266 0.137274 0.235393 0.261247]  lambda_1/|alpha| 0.1454  |x_1| least/largest 0.984
+--- case 14 of 20 (4.3 s)
+even degree, windings (0,0)        l   14 |alpha| 2e-04  |f(0)| 0.0200 0.0200  x [0. 0.]  eigenvalues [0.000029 0.048255 0.137293 0.23542  0.259957]  lambda_1/|alpha| 0.1469  |x_1| least/largest 0.998
+--- case 15 of 20 (5.7 s)
+odd degree, windings (1,0)         l   14 |alpha| 1e-01  |f(0)| 0.6982 0.4472  x [0.5 0. ]  eigenvalues [0.013078 0.048824 0.136208 0.233896 0.268417]  lambda_1/|alpha| 0.1311  |x_1| least/largest 0.000
+--- case 16 of 20 (5.4 s)
+even degree, windings (1,1)        l   14 |alpha| 1e-01  |f(0)| 0.6982 0.6982  x [0.5 0.5]  eigenvalues [0.017086 0.048822 0.136195 0.233864 0.268416]  lambda_1/|alpha| 0.1713  |x_1| least/largest 0.000
+--- case 17 of 20 (5.3 s)
+odd degree, windings (1,0)         l   14 |alpha| 2e-02  |f(0)| 0.6768 0.2000  x [0.5 0. ]  eigenvalues [0.009437 0.048366 0.137058 0.235079 0.268421]  lambda_1/|alpha| 0.4721  |x_1| least/largest 0.000
+--- case 18 of 20 (5.6 s)
+even degree, windings (1,1)        l   14 |alpha| 2e-02  |f(0)| 0.6768 0.6768  x [0.5 0.5]  eigenvalues [0.016942 0.048363 0.137039 0.235034 0.26842 ]  lambda_1/|alpha| 0.8475  |x_1| least/largest 0.000
+--- case 19 of 20 (4.4 s)
+odd degree, windings (1,0)         l   14 |alpha| 2e-03  |f(0)| 0.6758 0.0632  x [0.5 0. ]  eigenvalues [0.008128 0.048262 0.137253 0.235344 0.264666]  lambda_1/|alpha| 4.0644  |x_1| least/largest 0.000
+--- case 20 of 20 (5.1 s)
+even degree, windings (1,1)        l   14 |alpha| 2e-03  |f(0)| 0.6758 0.6758  x [0.5 0.5]  eigenvalues [0.016937 0.048259 0.137232 0.235295 0.26842 ]  lambda_1/|alpha| 8.4690  |x_1| least/largest 0.000

@@ -1,0 +1,11 @@
+1. radical of the 7 generators: [[1, 0, 1, 0, 0, 0, 0]]  (e1 +- e3 bounds in the plane model: rank 6 after dividing by it)
+2. elementary divisors of the form on Gamma: [1, 1, 2, 2, 2, 2] (type (1,2,2))
+   <c,c'> = 0 ; functionals <.,c>, <.,c'> mod 2: [0, 1, 0, 0, 0, 0] [0, 1, 0, 0, 0, 0]
+3. random odd orthogonal pairs: 2169 ; pairs with different parity functional: 0
+4. sheets: 64 ; at the crossing {12}{34} the number of nodes a sheet passes through: [1] ; on a line {12}: [0, 0, 1, 1]  (half of the sheets)
+    even degree (for comparison) : pattern (node of c, node of c') over all sheets: [(0, 0), (1, 1)]
+    odd degree : pattern (node of c, node of c') over all sheets: [(0, 1), (1, 0)]
+5. model with centres (1/2, 1/2) : pattern over all fixed sheets: [(0, 0), (1, 1)]
+5. model with centres (1/2, 0) : pattern over all fixed sheets: [(0, 1), (1, 0)]
+6. elementary divisors of span(c,c') in Gamma: [1, 1] -> smooth total space
+7. invariants of T_c, T_c' on Lambda^2(Gamma): 8 ; b_2 of the crossing fibre: 8  so the class of omega on h^{-1}(small ball) is fixed by the generic fibre. b_4 = 9

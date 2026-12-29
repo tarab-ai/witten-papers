@@ -1,0 +1,35 @@
+# Context (true and complete): mathematics, calibrated geometry (Cayley four-folds in flat eight-space, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+1. |[X,Y,Z]|^2+phi^2 = |X^Y^Z|^2 : 2.8e-13
+2. c(e_h)=(-iP,iQ), c(e_x)=(-iQ,-iP), c(e_y)=(-Q,P): 0.0e+00
+   data ('v', 1) residual of the profile equation 5.3e+00
+   data ('v', -1) residual of the profile equation 1.0e-15
+   data ('vb', 1) residual of the profile equation 1.9e-15
+   data ('vb', -1) residual of the profile equation 7.2e+00
+   (2.2) ratio flat part / (m^2<w_t,w^>+<Sig w,w^>): min 1.000000000 max 1.000000000
+   n conformal: |n_1|=|n_2|, n_1.n_2=0                          1.6e-15
+   n_1 x n_2 = -m^2 n (x,y,h)                                   8.9e-16
+   c(n_2)=-J c(n_1)                                             2.7e-15
+   psi_2=J psi_1-lam c(n_1)psi                                  1.2e-15
+   Lemma 5.2: flat part of [F_t,F_1,F_2] = 0                    3.1e-17
+   defect = lam eps^3 vol(psi,psi_1,psi_2,.)                    3.1e-17
+   psi_a X_a = -Th/2+(lam/2) m^2 c(X)J psi                      1.0e-15
+   |Th|^2=4m^2|X|^2 b                                           5.3e-15
+   Th in Pi                                                     1.3e-15
+   dbar chi = -lam(lam+1)m^2 psi/2 - c(n_1)psi_2                2.7e-15
+   Sigma w=-J c(n_1) dbar w                                     1.6e-15
+   kin_eps formula                                              3.0e-14
+   nu(w)=nu_h+B1 w+u2                                           3.4e-16
+   | |u2| - lam eps |nu_h||psi|/2 |                             3.0e-17
+   |nu_h|^2+|B1w|^2=rho<Gw,w>                                   1.8e-15
+   J w+F_2 eta^1-F_1 eta^2=nu(Jw)                               2.2e-16
+3. equivariance of (n,psi) in the coordinates th: {'P0': '2e-15', 'ZP0': '3e-15', 'R2': '2e-15', 'R1': '2e-15'}  n(th=0)= (1-0j) 0.0
+   th=(2pi k/3,0,-2pi k/3), k=1: h=1.000000 v=(-1.772440348+3.069956736j) w=0j
+   th=(2pi k/3,0,-2pi k/3), k=2: h=-1.000000 v=(-0+0j) w=(-1.772440348-3.069956736j)
+4. p_h+i p_y=-q_x, q_h-i q_y=p_x for r^lam psi: 6.1e-11
+5. wall: residual of (2.6)  9.4e-09
+   y=+8 h=+3: |P|e^-h=0.999999 |Q|e^h=0.999282  Q P e^0 / conj zeta = 0.999281-0.000230j   (e^-r=1.9e-04)
+   y=-8 h=+3: |P|e^-h=0.999999 |Q|e^h=0.999282  Q P e^0 / conj zeta = 0.999281+0.000230j   (e^-r=1.9e-04)
+   y=+8 h=-3: |P|e^-h=0.999282 |Q|e^h=0.999999  Q P e^0 / conj zeta = 0.999281-0.000230j   (e^-r=1.9e-04)
+   y=-8 h=-3: |P|e^-h=0.999282 |Q|e^h=0.999999  Q P e^0 / conj zeta = 0.999281+0.000230j   (e^-r=1.9e-04)
+   T_+: relative residual with m = e^{2t}: 4.6e-09 ; jump of vacuum + T_+ at y=0: 1.3e-10

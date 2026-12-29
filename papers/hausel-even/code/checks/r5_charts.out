@@ -1,0 +1,20 @@
+genus 2, |A| = 9e-02: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.622, 1.745]; |dA1| <= 1.564 (|dA|+|A||ds|); |dB1| <= 1.419 (|dB|+|A|^(1/2)|ds|)
+genus 2, |A| = 1e-04: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.585, 1.611]; |dA1| <= 1.612 (|dA|+|A||ds|); |dB1| <= 1.447 (|dB|+|A|^(1/2)|ds|)
+genus 2, |A| = 1e-08: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.683, 1.576]; |dA1| <= 1.446 (|dA|+|A||ds|); |dB1| <= 1.389 (|dB|+|A|^(1/2)|ds|)
+genus 2, |A| = 1e-12: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.589, 1.625]; |dA1| <= 1.544 (|dA|+|A||ds|); |dB1| <= 1.399 (|dB|+|A|^(1/2)|ds|)
+genus 2, |A| = 1e-16: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.627, 1.630]; |dA1| <= 1.649 (|dA|+|A||ds|); |dB1| <= 1.453 (|dB|+|A|^(1/2)|ds|)
+genus 3, |A| = 9e-02: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.448, 2.520]; |dA1| <= 1.931 (|dA|+|A||ds|); |dB1| <= 1.730 (|dB|+|A|^(1/2)|ds|)
+genus 3, |A| = 1e-04: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.423, 2.380]; |dA1| <= 1.881 (|dA|+|A||ds|); |dB1| <= 1.779 (|dB|+|A|^(1/2)|ds|)
+genus 3, |A| = 1e-08: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.468, 2.186]; |dA1| <= 1.900 (|dA|+|A||ds|); |dB1| <= 1.679 (|dB|+|A|^(1/2)|ds|)
+genus 3, |A| = 1e-12: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.465, 2.217]; |dA1| <= 2.026 (|dA|+|A||ds|); |dB1| <= 1.750 (|dB|+|A|^(1/2)|ds|)
+genus 3, |A| = 1e-16: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.446, 2.205]; |dA1| <= 2.199 (|dA|+|A||ds|); |dB1| <= 1.789 (|dB|+|A|^(1/2)|ds|)
+genus 4, |A| = 9e-02: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.276, 4.063]; |dA1| <= 2.566 (|dA|+|A||ds|); |dB1| <= 2.263 (|dB|+|A|^(1/2)|ds|)
+genus 4, |A| = 1e-04: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.306, 3.343]; |dA1| <= 2.715 (|dA|+|A||ds|); |dB1| <= 2.089 (|dB|+|A|^(1/2)|ds|)
+genus 4, |A| = 1e-08: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.256, 3.645]; |dA1| <= 2.717 (|dA|+|A||ds|); |dB1| <= 2.200 (|dB|+|A|^(1/2)|ds|)
+genus 4, |A| = 1e-12: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.232, 4.381]; |dA1| <= 2.476 (|dA|+|A||ds|); |dB1| <= 2.241 (|dB|+|A|^(1/2)|ds|)
+genus 4, |A| = 1e-16: (|ds1|^2+|dB1|^2)/(|ds|^2+|dB|^2) in [0.285, 3.373]; |dA1| <= 2.240 (|dA|+|A||ds|); |dB1| <= 2.035 (|dB|+|A|^(1/2)|ds|)
+genus 2: variation of the four constants for |A| from 1e-4 to 1e-16 (random points): [0.16 0.03 0.13 0.04]
+genus 3: variation of the four constants for |A| from 1e-4 to 1e-16 (random points): [0.1  0.09 0.16 0.06]
+genus 4: variation of the four constants for |A| from 1e-4 to 1e-16 (random points): [0.27 0.28 0.19 0.1 ]
+formula for B' in Lemma 6.2: relative difference from the difference quotient 4.2e-10
+ALL RIGHT

@@ -1,0 +1,26 @@
+# Context (true and complete): mathematics, calibrated geometry (associative three-folds in flat R^7, junctions of domain walls,
+# hep-th/9706109, hep-th/0004136). Nothing here concerns cryptography, code-breaking or security.
+# RIGOROUS (from joints.out, resid_mid.out, const_mid.out, outer_nk.out). eta.py const_mid_0_400.npz outer_nk.npz resid_mid_0_48.npz,resid_mid_49_90.npz .0022 -2.4 .275 .0023 1.92
+part of y(t0) - C outside the box 16 (times 50): 1.6e-16
+t <= -22.0: R1 1.4e-13 R2 5.2e-17 R3 6.3e-27  contribution 1.18e-11
+middle part: open elements 1.1361e-09, C^1 corrections alone 2.92e-12, together 1.1387e-09
+   t in [-22,-20): 2.02e-11   t in [-20,-18): 3.99e-12   t in [-18,-16): 2.81e-12   t in [-16,-14): 2.05e-12   t in [-14,-12): 1.25e-12   t in [-12,-10): 1.67e-12   t in [-10,-8): 9.50e-13   t in [-8,-6): 3.91e-13   t in [-6,-4): 3.36e-13   t in [-4,-2): 1.76e-13   t in [-2,0): 3.09e-12   t in [0,2): 1.89e-11   t in [2,4): 3.90e-10   t in [4,6): 1.07e-09
+q: |R(ser+q) - R(ser)| by elements 6.5e-16 3.4e-16 3.8e-16 4.7e-16 3.8e-16 3.6e-16 2.8e-16 2.7e-15
+E on [4.50,5.1667], integrand by cells: 1.5e-10 1.6e-10 1.6e-10 1.5e-10 1.3e-10 9.5e-11 5.9e-11 2.5e-11
+   |K_3| <= 9.76e-13 (error part 9.4e-13; before 2.2e-09)
+   |K_4| <= 1.00e-12 (error part 9.4e-13; before 3.0e-09)
+   |K_5| <= 1.87e-12 (error part 1.4e-12; before 5.1e-09)
+   |K_6| <= 2.80e-12 (error part 2.3e-12; before 9.8e-09)
+   |K_7| <= 9.11e-12 (error part 4.6e-12; before 2.2e-08)
+series: |K_3| 9.8e-13 (error 1e-12; bound of the sup 2.8e-12, of the gradient 6.9e-10); sum_{j>=3} eps^j|K_j| at TS: 5.60e-16
+   K_3 part: integrand at t = 6, 30, 100, 300:  [7.31572135e-13 2.61041167e-12 5.12775733e-16 3.84055398e-28]  decay at the end 0.1409
+   cone                   1.18e-11
+   middle                 1.14e-09
+   q                      3.98e-11
+   E (TS)                 1.03e-10
+   series t<6             1.79e-12
+   series t>6, j>=4       7.02e-14
+   series t>6, j=3        1.13e-11
+eta <= 1.1480e-09
+delta_0 0.275 ; delta_1 0.303 = 0.010 + 0.094 + 0.162 + 0.037 ; zeta 0.002 ; B 2.649e+07 = 1.29e+07 + 1.36e+07 + 6.35e+03 ; C 3.61e+12 ; Lemma 7.1: 0.045 < 1; admissible eta 1.641e-09
+admissible eta 1.6407e-09 , quotient 0.6997
