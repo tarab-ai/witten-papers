@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (homolo
 for square-integrable harmonic forms on moduli spaces of Higgs bundles).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all, Section 15.3: Lemma 15.4 (collation), part (iii), and **Lemma 15.5
+Paper: papers/hausel-all, Section 15.3: Lemma 15.4 (collation), part (iii), and **Lemma 15.5
 (composition)** as it is stated there.
 -/
 import LeanCore.CollationII

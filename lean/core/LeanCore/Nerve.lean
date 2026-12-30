@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (homolo
 for square-integrable harmonic forms on moduli spaces of Higgs bundles).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all, Section 15.2: finite simplicial complexes with ordered vertices,
+Paper: papers/hausel-all, Section 15.2: finite simplicial complexes with ordered vertices,
 the signs in (15.8), diagrams, and the local complex of a diagram.
   * `Nerve`      a finite simplicial complex on the ordered set `V`; its simplices are non-empty sets
   * `eps I J`    the sign `(-1)^i` if `J \ {a_i} = I`, and `0` otherwise

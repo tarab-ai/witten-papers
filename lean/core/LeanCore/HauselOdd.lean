@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge 
 square-integrable harmonic forms on Hitchin's moduli spaces of Higgs bundles, Hausel's conjecture).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all, **Theorem 1.1** (odd degree) deduced from Theorem 21.1 and the quoted
+Paper: papers/hausel-all, **Theorem 1.1** (odd degree) deduced from Theorem 21.1 and the quoted
 theorems (Section 21.5 of the paper).
 
 `X = M`, of real dimension `4N`.  Forms are complex; the paper reduces to real forms, which is not

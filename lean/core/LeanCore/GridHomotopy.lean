@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (homolo
 for square-integrable harmonic forms on moduli spaces of Higgs bundles).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all, Section 19.6 (Step 1), **Lemma 19.3**.
+Paper: papers/hausel-all, Section 19.6 (Step 1), **Lemma 19.3**.
   * `lemma_19_3_identities`   the four identities for `k₁`, `j₁'`, `p₁`
   * `j1_bound`                the bound for `j₁` (in the paper: the integral over the cells)
   * `lemma_19_3_bounds`       the bounds (19.8) for `k₁` and `j₁'`, from (19.6), (19.7) and the bound for `j₁`

@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge 
 square-integrable harmonic forms on Hitchin's moduli spaces of Higgs bundles, Hausel's conjecture).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-even, Section 10.1.
+Paper: papers/hausel-even, Section 10.1.
   * `weights_force`, `step1`   **Step 1**: the class of a closed `L²` form on the shells is `0`
   * `hausel_even`              **Theorem 1.1** (even degree) from Propositions 3.3, 5.6 and 9.3
 

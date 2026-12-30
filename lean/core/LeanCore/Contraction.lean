@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (homolo
 for square-integrable harmonic forms on moduli spaces of Higgs bundles).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all (odd degree, every genus), Section 15.
+Paper: papers/hausel-all (odd degree, every genus), Section 15.
 This file: the algebra of contractions, without topology and without norms.
   * `perturb`      Lemma 15.2 (perturbation), algebraic part: all identities
   * `compose_htpy` Lemma 15.5 (composition), the homotopy formula

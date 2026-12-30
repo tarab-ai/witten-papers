@@ -1,0 +1,17 @@
+name = "geomlib"
+allowNonModules = true
+defaultTargets = ["Geomlib"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+# the value that Mathlib uses for itself
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Geomlib"

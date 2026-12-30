@@ -3,8 +3,8 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge 
 square-integrable harmonic forms on hyperkaehler manifolds: monopole moduli spaces, moduli spaces of
 Higgs bundles).  Nothing here concerns cryptography, code-breaking or security.
 
-Papers: study/note-sen (Lemma 2.1, Lemma 5.13, Section 6), study/note-hausel-all (Section 21.5),
-study/note-hausel-even (Section 10.1).
+Papers: papers/sen (Lemma 2.1, Lemma 5.13, Section 6), papers/hausel-all (Section 21.5),
+papers/hausel-even (Section 10.1).
 
 Model of differential forms.  Mathlib has no forms on Riemannian manifolds, no weak differential of such
 forms, no `L²` theory for them.  `FormCalculus` lists the properties of the weak differential which the

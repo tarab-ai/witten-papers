@@ -1,0 +1,22 @@
+# Context (true and complete): pure mathematics (elliptic equations, maximum principles, a contraction argument, in Lean 4). Nothing here concerns cryptography or security.
+name = "lean-walls"
+allowNonModules = true
+defaultTargets = ["LeanWalls"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+# the value that Mathlib uses for itself
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "geomlib"
+path = "../geomlib"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "LeanWalls"

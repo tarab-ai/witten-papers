@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge 
 square-integrable harmonic forms on hyperkaehler manifolds: monopole moduli spaces, moduli spaces of
 Higgs bundles).  Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-sen, **Lemma 2.1** (the criterion).
+Paper: papers/sen, **Lemma 2.1** (the criterion).
 
 The paper uses once that the manifold is complete: an `L²` harmonic form is then closed and coclosed.
 Here `Coclosed α` is the hypothesis `⟨dβ, α⟩ = 0` for all `β ∈ L²` with compact support and `dβ ∈ L²`; it is

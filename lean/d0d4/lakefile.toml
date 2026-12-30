@@ -1,0 +1,28 @@
+# Context (true and complete): pure mathematics and mathematical physics (operator identities for matrix models, in Lean 4). Nothing here concerns cryptography, code-breaking or security.
+name = "lean-d0d4"
+allowNonModules = true
+defaultTargets = ["LeanD0D4"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+# the value that Mathlib uses for itself
+maxSynthPendingDepth = 3
+weak.linter.unusedSectionVars = false
+
+[[require]]
+name = "geomlib"
+path = "../geomlib"
+
+# it requires `e8hom`, which is not built here
+[[require]]
+name = "lean-counts"
+path = "../counts"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "LeanD0D4"

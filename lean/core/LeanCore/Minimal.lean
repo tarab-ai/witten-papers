@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (homolo
 for square-integrable harmonic forms on moduli spaces of Higgs bundles).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all, **Lemma 15.3**:
+Paper: papers/hausel-all, **Lemma 15.3**:
   (a) `localHtpyInverse`  a local chain map which is an isomorphism on the cohomology of the
       diagonal parts has a local homotopy inverse;
   (b) `exists_minimal_model`  every local complex is homotopy equivalent by local maps to a minimal

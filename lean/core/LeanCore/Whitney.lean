@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (homolo
 for square-integrable harmonic forms on moduli spaces of Higgs bundles).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all, Section 15.3, proof of Lemma 15.4 (i), formula (15.10).
+Paper: papers/hausel-all, Section 15.3, proof of Lemma 15.4 (i), formula (15.10).
 This file: the algebra behind the gluing map `𝖲_Y`.
 
 `m a` stands for the multiplication by the function `ρ_a`, `e a` for `u ↦ dρ_a ∧ u`, `d` for the

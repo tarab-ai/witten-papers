@@ -3,8 +3,8 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge 
 square-integrable harmonic forms on hyperkaehler manifolds: monopole moduli spaces, moduli spaces of
 Higgs bundles).  Nothing here concerns cryptography, code-breaking or security.
 
-Tools for the last sections of study/note-sen, study/note-hausel-all (Section 21.5) and
-study/note-hausel-even (Section 10.1): degrees, the star operator, Stokes' theorem for a closed form with
+Tools for the last sections of papers/sen, papers/hausel-all (Section 21.5) and
+papers/hausel-even (Section 10.1): degrees, the star operator, Stokes' theorem for a closed form with
 compact support, and the approximation `α_s` ("Cutting off", "Step 2").
 -/
 import LeanCore.Criterion

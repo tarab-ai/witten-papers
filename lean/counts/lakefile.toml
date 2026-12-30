@@ -1,0 +1,32 @@
+# Context (true and complete): pure mathematics (weights, matrices, counts of representations, in Lean 4). Nothing here concerns cryptography or security.
+name = "lean-counts"
+allowNonModules = true
+defaultTargets = ["LeanCounts"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+# the value that Mathlib uses for itself
+maxSynthPendingDepth = 3
+weak.linter.unusedSectionVars = false
+
+[[require]]
+name = "geomlib"
+path = "../geomlib"
+
+# only for the library `LeanCountsE8`; its build takes 39 minutes and up to 16 GB
+[[require]]
+name = "e8hom"
+path = "../../papers/note-2I-E8/lean-e8"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "LeanCounts"
+
+# claims 15.1 and 15.2: build it by name, `lake build LeanCountsE8`
+[[lean_lib]]
+name = "LeanCountsE8"

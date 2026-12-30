@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge 
 square-integrable harmonic forms on the moduli spaces of monopoles, Sen's conjecture).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-sen, **Lemma 5.13 (telescoping)**.
+Paper: papers/sen, **Lemma 5.13 (telescoping)**.
 
 `r x` stands for `|Z|(x)`, the coarse position; `r` is not continuous, but near every point it changes at
 most by a constant `Cr` ("`Z` jumps by at most `C`"), and `t₀ ≥ 100 Cr` ("`t₀` is a large number").
@@ -264,16 +264,16 @@ theorem cover {Cr : ℝ} (hCr : 100 * Cr ≤ t₀) (hr : ∀ x, ∀ᶠ y in 𝓝
         rw [abs_le] at h5
         exact eh_last hχ h0 hn (by linarith)
 
-/-- **Lemma 5.13 (telescoping).**  `0 ≤ I ≤ ∞`; `θ = d e_i` on `A_i'` for `i ≤ I`; `e_i - e_{i+1} = d z_i`
-on `O_i'` for `i < I`.  Then there is `e` on `⋃_{i ≤ I} A_i'` with `θ = de`, and
-`‖e‖_{A_i'} ≤ C Σ_{|j-i| ≤ 2} (‖e_j‖_{A_j'} + ‖d z_j‖_{O_j'} + t_j⁻¹ ‖z_j‖_{O_j'})`, `C = 2 + C_χ`; the
-terms with `e_j` occur for `j ≤ I`, those with `z_j` for `j < I`. -/
-theorem telescoping (hCχ : 0 ≤ Cχ) {Cr : ℝ} (hCr : 100 * Cr ≤ t₀)
+/-- **Lemma 5.13 for the explicit form `eh`**: it is a primitive on the union of the `A_i'`, it is equal to
+`e_i` at the points with `1.25 t_i ≤ r ≤ 1.6 t_i`, and it has the bound of `telescoping`. -/
+theorem telescoping_eh (hCχ : 0 ≤ Cχ) {Cr : ℝ} (hCr : 100 * Cr ≤ t₀)
     (hr : ∀ x, ∀ᶠ y in 𝓝 x, |r y - r x| ≤ Cr) {θ : X → F}
     (he : ∀ i : ℕ, (i : ℕ∞) ≤ I → W.IsD (Ai r t₀ i) (e i) θ)
     (hz : ∀ i : ℕ, (i : ℕ∞) < I → W.IsD (Oi r t₀ i) (z i) (e i - e (i + 1))) :
-    ∃ ee : X → F, W.IsD (⋃ (i : ℕ) (_ : (i : ℕ∞) ≤ I), Ai r t₀ i) ee θ ∧
-      ∀ i : ℕ, (i : ℕ∞) ≤ I → N2 μ (Ai r t₀ i) ee ≤ ENNReal.ofReal (2 + Cχ) *
+    W.IsD (⋃ (i : ℕ) (_ : (i : ℕ∞) ≤ I), Ai r t₀ i) (eh W r t₀ I e z χ) θ ∧
+      (∀ i : ℕ, (i : ℕ∞) ≤ I → ∀ x, 1.25 * t t₀ i ≤ r x → r x ≤ 1.6 * t t₀ i →
+        eh W r t₀ I e z χ x = e i x) ∧
+      ∀ i : ℕ, (i : ℕ∞) ≤ I → N2 μ (Ai r t₀ i) (eh W r t₀ I e z χ) ≤ ENNReal.ofReal (2 + Cχ) *
         ∑ j ∈ Finset.Icc (i - 2) (i + 2),
           ((if (j : ℕ∞) ≤ I then N2 μ (Ai r t₀ j) (e j) else 0) +
           if (j : ℕ∞) < I then N2 μ (Oi r t₀ j) (e j - e (j + 1))
@@ -311,7 +311,7 @@ theorem telescoping (hCχ : 0 ≤ Cχ) {Cr : ℝ} (hCr : 100 * Cr ≤ t₀)
     intro j hj
     exact W.congr (W.mono (he j hj) (oQ j) inter_subset_left)
       (Eventually.of_forall fun x hx => (onQ j x hx).symm) (Eventually.of_forall fun x _ => rfl)
-  refine ⟨eh W r t₀ I e z χ, ?_, fun i hi => ?_⟩
+  refine ⟨?_, fun i hi x h h' => eh_ann hχ h0 hi h h', fun i hi => ?_⟩
   · refine W.glue (isOpen_iUnion fun i => isOpen_iUnion fun _ => oA i) fun x hx => ?_
     simp only [mem_iUnion] at hx
     obtain ⟨i, hi, hx⟩ := hx
@@ -395,6 +395,23 @@ theorem telescoping (hCχ : 0 ≤ Cχ) {Cr : ℝ} (hCr : 100 * Cr ≤ t₀)
             + ENNReal.ofReal (t t₀ j)⁻¹ * N2 μ (Oi r t₀ j) (z j) else 0
     calc P + R + P = 2 * P + R := by ring
       _ ≤ c * P + R := by gcongr
+
+/-- **Lemma 5.13 (telescoping).**  `0 ≤ I ≤ ∞`; `θ = d e_i` on `A_i'` for `i ≤ I`; `e_i - e_{i+1} = d z_i`
+on `O_i'` for `i < I`.  Then there is `e` on `⋃_{i ≤ I} A_i'` with `θ = de`, and
+`‖e‖_{A_i'} ≤ C Σ_{|j-i| ≤ 2} (‖e_j‖_{A_j'} + ‖d z_j‖_{O_j'} + t_j⁻¹ ‖z_j‖_{O_j'})`, `C = 2 + C_χ`; the
+terms with `e_j` occur for `j ≤ I`, those with `z_j` for `j < I`. -/
+theorem telescoping (hCχ : 0 ≤ Cχ) {Cr : ℝ} (hCr : 100 * Cr ≤ t₀)
+    (hr : ∀ x, ∀ᶠ y in 𝓝 x, |r y - r x| ≤ Cr) {θ : X → F}
+    (he : ∀ i : ℕ, (i : ℕ∞) ≤ I → W.IsD (Ai r t₀ i) (e i) θ)
+    (hz : ∀ i : ℕ, (i : ℕ∞) < I → W.IsD (Oi r t₀ i) (z i) (e i - e (i + 1))) :
+    ∃ ee : X → F, W.IsD (⋃ (i : ℕ) (_ : (i : ℕ∞) ≤ I), Ai r t₀ i) ee θ ∧
+      ∀ i : ℕ, (i : ℕ∞) ≤ I → N2 μ (Ai r t₀ i) ee ≤ ENNReal.ofReal (2 + Cχ) *
+        ∑ j ∈ Finset.Icc (i - 2) (i + 2),
+          ((if (j : ℕ∞) ≤ I then N2 μ (Ai r t₀ j) (e j) else 0) +
+          if (j : ℕ∞) < I then N2 μ (Oi r t₀ j) (e j - e (j + 1))
+            + ENNReal.ofReal (t t₀ j)⁻¹ * N2 μ (Oi r t₀ j) (z j) else 0) :=
+  let ⟨h1, _, h2⟩ := telescoping_eh hχ h0 hCχ hCr hr he hz
+  ⟨_, h1, h2⟩
 
 end Telescope
 

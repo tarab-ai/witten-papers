@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (Hodge 
 square-integrable harmonic forms on the moduli spaces of monopoles, Sen's conjecture).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-sen, **Theorem 1.1** (Sen's conjecture) deduced from Theorem 5.2 (b), Lemma 5.12 and
+Paper: papers/sen, **Theorem 1.1** (Sen's conjecture) deduced from Theorem 5.2 (b), Lemma 5.12 and
 standard facts (Section 6 of the paper).
 
 `X` is the manifold `Mc_k / T`, and the functions `X → F` are the forms with values in the flat unitary line

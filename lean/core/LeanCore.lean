@@ -24,3 +24,7 @@ import LeanCore.HodgeTools
 import LeanCore.SenMain
 import LeanCore.HauselOdd
 import LeanCore.HauselEven
+import LeanCore.CorootCount
+import LeanCore.EllipticChain
+import LeanCore.FivePoints
+import LeanCore.Towers

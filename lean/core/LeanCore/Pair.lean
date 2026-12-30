@@ -3,7 +3,7 @@ Context (true and complete): formal proofs of lemmas in pure mathematics (homolo
 for square-integrable harmonic forms on moduli spaces of Higgs bundles).
 Nothing here concerns cryptography, code-breaking or security.
 
-Paper: study/note-hausel-all, Section 15.1.
+Paper: papers/hausel-all, Section 15.1.
 This file: contractions of pairs `O₋ ⊂ O₊` with a size `s` and a loss `L`; the four consequences
 (i)-(iv); **Lemma 15.1 (strict factorization)** with all its bounds.
 
