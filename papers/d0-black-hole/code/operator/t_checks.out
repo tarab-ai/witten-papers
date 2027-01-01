@@ -1,0 +1,9 @@
+maximal plane wave: H_ii-G^2/12 = 0.0   T = 5.551115123125783e-17
+same flux, isotropic H (not supersymmetric to this degree): T = 0.19834027777777785
+supernumerary supersymmetries, maximal wave: 16
+flux a = [1 0 0 0]  (number of extra susies, T, H_ii-G^2/12): [(16, np.float64(0.0), np.float64(-0.0))]
+flux a = [1 1 0 0]  (number of extra susies, T, H_ii-G^2/12): [(8, np.float64(0.0), np.float64(-0.0))]
+flux a = [ 1 -1  2  0]  (number of extra susies, T, H_ii-G^2/12): [(4, np.float64(0.0), np.float64(-0.0))]
+flux a = [ 1.   0.4 -0.7  1.9]  (number of extra susies, T, H_ii-G^2/12): [(2, np.float64(0.0), np.float64(-0.0))]
+flux a = [ 2.041 -2.556  0.418 -0.568]  (number of extra susies, T, H_ii-G^2/12): [(2, np.float64(0.0), np.float64(-0.0))]
+cubic terms: from psi psidot -128.041459, from psi G psi 128.041459, sum 2.27e-13

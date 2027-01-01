@@ -1,0 +1,12 @@
+lattice: relative error 0.2224, factors 0.6693 1.6536
+1 TeV          M_GUT 1.4616 1/a 25.130 m_T 0.530 A_S 2.313 tau C^2 3.2868 | C=.8 5.136 .5 13.147 .3 36.520 | C above 1.1703 0.6491 0.5733 | C=.5 / 7.8: 1.686 | other definitions, largest factor 2.670
+3 TeV          M_GUT 1.1169 1/a 25.956 m_T 1.335 A_S 2.280 tau C^2 1.2049 | C=.8 1.883 .5 4.820 .3 13.388 | C above 0.7086 0.3930 0.3471 | C=.5 / 7.8: 0.618 | other definitions, largest factor 1.188
+10 TeV         M_GUT 0.8339 1/a 26.855 m_T 3.675 A_S 2.250 tau C^2 0.4021 | C=.8 0.628 .5 1.609 .3 4.468 | C above 0.4093 0.2271 0.2005 | C=.5 / 7.8: 0.206 | other definitions, largest factor 4.212
+.67, 2.5, 30   M_GUT 1.3726 1/a 26.661 m_T 1.200 A_S 2.314 tau C^2 2.7646 | C=.8 4.320 .5 11.058 .3 30.717 | C above 1.0733 0.5953 0.5258 | C=.5 / 7.8: 1.418 | other definitions, largest factor 1.139
+10 TeV: C above with lattice error 0.5264
+10+10bar at 10 TeV: factor 1.872
+start of 1307.3536: factor 1.434
+grid: min 2.7293 at 200 2000, max 4.0297 at 1e+06 2000, with lattice error 6.6638
+higgsino 10^4 TeV: max over scalars 4.6110, 10^5 TeV 5.2473
+finer: gluino and wino above the limits give less: 3.367 (wino 1 TeV) 3.446 (gluino 3 TeV)
+limits 0.3320 0.2635 0.2091 ; C(z=1/4) 0.19961

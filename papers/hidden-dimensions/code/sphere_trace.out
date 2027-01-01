@@ -1,0 +1,17 @@
+check F_2 against mpmath.quad at kappa=5.3, s=6.25, w=0.15: 0.8927197738187758 0.8927197738187932
+
+1) Two test points (actual Laplacian):
+   S^2 s=6.5 w=0.15: LHS = -71.526914 (trace_test.out -71.5269136852074),  V fhat(0) = 0.00e+00
+   S^3 s=6.25 w=0.15: LHS = -692.615860 (trace_test.out -692.615860491572),  V fhat(0) = 0.00e+00
+
+2) Exact trace formula, S^3 with sqrt(Delta+1) (k = l+1):
+   s=6.2500 w=0.15: spectral side -318.4812718314   geometric side -318.4812718314
+   s=6.0000 w=0.3: spectral side -474.6110498002   geometric side -474.6110498002
+   s=6.2832 w=0.15: spectral side 39.4784176044   geometric side 39.4784176044
+
+3) Scan (numpy, float64; minimum re-evaluated in mpmath): smallest LHS - V fhat(0), s in [4, 8] step 0.01
+   S^2 Delta: min LHS - V fhat(0) = -2.515508e+02 at (s, w) = (np.float64(6.31), 0.05)  (mpmath: -2.515508e+02)
+   S^3 Delta: min LHS - V fhat(0) = -3.297982e+03 at (s, w) = (np.float64(6.24), 0.05)  (mpmath: -3.297982e+03)
+   S^3 sqrt(Delta+((n-1)/2)^2): min LHS - V fhat(0) = -2.974639e+03 at (s, w) = (np.float64(6.23), 0.05)  (mpmath: -2.974639e+03)
+   S^7 Delta: min LHS - V fhat(0) = -7.518716e+06 at (s, w) = (np.float64(6.18), 0.05)  (mpmath: -7.518716e+06)
+   S^7 sqrt(Delta+((n-1)/2)^2): min LHS - V fhat(0) = -1.206837e+07 at (s, w) = (np.float64(6.32), 0.05)  (mpmath: -1.206837e+07)

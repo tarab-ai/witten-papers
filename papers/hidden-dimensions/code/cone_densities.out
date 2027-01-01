@@ -1,0 +1,4 @@
+S3xS3          dim 6  Ric spread 6.7e-16  E=1.666667  theta=0.67177754  m*theta^(1/7)=8.2415
+SU(3)/T2       dim 6  Ric spread 4.4e-16  E=2.500000  theta=0.46875000  m*theta^(1/7)=7.8285
+CP3            dim 6  Ric spread 4.4e-16  E=2.500000  theta=0.62500000  m*theta^(1/7)=8.1570
+check round S^6 as G2/SU(3) not done; conifold line: 16/27 -> 8.095157743992687  ADE order 2 -> 7.901043051276749

@@ -1,0 +1,2 @@
+n = 3, K = 3200, 109 pairs (s,u): after removing the mean error, max excess 3.3e-16 at (s,u,kappa) = (np.float64(0.3), np.float64(0.85), np.float64(-1.0)); smallest margin Up - UL on the inner 80% of [-1, c_*]: 1.91e-03
+n = 7, K = 3200, 109 pairs (s,u): after removing the mean error, max excess 4.4e-06 at (s,u,kappa) = (np.float64(0.5), np.float64(0.55), np.float64(-0.642)); smallest margin Up - UL on the inner 80% of [-1, c_*]: 1.31e-05

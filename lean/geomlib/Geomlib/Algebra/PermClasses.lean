@@ -10,9 +10,6 @@ import Mathlib.SetTheory.Cardinal.Finite
 /-!
 # Lists up to permutation
 
-Context (true and complete): pure mathematics (finite combinatorics). Nothing here concerns
-cryptography or security.
-
 ## Main statements
 
 * `List.ofFn_perm_ofFn_iff`: two functions on `Fin n` have the same list of values up to the order

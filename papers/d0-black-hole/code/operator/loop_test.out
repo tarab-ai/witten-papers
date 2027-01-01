@@ -1,0 +1,24 @@
+predicted quotient: 1/2
+N=4 D=5: L8/zeta3-term = (-0.015625+0j)   L12/zeta5-term = (-0.0078125-0j)   quotient = (0.5+0j)   (2 s)
+    sizes: zeta3-term 3.3e+01, zeta5-term 1.3e+01, L8 5.1e-01, L12 9.9e-02, largest piece of L12 9.9e-02
+       T(p^0) E^2/2  / L12 = (1-0j)
+       pieces of T(p^0) / L12: {'HH': (1-0j), 'dGdG': 0j, 'psidpsi': 0j, 'HGG': 0j, 'psiGpsi': 0j}
+N=4 D=6: L8/zeta3-term = (-0.015625+0j)   L12/zeta5-term = (-0.0078125-0j)   quotient = (0.5+0j)   (2 s)
+    sizes: zeta3-term 3.5e+02, zeta5-term 1.4e+03, L8 5.5e+00, L12 1.1e+01, largest piece of L12 1.1e+01
+       T(p^0) E^2/2  / L12 = (1-0j)
+       pieces of T(p^0) / L12: {'HH': (1-0j), 'dGdG': (-0-0j), 'psidpsi': (-0-0j), 'HGG': (-0-0j), 'psiGpsi': (-0-0j)}
+N=5 D=4: L8/zeta3-term = (-35053649930.77892-197996871326.6528j)   L12/zeta5-term = (-62801975514.18207+47852221602.212135j)   quotient = (-0.179888162-0.349034364j)   (31 s)
+    sizes: zeta3-term 1.4e-28, zeta5-term 4.7e-27, L8 2.9e-17, L12 3.7e-16, largest piece of L12 3.7e-16
+       T(p^0) E^2/2  / L12 = (1.000238+0.000227j)
+       -(1/12) sum T(e_k) E^3  / L12 = (-0.000238-0.000227j)
+       pieces of T(p^0) / L12: {'HH': (0.97114-0.03853j), 'dGdG': 0j, 'psidpsi': (0.00313+0.01321j), 'HGG': (-1e-05+1e-05j), 'psiGpsi': (0.01332-0.00314j)}
+N=5 D=5: L8/zeta3-term = (-0.00390625-0j)   L12/zeta5-term = (-0.001953125+0j)   quotient = (0.5-0j)   (38 s)
+    sizes: zeta3-term 2.1e+04, zeta5-term 7.7e+05, L8 8.2e+01, L12 1.5e+03, largest piece of L12 2.4e+03
+       T(p^0) E^2/2  / L12 = (1.074585+0.179601j)
+       -(1/12) sum T(e_k) E^3  / L12 = (-0.074585-0.179601j)
+       pieces of T(p^0) / L12: {'HH': (-0.31983+1.12341j), 'dGdG': (-0+0j), 'psidpsi': (0.4216+0.2699j), 'HGG': (0.74858+0.33126j), 'psiGpsi': (0.22424-1.54497j)}
+N=5 D=6: L8/zeta3-term = (-0.00390625+0j)   L12/zeta5-term = (-0.001953125+0j)   quotient = (0.5-0j)   (57 s)
+    sizes: zeta3-term 8.8e+02, zeta5-term 8.6e+03, L8 3.4e+00, L12 1.7e+01, largest piece of L12 1.7e+01
+       T(p^0) E^2/2  / L12 = (0.999388+0.005994j)
+       -(1/12) sum T(e_k) E^3  / L12 = (0.000612-0.005994j)
+       pieces of T(p^0) / L12: {'HH': (0.50503-0.05383j), 'dGdG': (-0+0j), 'psidpsi': (0.06473+0.03051j), 'HGG': (0.07391-0.03723j), 'psiGpsi': (0.35571+0.06654j)}

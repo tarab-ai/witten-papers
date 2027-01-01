@@ -9,9 +9,6 @@ import Mathlib.Algebra.Lie.Rank
 /-!
 # The rank of a three-dimensional Lie algebra with an `sl₂`-triple
 
-Context (true and complete): pure mathematics (Lie algebras). Nothing here concerns cryptography or
-security.
-
 A Lie algebra of dimension 3 over a field of characteristic zero that contains an `sl₂`-triple has
 rank one, in the sense of Mathlib's `LieAlgebra.rank`: the lowest degree which occurs in the
 characteristic polynomial of `ad x` for general `x`.

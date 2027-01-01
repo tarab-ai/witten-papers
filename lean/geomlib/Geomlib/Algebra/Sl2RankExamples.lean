@@ -9,9 +9,6 @@ import Geomlib.Algebra.Sl2Rank
 /-!
 # The rank of `sl₂`
 
-Context (true and complete): pure mathematics (Lie algebras). Nothing here concerns cryptography or
-security.
-
 The hypotheses of `IsSl2Triple.rank_eq_one` hold for the Lie algebra of the traceless `2 × 2`
 matrices.
 -/

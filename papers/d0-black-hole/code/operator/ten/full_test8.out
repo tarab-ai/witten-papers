@@ -1,0 +1,26 @@
+   degree 1: entries E/e 160  psi/G 800   0.0 s
+   degree 2: entries E/e 576  psi/G 440   0.0 s
+   degree 3: entries E/e 3918  psi/G 28103   0.0 s
+   degree 4: entries E/e 6315  psi/G 7034   0.4 s
+   degree 5: entries E/e 14225  psi/G 199791   0.2 s
+   degree 6: entries E/e 17161  psi/G 23832   1.8 s
+   degree 7: entries E/e 47738  psi/G 525578   0.5 s
+   degree 8: entries E/e 34420  psi/G 41883   3.0 s
+   degree 9: entries E/e 40920  psi/G 484526   0.8 s
+   degree 10: entries E/e 21095  psi/G 24737   2.3 s
+   degree 11: entries E/e 18084  psi/G 217348   0.8 s
+   degree 12: entries E/e 6155  psi/G 8285   1.4 s
+   degree 13: entries E/e 3608  psi/G 41712   0.6 s
+   degree 14: entries E/e 734  psi/G 817   0.9 s
+   degree 15: entries E/e 246  psi/G 2112   0.6 s
+   degree 16: entries E/e 23  psi/G 16   0.9 s
+degree 1: |psi| by Taylor order [5.60e+00 5.04e+01 2.52e+02 9.24e+02 2.77e+03 7.21e+03 1.68e+04 3.60e+04
+ 7.21e+04] ; Gamma.psi [1.9e-15 1.8e-14 1.3e-13 2.3e-12 2.6e-11 4.0e-11 1.3e-09 2.5e-08 1.8e-07]
+degree 3: |psi| by Taylor order [2.37e+01 1.82e+02 4.65e+02 2.02e+03 3.07e+04 2.28e+05 1.40e+06 8.19e+06] ; Gamma.psi [2.1e-14 3.1e-13 5.5e-12 7.6e-11 4.9e-10 4.5e-09 1.1e-07 3.4e-07]
+degree 5: |psi| by Taylor order [1.22e+02 7.75e+02 2.79e+03 3.47e+04 2.84e+05 1.54e+06 6.60e+06] ; Gamma.psi [1.3e-13 6.1e-12 1.0e-10 9.7e-10 6.6e-09 3.0e-07 3.8e-07]
+degree 7: |psi| by Taylor order [3.22e+02 5.17e+03 4.40e+04 2.11e+05 8.61e+05 5.04e+06] ; Gamma.psi [1.3e-12 3.5e-11 6.1e-10 2.4e-09 2.2e-07 9.3e-07]
+degree 9: |psi| by Taylor order [1.99e+03 2.94e+04 1.70e+05 1.07e+06 1.13e+07] ; Gamma.psi [8.0e-12 2.8e-10 3.5e-09 1.3e-07 9.5e-07]
+degree 11: |psi| by Taylor order [8.61e+03 8.57e+04 9.84e+05 1.65e+07] ; Gamma.psi [7.4e-11 2.9e-09 2.5e-08 5.1e-07]
+degree 13: |psi| by Taylor order [  25962.73  519146.65 5261024.06] ; Gamma.psi [5.8e-10 2.7e-08 4.1e-07]
+degree 15: |psi| by Taylor order [ 205692.55 4966561.52] ; Gamma.psi [2.7e-08 9.5e-07]
+15 s, 3.3 GB

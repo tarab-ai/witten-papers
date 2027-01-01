@@ -1,0 +1,26 @@
+0. orientation: planar contraction / e and non-planar contraction / f of eq. (A.28), best ratio and residual
+   SU(2): 1.000000000 (9e-16)   1.000000000 (9e-16)
+   SU(3): 1.000000000 (3e-14)   1.000000000 (2e-14)
+   SU(4): 1.000000000 (3e-14)   1.000000000 (4e-14)
+   SU(5): 1.000000000 (6e-14)   1.000000000 (3e-14)
+   planar 7d logarithm from the massless vacuum integral with powers 3,3,1, times 10 (4 pi)^7/pi: 1.0 (must be 1)
+   g^4 c7 / l^6 = pi^2/160 : 1.0  ; with ln(1/(l^2 mu)) = 2 ln(1/z), e = 2 a' mu :  zeta(3) a'^3 e^3-term -> c3 (pi^2/zeta(3)) (k^2/10) z^6 ln(1/z)
+1. colour part of the two-loop logarithm = cA SA + cB SB  (normalised so that SU(k) gives cA = k)
+   SU(3)   cA =   3.0000  (order of Gamma:  3)   cB =  -2.9000  = -(2+k^2/10): -2.9000   fit residual 3e-16, rank 2
+   SU(4)   cA =   4.0000  (order of Gamma:  4)   cB =  -3.6000  = -(2+k^2/10): -3.6000   fit residual 6e-16, rank 2
+   SU(5)   cA =   5.0000  (order of Gamma:  5)   cB =  -4.5000  = -(2+k^2/10): -4.5000   fit residual 1e-16, rank 2
+   SO(8)   cA =   8.0000  (order of Gamma:  8)   cB =  -1.8000   fit residual 1e-16, rank 2
+   SO(10)  cA =  12.0000  (order of Gamma: 12)   cB =  -2.2000   fit residual 4e-16, rank 2
+   SO(12)  cA =  16.0000  (order of Gamma: 16)   cB =  -3.0000   fit residual 5e-16, rank 2
+   SU(2): only one structure, SB = -SA; cA = 2, cB = -(2+4/10), graviton exchange removes cA SA
+2. type IIA disc amplitude at small angles: C = A sqrt(e/2) g_s^(1/3) (1 - c2 e^2 + c3 e^3 + c4 e^4 ...), angles pi (e, q e, 1-(1+q) e)
+   q = 1.00: fit constant 1.00000000 (must be 1), c2 = 2.09437, c3 = 2.6179, c4 = -7.422
+   q = 0.50: fit constant 1.00000000 (must be 1), c2 = 1.14416, c3 = 0.9753, c4 = -2.139
+   q = 0.25: fit constant 1.00000000 (must be 1), c2 = 0.73403, c3 = 0.3994, c4 = -0.794
+3. relative term in C(z):  c3 (pi^2/zeta(3)) (-cB') z^6 ln(1/z), cB' = cB for SU(k), 2 cB for SO(2n) (Tr_V = 2 x fundamental of SU(2)_alpha)
+   q = 1.00  one field, SU(2)  coefficient of z^6 ln(1/z): 51.587
+   q = 1.00  10, SO(10)        coefficient of z^6 ln(1/z): 94.576
+   q = 0.50  one field, SU(2)  coefficient of z^6 ln(1/z): 19.219
+   q = 0.50  10, SO(10)        coefficient of z^6 ln(1/z): 35.234
+   q = 0.25  one field, SU(2)  coefficient of z^6 ln(1/z): 7.871
+   q = 0.25  10, SO(10)        coefficient of z^6 ln(1/z): 14.431

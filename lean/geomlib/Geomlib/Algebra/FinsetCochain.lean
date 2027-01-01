@@ -14,17 +14,17 @@ import Mathlib.Tactic.Ring
 /-!
 # Cochains on the finite subsets of an ordered set
 
-Let `V` be an ordered set and `M` a commutative group. A function `φ : Finset V → M` is regarded as a
-cochain, with the empty set as a simplex of dimension `-1`. A complex with vertices in `V` is treated
-by functions that vanish outside of its simplices.
+Let `V` be an ordered set and `M` a commutative group. A function `φ : Finset V → M` is regarded as
+a cochain, with the empty set as a simplex of dimension `-1`. A complex with vertices in `V` is
+treated by functions that vanish outside of its simplices.
 
 ## Main definitions
 
 * `FinsetCochain.sgn a J`: the sign `(-1) ^ #{c ∈ J | c < a}`.
 * `FinsetCochain.coboundary`: the differential `(δ φ) J = ∑ b ∈ J, ± φ (J \ {b})`.
 * `FinsetCochain.contract T`: the contraction `(c φ) J = ∑ a ∉ J, ± T a (φ (J ∪ {a}))`, for
-  additive maps `T a` on `M`. For the products with the functions of a partition of unity this is the
-  usual contraction of the cochains of a covering.
+  additive maps `T a` on `M`. For the products with the functions of a partition of unity this is
+  the usual contraction of the cochains of a covering.
 
 ## Main results
 

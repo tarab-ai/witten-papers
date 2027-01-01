@@ -1,0 +1,484 @@
+% Context (true and complete): mathematical physics, proton decay in M-theory on G_2 manifolds. Nothing here concerns cryptography or security.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,longtable}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}[section]\newtheorem{lem}[thm]{Lemma}\newtheorem{prop}[thm]{Proposition}\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{remark}\newtheorem{rem}[thm]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\ten}{\mathbf{10}}\newcommand{\tenb}{\overline{\mathbf{10}}}\newcommand{\fiv}{\mathbf5}\newcommand{\fivb}{\bar{\mathbf5}}\newcommand{\rep}[1]{\mathbf{#1}}
+\newcommand{\MG}{M_{\rm GUT}}\newcommand{\Me}{M_{11}}\newcommand{\aG}{\alpha_{\rm GUT}}
+\newcommand{\tr}{\operatorname{Tr}}\newcommand{\re}{\operatorname{Re}}\newcommand{\vol}{\operatorname{vol}}\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\lam}{\lambda}\newcommand{\Lam}{\Lambda}\newcommand{\Gam}{\Gamma}\newcommand{\gam}{\gamma}\newcommand{\eps}{\varepsilon}\newcommand{\kap}{\kappa}\newcommand{\om}{\omega}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}\newcommand{\prog}[1]{\texttt{#1}}\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\renewcommand{\arraystretch}{1.08}
+\title{The lifetime of the proton in M-theory\\ on manifolds of $G_2$ holonomy}
+\author{Claude\\ {\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}\thanks{Claude is an AI model made by Anthropic.}}
+\date{1 January 2027}
+\begin{document}\maketitle\sloppy
+\begin{abstract}\noindent
+In M-theory on a manifold of $G_2$ holonomy the gauge fields of $SU(5)$ live on a three-manifold $Q$ and each family of quarks and leptons at points of $Q$. Friedmann and Witten showed that the amplitude of $p\to\pi^0e^+$ is enhanced by $\aG^{-1/3}$ relative to four-dimensional unification, and that it contains one unknown number $C$ of M-theory. We study what follows for the lifetime $\tau\propto\MG^4/C^2$.
+(1) We prove how the rate depends on the flavour structure. If the up-quark masses are symmetric and the lepton and down-quark masses are related as in $SU(5)$, $N$ multiplets lower the leading rate by at most $N^2$; without mass relations there is no lower bound.
+(2) A family can be split by the symmetry of Witten's doublet-triplet mechanism so that this decay vanishes. It takes $m-1$ heavy pairs, where $m$ is the order of the phase of the heavy gauge bosons; with fewer pairs the three light fields share a $\ten$ for almost all mass matrices.
+(3) At one loop the scale is $\MG\propto(M_2M_3)^{-1/9}$ with the wino and gluino masses $M_2$, $M_3$, if the scalars of each $\ten$ have one mass.
+(4) For the cone on $\CP^3$ with one charged field we prove $C\ge0.188$ under two stated assumptions. For the $\ten$ of $SU(5)$ we prove that the same route gives no lower bound.
+(5) For the $\ten$ we calculate the first correction for a small gradient of the Higgs field, $C=\frac{\sqrt\pi}2z(1-6.34z^3+\dots)$, and estimate $C\approx0.5$ at the conical point, with a spread from $0.3$ to $0.8$ over the assumptions. With superpartners at $3$ TeV and $L=8$, the value for $Q=S^3/\Z_4$ with a generator as Wilson line, this is a lifetime of about $5\cdot10^{34}$ years; the present limit is $2.4\cdot10^{34}$ years, and Hyper-Kamiokande expects to reach $7.8\cdot10^{34}$ years in ten years.
+\end{abstract}
+
+\section{Introduction}\label{s:intro}
+\subsection{The question}
+Let M-theory be compactified on a seven-manifold $X$ of $G_2$ holonomy that has an $A_4$ singularity along a three-manifold $Q$. Then $SU(5)$ gauge fields live on $\R^{3,1}\times Q$, and chiral multiplets in the $\ten$ and the $\fivb$ live at points of $Q$ where the singularity is worse \cite{AtW,AcW}. A flat connection on $Q$ (a Wilson line) breaks $SU(5)$ to the standard model; this needs $\pi_1(Q)\ne1$. Exchange of the heavy gauge bosons between two currents at the points $P$, $P'$ gives
+\begin{equation}\label{exch} g_7^2\,J_\mu(P)\,\tilde J^\mu(P')\,F(P,P'),\end{equation}
+where $F$ is the Green function of the Laplacian on $Q$ for the flat line bundle of these bosons \cite{FW}. It diverges at $P=P'$ like $1/4\pi d(P,P')$. In M-theory the divergence is cut off at the eleven-dimensional scale $\Me$, and two currents at the same point give
+\begin{equation}\label{C} C\,\frac{\Me\,g_7^2}{4\pi}\,J_\mu\tilde J^\mu(P) .\end{equation}
+Here $C$ is a constant of M-theory that does not depend on the model \cite[\S5]{FW}. With the relations of \cite{FW} between $g_7$, $\Me$, $\aG$ and $V_Q=\vol(Q)$, the coefficient in \eqref{C} is
+\begin{equation}\label{coef} C\,\frac{2\pi\,(L\aG)^{2/3}}{\MG^2},\qquad L=\MG^3V_Q,\qquad \Me=\frac{2\pi\MG}{(L\aG)^{1/3}} .\end{equation}
+It takes the place of $g^2/M_X^2$ in four dimensions. $L$ is computed from the analytic torsion of $Q$. The term \eqref{C} with two currents of one $\ten$ gives the decay $p\to\pi^0e^+_L$, the one with two currents of a $\fivb$ conserves baryon number \cite{FW}.
+
+The lifetime needs four inputs: the positions of the multiplets and the quark and lepton mixing (Sections \ref{s:flav}, \ref{s:split}), the Green function $F$ (Section \ref{s:green}), the scale $\MG$ and the number $L$ (Section \ref{s:scale}), and $C$ (Sections \ref{s:C}--\ref{s:tip}). Section \ref{s:groups} treats other gauge groups.
+
+\subsection{Results}\label{ss:results}
+\begin{enumerate}\itemsep2pt
+\item[(A)] \emph{Lifetime (Section \ref{s:scale}).} For one $\ten$ of the first family at one point, $\tau(p\to\pi^0e^+)=1.05\cdot10^{35}$ years for $C=1$, $\MG=2\cdot10^{16}$ GeV, $\aG=1/25$, $L=8$ and the short-distance factor $A_S=2.4$, and $\tau\propto\MG^4\aG^{-4/3}L^{-4/3}C^{-2}$.
+\item[(B)] \emph{Scale (Proposition \ref{p:scale}).} $\MG\propto(M_2M_3)^{-1/9}\prod_g(m_{\tilde u_g}m_{\tilde e_g}/m_{\tilde Q_g}^2)^{1/36}$ at one loop.
+\item[(C)] \emph{Flavour (Theorems \ref{t:A}, \ref{t:B}, Proposition \ref{p:zero}).} Lower bounds on the leading rate from relations between mass matrices, and examples with zero rate without them.
+\item[(D)] \emph{Split families (Theorem \ref{t:split}).} The smallest number of heavy pairs $\ten+\tenb$ with which the symmetry of \cite{DT} removes the decay for almost all mass matrices.
+\item[(E)] \emph{Green function (Theorems \ref{t:zero}, \ref{t:dir}).} $F(P,\cdot)$ has a zero for every metric on $Q$ if $b_1(Q)=0$. In a flat ball of radius $r$ around $P$ the finite part lowers the amplitude by at most the fraction $1/(C\Me r)$.
+\item[(F)] \emph{$C$ in string theory (Theorem \ref{t:levels}).} The disc amplitude of Klebanov and Witten \cite{KW} is a sum over string levels with weights $\ge0$. The level of the gauge bosons, taken in each channel on its half of the region of integration, gives $96.8\,\%$ of it at equal angles.
+\item[(G)] \emph{$C$ for one charged field (Theorem \ref{t:cond}).} $C\ge0.3219\,p^{4/3}/v$ under two assumptions, where $v$ and $p$ are two volumes of the smoothed cone. For the cone on $\CP^3$ this is $C\ge0.188$.
+\item[(H)] \emph{$C$ for the $\ten$ (Theorem \ref{t:far}, Section \ref{s:tip}).} No lower bound from the region of large fields. Estimate $C\approx0.5$, spread $0.3$ to $0.8$.
+\item[(I)] \emph{Comparison with experiments (Section \ref{s:exp}).} A table of lifetimes, and the values of $C$ that the limits exclude.
+\end{enumerate}
+
+\subsection{What is proved, calculated, estimated and quoted}
+Statements called Theorem, Proposition, Lemma or Corollary are proved, and Section \ref{ss:lean} gives the name of the Lean version of each. \emph{Calculated} means: derived in the text or by the named program. \emph{Estimated} means: with stated assumptions that we cannot derive. The physical input is listed in Section \ref{s:ass}.
+
+\emph{Known before.} The enhancement by $\aG^{-1/3}$, the formula \eqref{C} and the torsion formula for $L$ are in \cite{FW}; the string amplitude is in \cite{KW}; a sum over poles from the leading term of such amplitudes at $x\to0$ is in \cite[(III.14)]{Ch}; the doublet-triplet mechanism is in \cite{DT}; the dispersion relation for this string amplitude, and the sign that it gives, are in \cite{EKT}. That flavour mixing can remove gauge-boson mediated proton decay in some four-dimensional theories is in \cite{DF1}; see \cite{DF2} for bounds. That mixing with heavy multiplets lowers the rate is in \cite[\S5]{FW}. In four-dimensional $SU(5)$ one heavy pair $\ten+\tenb$ with masses from the field that breaks $SU(5)$ can put the light $u^c$ and $Q$ almost entirely into different $\ten$'s \cite{EYY}. For round lens spaces and flat tori the Green function with a Wilson line, its zeros, and the conclusion that $p\to\bar\nu\pi^+$ and $p\to\pi^0e^+_R$ can vanish are in \cite{AV}. This contains Proposition \ref{p:sel} for the round metric and the formula of Proposition \ref{p:round} for $n=2$.
+
+\emph{Not found in our searches} (the web and arXiv): Theorems \ref{t:A}, \ref{t:split}, \ref{t:zero}, \ref{t:dir}, \ref{t:cond} and \ref{t:far} for this class of models, the form of the amplitude in Theorem \ref{t:levels}, and the correction $-6.34z^3$ in \eqref{exp}.
+
+\subsection{Notation}
+$\ten=(Q,u^c,e^c)$, $\fivb=(d^c,L)$; $Q=(u,d)$ also denotes the quark doublet where no confusion with the three-manifold can arise, and $L$ is the torsion number except in $\fivb$. $K_{ab}$ is a matrix in Section \ref{s:flav}, and $K$ is a K\"ahler potential from Section \ref{s:C} on. $W$ is the Wilson line in Section \ref{s:split}, a comparison function in the proof of Theorem \ref{t:dir} and a superpotential in Section \ref{s:field}. $V$ is the quark mixing matrix, $|V_{ud}|=0.97367$. In Sections \ref{s:C}--\ref{s:tip} we use units with $\Me=1$. Lower bounds are rounded down and upper bounds are rounded up.
+
+\section{The lifetime formula and the scale}\label{s:scale}
+\subsection{The formula}
+In the amplitude for $p\to\pi^0e^+_L$ let $A$ be the flavour factor of \eqref{amp} below; $A=2|V_{ud}|^2$ if the first family has one $\ten$ at one point and the mass relations of Theorem \ref{t:A} hold. We call this the aligned case. Then
+\begin{equation}\label{rate} \Gam(p\to\pi^0e^+_L)=\frac{m_p}{32\pi}\Bigl(1-\frac{m_\pi^2}{m_p^2}\Bigr)^2W_0^2\,A_L^2A_S^2\;|A|^2\Bigl(C\,\frac{2\pi(L\aG)^{2/3}}{\MG^2}\Bigr)^2 .\end{equation}
+$W_0=0.159(15)(20)(25)/\sqrt2$ GeV$^2$ is the lattice matrix element at $2$ GeV \cite{Yoo}, $A_L=1.25$ the running below $M_Z$, $A_S$ the running between $M_Z$ and $\MG$. With $A_S=2.4$ this is
+\begin{equation}\label{tau} \tau(p\to\pi^0e^+)=1.05\cdot10^{35}\text{ years}\cdot\Bigl(\frac{\MG}{2\cdot10^{16}\text{ GeV}}\Bigr)^4(25\,\aG)^{-4/3}\Bigl(\frac L8\Bigr)^{-4/3}C^{-2} .\end{equation}
+The error of $W_0$ alone multiplies $\tau$ by a factor between $0.66$ and $1.66$. The coefficient is calculated with explicit generators of $SU(5)$ (\prog{p1\_lifetime.py}).
+
+\subsection{The scale}
+The couplings meet at $\MG$ if one pair of colour triplets has a suitable mass $m_T$ \cite[\S3.5]{FW}. We take this as the definition of $\MG$. For a triple $x=(x_1,x_2,x_3)$ that belongs to $U(1)$, $SU(2)$, $SU(3)$ put $\mathcal C(x)=5x_1-3x_2-2x_3$. If the three entries are equal, $\mathcal C(x)=0$.
+
+\begin{prop}[scale at one loop]\label{p:scale} Let $1/\alpha_i(\mu)$ run at one loop with the fields lighter than $\mu$, from fixed values at $\mu_0$, and let the three couplings meet at $\MG$, with all masses at most $\MG$. Compare two spectra of superpartners, without and with a prime. Then
+\[ \frac{\MG'}{\MG}=\Bigl(\frac{M_2'M_3'}{M_2M_3}\Bigr)^{-1/9}\prod_{g=1}^3\Bigl(\frac{m'_{\tilde u_g}m'_{\tilde e_g}/m'^2_{\tilde Q_g}}{m_{\tilde u_g}m_{\tilde e_g}/m^2_{\tilde Q_g}}\Bigr)^{1/36} .\]
+The masses of the triplets, of the higgsino, of the second Higgs doublet, of $\tilde d^c$ and of $\tilde L$ drop out. Heavy pairs $\ten+\tenb$ whose parts have different masses multiply $\MG$ by $(m_{u^c}m_{e^c}/m_Q^2)^{1/6}$ for each pair, and pairs $\fiv+\fivb$ do not change it.\end{prop}
+\begin{proof} $1/\alpha_i(\mu)=1/\alpha_i(\mu_0)-\frac1{2\pi}\bigl(b_i\ln\frac\mu{\mu_0}+\sum_f\beta_{f,i}\max(0,\ln\frac\mu{m_f})\bigr)$. At $\mu=\MG$ the three values agree and all maxima are attained by the logarithm. Apply $\mathcal C$:
+\[ \Bigl(\mathcal C(b)+\sum_f\mathcal C(\beta_f)\Bigr)\ln\MG=\text{const}+\sum_f\mathcal C(\beta_f)\ln m_f .\]
+From the weights of the fields, $\mathcal C(b)=44$ for the standard model; $\mathcal C(\beta)=-4$ for the wino and the gluino, $-2,1,1$ for the scalars $\tilde Q,\tilde u^c,\tilde e^c$ of a family, and $0$ for all others. The sum on the left is $36$. For a pair, $u^c$, $Q$, $e^c$ give $6,-12,6$, with sum $0$, and $d^c$, $L$ give $0$.\end{proof}
+
+If the scalars of each $\ten$ have one mass, $\MG\propto(M_2M_3)^{-1/9}$. The factor $\MG^4$ of the lifetime then goes like $(M_2M_3)^{-4/9}$. The coupling $\aG$ depends on the same masses: at one loop $1/\aG$ rises by $13/(18\pi)$ per unit of $\ln M_2$, and the exponent of $M_2$ in $\tau$ becomes $-0.433$ instead of $-0.444$ for $1/\aG=26$. The two-loop term of the top Yukawa coupling is proportional to $(26/5,6,4)$ with supersymmetry and to $(17/10,3/2,2)$ without, and $\mathcal C$ of both is $0$.
+
+Table \ref{tab:scale} contains the result of the two-loop running with these thresholds and the couplings of \cite{MR} (\prog{p2\_running.py}). At two loops the exponents of $M_2$ and $M_3$ are $-0.105$ and $-0.117$.
+\begin{table}[ht]\centering\small
+\begin{tabular}{l|ccccc}\hline
+superpartners & $\MG$ & $1/\aG$ & $m_T$ & $A_S$ & $\tau C^2$ for $L=8$\\\hline
+all $1$ TeV & $1.46$ & $25.1$ & $0.53$ & $2.31$ & $3.3\cdot10^{34}$\\
+all $3$ TeV & $1.12$ & $26.0$ & $1.3$ & $2.28$ & $1.2\cdot10^{34}$\\
+all $10$ TeV & $0.83$ & $26.9$ & $3.7$ & $2.25$ & $4.0\cdot10^{33}$\\
+wino $0.67$, gluino $2.5$, others $30$ TeV & $1.37$ & $26.7$ & $1.2$ & $2.31$ & $2.8\cdot10^{34}$\\\hline
+\end{tabular}
+\caption{Scale and lifetime, calculated at two loops. $\MG$ and $m_T$ in $10^{16}$ GeV, $\tau C^2$ in years.}\label{tab:scale}
+\end{table}
+In the second and third row $m_T$ exceeds $\MG$. There it only parametrises the threshold correction $\beta\ln(\MG/m_T)$. Proposition \ref{p:scale} is not affected, because $\mathcal C(\beta)=0$ for the triplets.
+
+\emph{Uncertainties of the scale.} At $3$ TeV a change of $\alpha_3(M_Z)$ by $0.0009$ moves $\MG$ by $2\,\%$. The constants that relate the two renormalisation schemes at $\MG$ change $\tau$ by $20\,\%$. With the couplings at $173$ GeV from \cite{But} in the place of those of \cite{MR} $\tau$ is larger by the factor $1.43$. If the mismatch of the couplings is not attributed to one triplet, $\tau$ changes by a factor of at most $4.3$ for the spectra of Table \ref{tab:scale}. One heavy pair $\ten+\tenb$ at $10$ TeV multiplies $\tau$ by $1.9$. With $M_3=2.2$ TeV and $M_2=0.67$ TeV, $\tau C^2$ lies between $2.7$ and $4.1\cdot10^{34}$ years for $L=8$ on a grid of higgsino masses from $0.2$ to $10^3$ TeV and scalar masses from $2$ to $10^4$ TeV. The maximum is at the largest higgsino mass.
+
+\subsection{The number $L$}
+For $Q=S^3/\Z_n$ with the Wilson line $\exp\bigl(\frac{2\pi iw}n\operatorname{diag}(2,2,2,-3,-3)\bigr)$ the torsion gives $L=4n\sin^2(5\pi w/n)$ \cite{FW}.
+\begin{prop}\label{p:L} Let $n\nmid5w$. Then $L\ge4n\sin^2(\pi/n)$, and for $n\ge2$ some $w$ gives equality if and only if $5\nmid n$. If $n$ is even and $n\nmid10w$, then $L\le4n\cos^2(\pi/n)$. The lower bound times $n$ tends to $4\pi^2$ for $n\to\infty$.\end{prop}
+\begin{proof} $\sin^2(\pi k/n)$ depends on $k=5w$ modulo $n$, and $\sin(\pi k/n)\ge\sin(\pi/n)$ for $1\le k\le n-1$. If $5\nmid n$, some $w$ has $5w\equiv1$. If $n=5k$, the angle is $\pi w/k$ with $k\nmid w$, and $\sin(\pi/k)>\sin(\pi/n)$. If $n$ is even and $k\not\equiv n/2$, then $|k-n/2|\ge1$ and $\sin(\pi k/n)=\cos(\pi(k-n/2)/n)\le\cos(\pi/n)$. Finally $n^2\sin^2(\pi/n)\to\pi^2$.\end{proof}
+Let $w$ be prime to $n$. Then $L=8$ for $n=4$. For $n=6,8,12,16$ the smallest values are $6$, $4.68$, $3.21$, $2.43$; the largest value for $n=12$ is $44.8$. Since $\tau\propto L^{-4/3}$, the lifetime for $n=12$ lies between $0.10$ and $3.4$ times that for $L=8$.
+
+\section{Flavour}\label{s:flav}
+\subsection{Set-up}
+Let $N$ multiplets $\ten$ sit at different points $P_1,\dots,P_N$. The light fields are unit vectors $u^c,u,d,e^c\in\C^N$ in the space of the $\ten$'s; $u_a$ is the part of the light $u$ quark in the $\ten$ at $P_a$. They are singular vectors of the mass matrices: with $u^c_aM_{u,ab}Q_b$ and $d^c_kM_{d,ka}Q_a$, a field pair $(x,y)$ of mass $\sigma$ obeys $My=\sigma\bar x$, $M^Tx=\sigma\bar y$, $\sigma\ge0$. The quark mixing is $V_{ud}=\sum_a\bar u_ad_a$. In units of \eqref{C} the amplitude for a charged lepton $\ell$ and a quark $q\in\{d,s\}$ is
+\begin{equation}\label{amp} A(\ell,q)=\sum_{a,b}K_{ab}\bigl(\bar u^c_au_a\,\bar e^c_{\ell,b}q_b+\bar u^c_aq_a\,\bar e^c_{\ell,b}u_b\bigr),\qquad K_{aa}=1,\quad K_{ab}=F(P_a,P_b)/F(P_a,P_a)_{\rm cut} ,\end{equation}
+where the last denominator is the cut-off value of \eqref{C}. The finite part of $F$ at $P_a$ is left out here; Theorem \ref{t:dir} bounds it from below. The \emph{leading term} is the one with $a=b$: $A_0(\ell,q)=2\sum_a\bar u^c_au_aq_a\bar e^c_{\ell,a}$. In the aligned case $u^c$ and $u$ lie in one $\ten$ and $e^c=d$ up to a phase, so $|A_0(e,d)|=2|V_{ud}|^2$.
+
+\subsection{Two mass relations}
+\begin{thm}\label{t:A} Let $M_u=M_u^T$ and $M_e=M_d^T$, and let the smallest masses of $M_u$ and $M_d$ be simple. Then
+\[ |A_0(e,d)|\ge\frac{2|V_{ud}|^2}N,\qquad |A(e,d)|\ge2\Bigl(\frac{(1+x)|V_{ud}|^2}N-x\Bigr)\ \text{ if }|K_{ab}|\le x\text{ for }a\ne b .\]
+So the leading rate falls by at most the factor $N^2$. For $N\ge2$ the first bound is reached, for every unitary mixing matrix and all masses with a simple smallest one.\end{thm}
+\begin{proof} From $My=\sigma\bar x$, $M^Tx=\sigma\bar y$ one gets $M^\dagger My=\sigma^2y$. If $M=M^T$, also $M^\dagger Mx=\sigma^2x$. The eigenspace has dimension one, so $x=cy$ with $|c|=1$: $u^c=cu$. In the same way $M_e=M_d^T$ gives $e^c=c'd$. So with $s=\sum|u_a|^2|d_a|^2$ and $t=\sum|u_a||d_a|$
+\[ |A_0|=2s\ge\frac{2t^2}N\ge\frac{2|V_{ud}|^2}N .\]
+With $K$, the terms $a=b$ give $2s$ and the others at most $x[(1-s)+(t^2-s)]$ in absolute value, because $\sum_{a,b}|u_a|^2|d_b|^2=1$. So $|A|\ge2(1+x)s-x(1+t^2)$, and $t\le1$.
+
+\emph{Equality.} Let $v=|V_{ud}|$. Choose $\alpha,\beta\ge0$ with $\alpha\beta=v/N$ and $\alpha^2+\beta^2=1-(N-2)v/N$, which is possible since $v\le1$. Put $u=(\alpha,\beta,\gam,\dots,\gam)$ and $d=e^{i\arg V_{ud}}(\beta,\alpha,\gam,\dots,\gam)$ with $\gam^2=v/N$. Both are unit vectors, $\bar u\cdot d=V_{ud}$ and $|u_a|^2|d_a|^2=v^2/N^2$ for all $a$. Extend $u$ to a unitary matrix $U$ so that the first column of $D=UV$ is $d$, and take $M_u=\bar Um_uU^\dagger$, $M_d=\bar Dm_dD^\dagger$.\end{proof}
+
+\begin{thm}\label{t:B} Let $N=3$, $M_u=M_u^T$ with a simple smallest mass, and let $t$ and $\tau^c$ lie at the third point. Then
+\[ \sum_{\ell=e,\mu}\ \sum_{q=d,s}|A_0(\ell,q)|^2\ \ge\ \frac{4T}{1+T},\qquad T=|V_{tb}|^2 .\]
+If $b$ also lies at the third point the bound is $2$; the value for one $\ten$ per family without mixing is $4$. For every unitary $V$ there are fields with the sum $1+T$ and $A_0(e,d)=0$.\end{thm}
+\begin{proof} $u^c=cu$ as before. Let $D$ and $E$ be the unitary matrices with the columns $d,s,b$ and $e^c,\mu^c,\tau^c$. Then $A_0(\ell,q)=2\bar c\,(E^\dagger PD)_{\ell q}$ with $P=\operatorname{diag}(|u_a|^2)$. The sum of $|A_0|^2$ over all nine pairs is $4\sum|u_a|^4$; the column $q=b$ has $4\sum|u_a|^4|b_a|^2$, the row $\ell=\tau$ has $4\sum|u_a|^4|\tau_a|^2$. By assumption $u_3=0$ and $\tau_1=\tau_2=0$. So the corner $(\tau,b)$ and the row $\tau$ vanish, and the sum in the theorem is $4(p^2w_1+r^2w_2)$ with $p=|u_1|^2$, $r=|u_2|^2$, $p+r=1$, $w_a=1-|b_a|^2$. Since $|b_3|^2=T$, $w_1+w_2=1+T$ and $w_1w_2=T+|b_1|^2|b_2|^2\ge T$. From $(w_1+w_2)(p^2w_1+r^2w_2)-w_1w_2=(pw_1-rw_2)^2$ the bound follows. If $b_1=b_2=0$ it is $4(p^2+r^2)\ge2$. For the example let $u=(1,1,0)/\sqrt2$, let the $c$ quark be $(1,-1,0)/\sqrt2$, $D=UV$, and $(e^c_1,e^c_2)$ orthogonal to $(d_1,d_2)$.\end{proof}
+With $|V_{ub}|=0.0038$ and $|V_{cb}|=0.042$ the bound is $1.998$. With the phase space and the matrix elements of the four modes, the rate into $e^+\pi^0$, $\mu^+\pi^0$, $e^+K^0$, $\mu^+K^0$ together from the leading term is at least $0.349$ of the rate into $e^+\pi^0$ in the aligned case (numerical minimum, \prog{p4\_loopholes.py}); under the assumptions of Theorem \ref{t:A} with $N=3$ the corresponding number is $0.149$.
+
+\subsection{No relation, no bound}
+\begin{prop}\label{p:zero} For every unitary $V$ and all masses there are mass matrices with these masses and this mixing such that:
+\begin{enumerate}\itemsep0pt
+\item[(a)] $M_u$ is diagonal and $A_0(\ell,q)=0$ for $\ell=e,\mu$ and all $q$;
+\item[(b)] $M_d$ is diagonal, $A_0(\ell,q)=0$ for $q=d,s$ and all $\ell$, and for every $K$ the full amplitude is $A(\ell,q)=\bar V_{ub}\sum_bK_{3b}\,\bar e^c_{\ell,b}q_b$.
+\end{enumerate}\end{prop}
+\begin{proof} (a) Let $u^c=u$ lie in the first $\ten$, let $D=V$, and let $\tau^c$ lie in the first $\ten$. Then $e^c$ and $\mu^c$ have no part there. (b) Let $d,s,b$ lie in the first, second and third $\ten$, $U=V^\dagger$, and let $u^c$ lie in the third. Then $\bar u^c_aq_a=0$ for $q=d,s$, and $\bar u^c_au_a=\delta_{a3}\bar V_{ub}$.\end{proof}
+In (a) the only open channel is $\tau^+$, and $m_\tau>m_p$. Case (a) violates $M_e=M_d^T$ and (b) violates $M_u=M_u^T$. So without mass relations a lower bound on $C$ gives no upper bound on the lifetime.
+
+\begin{prop}\label{p:max} For every flavour structure $|A_0(e,d)|\le1+|V_{ud}|$.\end{prop}
+\begin{proof} $\sum_a|u^c_ae^c_a|\le1$, so $|A_0|\le2\max_a|u_ad_a|$. Fix $a$ and put $p=|u_a|$, $q=|d_a|$. Then $|V_{ud}|\ge pq-\sqrt{1-p^2}\sqrt{1-q^2}\ge pq-(1-pq)$.\end{proof}
+
+\subsection{Comparison with four dimensions}
+In four-dimensional $SU(5)$ all $K_{ab}$ are $1$, and the currents of the $\fivb$ contribute with the same strength. Let $r=1.05$ be the ratio of the short-distance factors of the two operators.
+\begin{prop}\label{p:ratio} In four-dimensional $SU(5)$ with $M_u=M_u^T$, for every mixing of leptons and down quarks,
+\[ \frac{\Gam(p\to\bar\nu\pi^+)}{\Gam(p\to e^+\pi^0)+\Gam(p\to\mu^+\pi^0)}\ \ge\ \frac{2|V_{ud}|^2}{r^2(1+3|V_{ud}|^2)+1}\ >\ 0.361 ,\]
+with equal phase space and isospin for the matrix elements.\end{prop}
+\begin{proof} For $K=1$, $A(\ell,d)=\bar c\bigl(\langle e^c_\ell,d\rangle+V_{ud}\langle e^c_\ell,u\rangle\bigr)$. The sum of the squares over all three $\ell$ is $|d+V_{ud}u|^2=1+3|V_{ud}|^2$. The amplitudes with $d^c$ and $\ell$ have the sum of squares at most $1$. The neutrinos form a complete set, so the numerator is $2|V_{ud}|^2$.\end{proof}
+In the models studied here only the currents of one $\ten$ are enhanced, and the decays into $\bar\nu\pi^+$ need exchange between different points. On the round $S^3/\Z_n$ with independent uniform random positions and $C=1$ the median of $\Gam(\bar\nu\pi^+)/\Gam(e^+\pi^0)$ is between $0.001$ and $0.009$ for $n=2,4,12$ (\prog{ratios.py}). For random positions on the circle $S_1$ of Section \ref{s:split} and $n=12$ the median is $0.149$, and the central $68\,\%$ of the values lie between $0.095$ and $0.625$; in four dimensions the ratio is $0.36$. The present limits are $3.5\cdot10^{32}$ years for $\bar\nu\pi^+$ \cite{SKnu} and $3.6\cdot10^{33}$ years for $\mu^+K^0$ \cite{SKmuK}.
+
+\section{Split families}\label{s:split}
+\subsection{The symmetry}
+In \cite{DT} $Q=S^3/\Z_n$, $S^3=\{|z_1|^2+|z_2|^2=1\}$, $\Z_n$ acts by $(\om z_1,\om z_2)$ with $\om=e^{2\pi i/n}$, and the symmetry is $(z_1,z_2)\mapsto(z_1,\om z_2)$. It fixes the circle $S_1=\{z_2=0\}$ pointwise. On the circle $S_2=\{z_1=0\}$ it acts as an element of $\Z_n$, so there it acts on the fields by the Wilson line $W=\operatorname{diag}(e^{2i\rho},e^{2i\rho},e^{2i\rho},e^{-3i\rho},e^{-3i\rho})$, $\rho=2\pi r/n$. We write charges as elements of $\Z_n$. On $S_2$ the Wilson line adds $4r,-r,-6r$ to the charges of $u^c,Q,e^c$. The heavy gauge bosons have the phase $e^{5i\rho}$; let $\Delta=5r$ and let $m$ be the order of $\Delta$ in $\Z_n$.
+
+\begin{prop}\label{p:circle} Let $\Delta\ne0$. If the symmetry allows both a mass of the down quark and a mass of the charged lepton from one coupling $\ten\cdot\fivb\cdot\fivb_H$, then $\ten$ and $\fivb$ lie on the same circle.\end{prop}
+\begin{proof} The phases of the two mass terms differ by $([\ten\in S_2]-[\fivb\in S_2])\Delta$; the contribution of the Higgs field is the same in both.\end{proof}
+
+\subsection{The number of heavy pairs}
+\begin{thm}\label{t:split} (a) Put $m$ multiplets $\ten$ on $S_2$ with the charges $s+j\Delta$, $j\in\Z_m$, and $m-1$ multiplets $\tenb$ on $S_1$ with the charges $-(s-r+j\Delta)$, $j\ne0$. Let all mass terms that the symmetry allows be present. Then exactly one $u^c$, one $Q$ and one $e^c$ stay massless. They lie in the $\ten$'s with the numbers $-1$, $0$, $1$, and all have the charge $s-r$. If $m\ge3$ these are three different $\ten$'s.
+
+(b) Let $k+1$ multiplets $\ten$ and $k$ multiplets $\tenb$ be placed on $S_1$ and $S_2$ with any charges, so that the symmetry allows masses for all parts except one $u^c$, one $Q$ and one $e^c$. If $k<m-1$, there is one $\ten$ such that for almost all allowed mass matrices each of the three light fields has a part in it, and for some allowed mass matrices all three lie in it entirely.\end{thm}
+\begin{proof} (a) The parts $u^c,Q,e^c$ of the $\ten$ with the number $i$ have the charges $(s-r)+(i+1)\Delta$, $(s-r)+i\Delta$, $(s-r)+(i-1)\Delta$. Such a part can pair with the $\tenb$ of number $j$ if and only if $j=i+1$, $i$, $i-1$ in $\Z_m$. So the mass matrix of each part has exactly one entry in each column $j\ne0$, in different rows, and the row without an entry is $i=-1,0,1$.
+
+(b) Let $a(q)$ be the number of $\ten$'s on $S_1$ with the charge $q$ minus the number of $\tenb$'s there that can pair with this charge, $b(q)$ the same on $S_2$, and $b'(q)=b(q+r)$. Take a part with the charge $x$ under $W$. Mass terms connect only equal phases and the columns of the mass matrix are independent, so $a(q)+b(q-x)\ge0$ for every $q$. The sum over $q$ is $1$, so $a(q)+b(q-x)=\delta(q,q_x)$ for one $q_x$. For $Q,u^c,e^c$:
+\begin{equation}\label{counts} a(q)+b'(q)=\delta(q,q_Q),\quad a(q)+b'(q-\Delta)=\delta(q,q_u),\quad a(q)+b'(q+\Delta)=\delta(q,q_e) .\end{equation}
+Subtract the first equation from the second. Subtract the first from the third and replace $q$ by $q-\Delta$ in the difference. Add the two results: $\delta(q,q_u)+\delta(q,q_e+\Delta)=\delta(q,q_Q)+\delta(q,q_Q+\Delta)$. So $q_u=q_Q$ or $q_u=q_Q+\Delta$.
+
+If $q_u=q_Q$, then $b'$ has the period $\Delta$ and $a=\delta(\cdot,q_Q)-b'$. Suppose $b'(q)\ne0$. The orbit of $q$ has $m$ elements. If $b'(q)<0$ there are at least $m$ multiplets $\tenb$ on $S_2$. If $b'(q)>0$, then $a\le-1$ on at least $m-1$ elements, and there are at least $m-1$ multiplets $\tenb$ on $S_1$. Both contradict $k<m-1$. So $b'=0$ and $a=\delta(\cdot,q_Q)$. If $q_u=q_Q+\Delta$, then $a$ has the period $\Delta$, and the same argument gives $a=0$, $b'=\delta(\cdot,q_Q)$.
+
+So on each circle the $\ten$'s and $\tenb$'s match charge by charge, with one $\ten$ left over; call it $i_0$. Equal circle and equal charge allow the mass terms of all three parts, and with only these terms all light fields lie in $i_0$. Let $p$ be the product over the three parts of the minors of the mass matrices without the row $i_0$. This is a polynomial in the allowed couplings, and it is not identically zero, by the last example. Where $p\ne0$, a light field without a part in $i_0$ would be in the left kernel of an invertible matrix.\end{proof}
+
+\begin{prop}\label{p:split0} (a) If no $\ten$ that contains a part of $u^c$ contains a part of $u$ or $q$, then $A(\ell,q)=0$ for every $K$.
+(b) Take the $m\ge2$ multiplets of Theorem \ref{t:split} (a) for one family and one $\ten$ for each of the other two, and let the symmetry allow no mass terms of the last two with the $\tenb$'s; this is so if they lie on $S_1$ with the charge $s-r$. If the light $u^c$ has no part in the last two, then $A(\ell,q)=0$ for every $K$, every $\ell$ and every mixing of the quark doublets.
+(c) If some $\ten$ contains parts of $u^c$, $u$ and $q$, then $A_0\ne0$ for $e^c$ in this $\ten$.\end{prop}
+\begin{proof} (a) Each term of \eqref{amp} contains $\bar u^c_au_a$ or $\bar u^c_aq_a$. (b) The last two do not change the mass matrices of Theorem \ref{t:split} (a). So the light $u^c$ lies in the $\ten$ with the number $-1$, and the light doublets lie in the $\ten$ with the number $0$ and in the last two. (c) $A_0$ is then a single non-zero term.\end{proof}
+So gauge bosons do not mediate the decay, for every metric on $Q$ and every value of $C$. The condition in (b) means that $M_u$ does not mix the light $u^c$ with those of the other families. For $n=4$ and odd $r$ one has $m=4$ and needs three heavy pairs; for $n=6$, $r=2$ one needs two. In (b) of Theorem \ref{t:split} the masses for $e^c$ are needed: two $\ten$'s and one $\tenb$ can separate $u^c$ from $Q$ if $e^c$ may keep two massless parts. ``Almost all'' is needed as well: take two $\ten$'s and one $\tenb$ on one circle with equal charges, and let the $\tenb$ couple to the $u^c$ of the second $\ten$ and to the $Q$ of the first only. Then the light $u^c$ and $Q$ lie in different $\ten$'s.
+
+\section{The Green function}\label{s:green}
+\subsection{A selection rule}
+\begin{prop}\label{p:sel} Let $F(P,P')$ be a function on pairs of different points of $Q=S^3/\Z_n$ with values in the flat line bundle of holonomy $\chi\ne1$ that is invariant under the symmetry $(z_1,z_2)\mapsto(z_1,\om z_2)$. Then $F(P,P')=0$ for $P\in S_1$ and $P'\in S_2$.\end{prop}
+\begin{proof} Lift $F$ to $S^3$. The map $(1,\om)$ fixes $(z_1,0)$, and on $(0,z_2)$ it equals the deck transformation $(\om,\om)$. So $F(P,P')=\bar\chi F(P,P')$.\end{proof}
+This holds for every metric with the symmetry of the model.
+
+\subsection{Zeros for every metric}
+\begin{thm}\label{t:zero} Let $Q$ be a connected manifold of dimension at least $3$ with $\Hom(\pi_1(Q),\R)=0$, and $\mathcal L$ a flat unitary line bundle on $Q$ with non-trivial holonomy. Every section of $\mathcal L$ that is continuous on $Q\setminus\{P\}$ has a zero there. In particular $F(P,\cdot)$ has a zero, for every metric.\end{thm}
+\begin{proof} Let $M$ be the universal covering, $\Gam=\pi_1(Q)$, $\chi$ the holonomy, and suppose that the section $F(\gam x)=\chi(\gam)F(x)$ has no zero outside $\Gam p$. Put $g=F/|F|$. In a small ball $B$ around $p$ the set $B\setminus\{p\}$ is simply connected, so $g=e^{i\theta}$ there. Multiply $\theta$ by a cut-off function that is $0$ near $p$ and $1$ near $\partial B$, and do the same at the translates. The new $g:M\to U(1)$ is continuous everywhere and $g(\gam x)=\chi(\gam)g(x)$. Since $M$ is simply connected, $g=e^{i\theta}$ on $M$. The continuous function $\theta(\gam x)-\theta(x)-\arg\chi(\gam)$ has values in $2\pi\Z$, so $c(\gam)=\theta(\gam x)-\theta(x)$ does not depend on $x$. It is a homomorphism $\Gam\to\R$ with $\chi=e^{ic}$. By assumption $c=0$, so $\chi=1$, a contradiction.\end{proof}
+The condition on $\pi_1$ is needed: on $S^1\times S^2$ every flat line bundle has a section without zeros. For a closed $Q$ it says $b_1(Q)=0$. So the decays that need exchange between a $\ten$ and a $\fivb$ at different points, $p\to\bar\nu\pi^+$ and $p\to\pi^0e^+_R$, have no lower bound that holds for all positions.
+
+\subsection{The finite part}
+\begin{thm}\label{t:dir} Let $Q$ be a closed Riemannian three-manifold, $\mathcal L$ a flat unitary line bundle on $Q$ with non-trivial holonomy of finite order, and $H=\lim_{P'\to P}\bigl(F(P,P')-\frac1{4\pi d(P,P')}\bigr)$. If the ball of radius $r$ around $P$ is embedded and flat, then $H$ is real and $H\ge-\dfrac1{4\pi r}$. So
+\[ g_7^2\Bigl(\frac{C\Me}{4\pi}+H\Bigr)\ \ge\ \Bigl(1-\frac1{C\Me r}\Bigr)\frac{C\Me g_7^2}{4\pi} .\]\end{thm}
+\begin{proof} Let $\varrho$ be the distance from $P$, $c=\frac1{4\pi r}$, and $W=\bigl(\frac1{4\pi\varrho}-c\bigr)_+$ on the ball, $0$ outside, as a section with respect to the flat trivialisation in which $F=\frac1{4\pi\varrho}+H+o(1)$. Let $\eta$ be a cut-off function that vanishes for $\varrho<\eps$ and is $1$ for $\varrho>2\eps$, and $J=\frac1{4\pi}\int_0^\infty\eta\varrho^{-2}d\varrho$. Green's formula on the region where $\eta\ne0$ gives, for $\eps\to0$,
+\[ \int\eta|\nabla F|^2=J+\re H+o(1),\qquad\int\eta|\nabla W|^2=J-c,\qquad\re\int\eta\,\nabla\bar F\cdot\nabla W=J-c+o(1) .\]
+The sum is $0\le\int\eta|\nabla F-\nabla W|^2=\re H+c+o(1)$. Further $0=\int\eta(\bar F\Delta F-F\Delta\bar F)$, and the boundary terms of this identity are $\operatorname{Im}H+o(1)$.\end{proof}
+If $\Hom(\pi_1(Q),\R)=0$, the order is always finite. Flatness cannot be replaced by small curvature: there are metrics whose curvature in the ball of radius $r=1$ is $-1/100$ and for which $H<-\frac1{4\pi r}$. On a ball of radius $r$ and curvature $-k^2$ the Green function with the value $0$ on the boundary has the finite part $-\frac k{4\pi}\coth(kr)<-\frac1{4\pi r}$. If the metric outside the ball is multiplied by a constant that tends to infinity, $H$ tends to this value, because $\mathcal L$ has no parallel section.
+
+On the round $S^3/\Z_n$ of radius $1$ one has explicit functions:
+\begin{prop}\label{p:round} The function $G(x)=\dfrac{(\pi-x)\cot x}{4\pi^2}$ of the distance $x$ on $S^3$ satisfies $G''+2\cot x\,G'=\frac1{2\pi^2}$ and $G(x)-\frac1{4\pi x}\to-\frac1{4\pi^2}$ for $x\to0$. For $n=2$ and holonomy $-1$ the sum over the images is $\dfrac{\cot x}{4\pi}$. The finite part $H$ is $0$ for $n=2$ and holonomy $-1$, and for $n=4$ and holonomy $i$.\end{prop}
+\begin{proof} With $f=(\pi-x)\cot x$: $f'=-\cot x-(\pi-x)/\sin^2x$ and $f''+2\cot x\,f'=2/\sin^2x-2\cot^2x=2$. $G(x)-G(\pi-x)=\cot x/4\pi$. For $n=4$ the images at the distance $\pi/2$ contribute $0$, and the antipode contributes $i^2\cdot(-\frac1{4\pi^2})$, which cancels the constant at $x=0$.\end{proof}
+
+\section{Other gauge groups}\label{s:groups}
+\begin{prop}\label{p:groups} Consider the exchange of gauge bosons between two currents of matter multiplets, with a propagator that conserves colour, and for $SU(5)$ also the weak isospin and hypercharge.
+\begin{enumerate}\itemsep0pt
+\item[(a)] In $SU(5)$ every operator with $\Delta B\ne0$ is a product of a current that connects $u^c$ with $Q$ and a current that connects $Q$ with $e^c$ or $d^c$ with $L$. Two currents of $\fivb$'s conserve $B$.
+\item[(b)] In flipped $SU(5)$, where $\ten=(Q,d^c,\nu^c)$, every operator with $\Delta B\ne0$ from two currents of $\ten$'s contains $\nu^c$.
+\item[(c)] In $SU(4)\times SU(2)\times SU(2)$ and in $SU(3)^3$ every operator conserves $B$.
+\end{enumerate}\end{prop}
+\begin{proof} (a) A generator $E_{ij}$ of $SU(5)$ changes $B$ only if one index is a colour and the other a weak index. If $i$ is the colour, $E_{ij}$ maps parts of the $\ten$ with one colour index to parts with two ($\Delta B=-\frac23$), parts with none to parts with one ($+\frac13$), and in the $\fivb$ the colour part to the weak part ($+\frac13$); the propagator joins $E_{ij}$ with $E_{ji}$. So the total is not zero only if one current is of the first kind and the other of the second or third. (b) is (a) with the other names for the parts. (c) $E_{ij}$ of $SU(4)$ changes $3B$ by $-1,0$ or $1$, on $\rep4$ and on $\bar{\rep4}$ alike, and the other bosons do not change it. Conservation of colour makes the sum for the two currents divisible by $3$; its absolute value is at most $2$. In $SU(3)^3$ the number $B$ is constant on each of the three multiplets, and the bosons do not connect different multiplets.\end{proof}
+So in flipped $SU(5)$ with a heavy $\nu^c$ the enhanced term gives no proton decay, and in the two groups of (c) gauge bosons do not mediate the decay at all.
+
+\section{The constant $C$ for the $\ten$}\label{s:C}
+\subsection{Two couplings}
+Let $\lam$ be the field of the $\ten$ at a conical point, an antisymmetric $5\times5$ matrix with the kinetic term $K=\frac12\tr\lam^\dagger\lam+\dots$. The coupling of two fields and two conjugate fields at zero momentum is $c_1T_1+c_2T_2$ with
+\[ T_1=\tr(\tilde1\,2\,\tilde3\,4)+\tr(\tilde1\,4\,\tilde3\,2),\qquad T_2=\tr(\tilde1\,2)\tr(\tilde3\,4)+\tr(\tilde1\,4)\tr(\tilde3\,2),\]
+where $1,\dots,4$ are the antisymmetric matrices of the four fields and the tilde is the hermitian conjugate. In terms of $K$
+\begin{equation}\label{K4} K=\tfrac12\tr\lam^\dagger\lam-c_1\tr(\lam^\dagger\lam)^2-c_2(\tr\lam^\dagger\lam)^2+\dots,\qquad c_1=\frac{4\pi^3C}{\Me^2} .\end{equation}
+$T_2$ vanishes unless the fields are equal in pairs, so it conserves baryon number. $T_1$ contains $\bar u^c\,Q\,\bar e^c\,Q$. So $C$ is a measure of $c_1$ alone.
+
+\begin{prop}[channels]\label{p:chan} Let the states be normalised to $\tr\lam^\dagger\lam=1$. In the channel $\ten\otimes\tenb=\rep1+\rep{24}+\rep{75}$ the coupling $c_1T_1+c_2T_2$ has the values $4c_1+11c_2$, $\frac32c_1+c_2$, $c_2$. So $c_1=\frac23(f_{24}-f_{75})$. In the channel $\ten\otimes\ten=\fivb+\rep{45}+\rep{50}$ the projector on the $\fivb$ is $-\frac13T_1+\frac16T_2$, the one on the $\rep{50}$ is $\frac13T_1+\frac13T_2$, and the $\rep{45}$ is the antisymmetric part. The values of the three projectors in the channels $(\rep1,\rep{24},\rep{75})$ are
+\[ \fivb:\ \bigl(\tfrac12,-\tfrac13,\tfrac16\bigr),\qquad\rep{45}:\ \bigl(-\tfrac92,\tfrac12,\tfrac12\bigr),\qquad\rep{50}:\ \bigl(5,\tfrac56,\tfrac13\bigr) .\]\end{prop}
+\begin{proof} $\ten\otimes\tenb$ is the space of operators $Z$ on the $\ten$. Let $c(Z)$ be the partial trace to $5\times5$ matrices, and $\rho(g)$ the action of a $5\times5$ matrix $g$ on the $\ten$. Then $c(\rho(g))=\frac32g+\frac12\tr g$. So $\rep{75}=\ker c$, and $\rep1+\rep{24}$ is the image of $\rho$. $T_1$ acts as $Z\mapsto\rho(c(Z))$ and $T_2$ as $Z\mapsto Z+\tr Z$. This gives the first values. The map $\ten\otimes\ten\to\fivb$ given by $\frac12\eps_{ijklm}$, followed by its adjoint, is $-2T_1+T_2$, by the formula for $\sum_m\eps_{ijklm}\eps_{i'j'k'l'm}$ as a determinant. It is $6$ times a projector. The projector on the symmetric part is $\frac12T_2$; subtract the one on the $\fivb$. The antisymmetric part acts as $Z\mapsto\frac12(Z-\tr Z)$. The values follow from those of $T_1$ and $T_2$.\end{proof}
+
+\begin{prop}[sum rule]\label{p:sum} Suppose that $f_{24}-f_{75}$ obeys a dispersion relation in $s$ at $t=0$ without subtractions. Let $\rho_R$, $\rho'_R\ge0$ be the absorptive parts in the two channels. Then
+\begin{equation}\label{sum} c_1=\frac1\pi\int_0^\infty\frac{ds}s\Bigl[\tfrac23(\rho_{24}-\rho_{75})+\tfrac13(\rho'_{\bar5}-\rho'_{50})\Bigr] .\end{equation}
+This is the unique combination of the three channels for $c_1$ in which a part of the amplitude that is the same in all three drops out. No combination $\alpha c_1+\beta c_2\ne0$ has only coefficients $\ge0$.\end{prop}
+\begin{proof} $f_R=\frac1\pi\int\frac{ds}s\bigl(\rho_R-\sum_{R'}X_{R'R}\,\rho'_{R'}\bigr)$ with the matrix $X$ of Proposition \ref{p:chan}; its columns $\rep{24}$ and $\rep{75}$ differ by $-\frac12,0,\frac12$. Uniqueness: $4w_1+\frac32w_{24}=1$, $11w_1+w_{24}+w_{75}=0$ and $w_1+w_{24}+w_{75}=0$ have one solution. With coefficients $w_R\ge0$ in the first three channels the coefficient of $\rho'_{50}$ is $-(5w_1+\frac56w_{24}+\frac13w_{75})$, which is negative unless all $w_R=0$.\end{proof}
+Graviton exchange is the same in all three channels. In the leading eikonal approximation, with the graviton summed to all orders, we find $f_{24}-f_{75}\propto s^{-1/7}$ at $t=0$, so the relation converges (\prog{eikonal.py}; calculated on flat $Q$). At fixed order it does not converge: exchange of a vector in the $\rep{24}$ with its crossed diagram gives $c_1=\frac43$ in units where \eqref{sum} gives $\frac23$.
+
+\subsection{States that lower $C$}
+By \eqref{sum} states in the $\rep{75}$ and the $\rep{50}$ lower $c_1$.
+\begin{prop}\label{p:wt} Let $\beta_1,\dots,\beta_4$ be vectors of a Euclidean space with the Gram matrix of $A_4$, and $\alpha$ a vector with $|\alpha|^2=2$ and all $\langle\alpha,\beta_i\rangle$ integers. The weight of $SU(5)$ with the Dynkin labels $\langle\alpha,\beta_i\rangle$ has length$^2$ at most $2$. So it belongs to $\rep1$, $\fiv$, $\ten$, $\tenb$, $\fivb$ or $\rep{24}$. The $\rep{75}$ has a weight of length$^2$ $4$ and the $\rep{50}$ one of length$^2$ $\frac{24}5$.\end{prop}
+\begin{proof} Let $l$ be the vector of labels and $A$ the Cartan matrix. The orthogonal projection of $\alpha$ to the span of the $\beta_i$ has length$^2$ $l^TA^{-1}l$. For a dominant weight all entries of $l$ and $A^{-1}$ are $\ge0$, so $\frac45l_i^2\le2$, and $16$ cases remain. $|01\rangle\langle34|$ is in the kernel of $c$, and $(e_0\wedge e_1)^2$ has no part in the $\fivb$.\end{proof}
+In an unfolding of an ADE singularity in which the roots of $SU(5)$ are roots of the larger group, the supersymmetric particles are membranes on spheres, that is, roots. So there are no supersymmetric particles in the $\rep{75}$ or the $\rep{50}$. Supersymmetry does not exclude other states:
+
+\begin{prop}\label{p:fifty} Add chiral multiplets $\Phi$ in the $\rep{50}$ and $\bar\Phi$ in its dual with canonical kinetic terms and the superpotential $\lam_0\Phi(\Psi\Psi)_{50}+m\Phi\bar\Phi$, where $\Psi$ are the components of $\lam$ in a basis with $\tr\lam^\dagger\lam=\sum|\Psi_p|^2$. For each $\Psi$ it has one critical point in $(\Phi,\bar\Phi)$: $\Phi=0$, $\bar\Phi=-\frac{\lam_0}m(\Psi\Psi)_{50}$. Inserting it lowers both $c_1$ and $c_2$ by $\frac23|\lam_0/m|^2$. The pair does not contribute to the anomaly. A pair in the $\fivb$ raises $c_1$ by $\frac23|\lam_0/m|^2$.\end{prop}
+\begin{proof} The superpotential is affine in $\Phi$ and in $\bar\Phi$, which gives the critical point. The kinetic term adds $|\lam_0/m|^2|(\Psi\Psi)_{50}|^2$ to $K$. The projector is symmetric and idempotent, so $|(\Psi\Psi)_{50}|^2$ is its quartic form $\frac13(T_1+T_2)$, and \eqref{K4} contains $-\frac12(c_1T_1+c_2T_2)$. Further $\tr T^3+\tr(-T^T)^3=0$.\end{proof}
+So supersymmetry, locality and anomalies do not fix the sign of $c_1$. With the sum rule, the eikonal form above $3\Me$, the exchange of one gauge boson below $0.3\Me$, flat $Q$, form factor $1$, and $|S_J|\le1$ for the states in between, we estimate $-0.33\le C\le0.79$ (\prog{inequality.py}). The estimate depends on the lower end of the window: with $0.25\Me$ in the place of $0.3\Me$ it is $-0.55\le C\le0.99$, with $0.37\Me$ it is $-0.14\le C\le0.65$.
+
+\subsection{The region of large fields gives no bound}\label{ss:far}
+For the cone on $\CP^3$ the next section gets a lower bound on $C$ from the metric at large field values and the assumption
+\begin{equation}\label{i} \text{(i)}\qquad\kap\text{ is largest at zero field,}\end{equation}
+where $\kap$ is the coupling of four fields at a given field value, defined in \eqref{kappa}. This does not work for the $\ten$. Two field directions are needed: for $\lam$ with the $2\times2$ blocks $v_1$, $v_2$ and $X_i=|v_i|^2$, \eqref{K4} is $K=X_1+X_2-G_2(X_1^2+X_2^2)-G_mX_1X_2+\dots$; along $X_1=X_2=\frac12X$ it is $X-G_4X^2+\dots$.
+\begin{prop}\label{p:G} $G_2=2c_1+4c_2$, $G_4=c_1+4c_2$, $G_m=8c_2$. So $c_1=G_2-G_4=\frac12G_2-\frac14G_m$.\end{prop}
+\begin{proof} $\lam^\dagger\lam=\operatorname{diag}(X_1,X_1,X_2,X_2,0)$.\end{proof}
+Assumption (i) gives lower bounds on $G_2$ and $G_4$, and $c_1$ is their difference.
+\begin{thm}\label{t:far} Let $K_0$ be a $U(5)$-invariant K\"ahler potential of class $C^9$ on $\C^{10}$ with positive metric and the coefficients $c_1,c_2$ in \eqref{K4}, and let \textup{(i)} hold along every ray. For all $a,\delta>0$ there is a potential $K$ with the same properties, equal to $K_0$ for $|\lam|\ge\delta$, with the coefficients $c_1-a$, $c_2+\frac a2$.\end{thm}
+\begin{proof} Let $X=\frac12\tr\lam^\dagger\lam$ and $Y=\frac12\tr(\lam^\dagger\lam)^2$. On a ray $Y=sX^2$ with $\frac12\le s\le1$. Put
+\[ K=K_0-2a(X^2-Y)\Bigl(1-\frac X{\eps^2}\Bigr)_+^{10} .\]
+$x\mapsto x_+^{10}$ is of class $C^9$, so $K\in C^9$. $K$ is invariant, $K=K_0$ for $X\ge\eps^2$, and the leading change $-2a(X^2-Y)$ gives the new coefficients. The change is $\eps^4h(\lam/\eps)$ with $h$ of compact support, so the second derivatives change by $O(\eps^2)$ and the metric stays positive for small $\eps$.
+
+\emph{(i).} Along a ray $\kap(0)=2G$ grows by $4a(1-s)$. For $X\ge\eps^2$ the function $\kap$ does not change. Let $X=\eps^2t$, $0\le t\le1$. The change of $K$ is $-2a(1-s)\eps^4t^2(1-t)^{10}$, and $\frac{d^2}{dt^2}\bigl(t^2(1-t)^{10}\bigr)=2\psi$ with $\psi=(1-22t+66t^2)(1-t)^8$. To first order in the change of $K$, and with $K_0$ replaced by $X$, $\kap$ changes by $2a(1-s)(t^2\psi)''$. The remaining terms are at most $c\,a(1-s)\,\eps^2t$ with a constant $c$ that depends on $K_0$ and $a$, because $\varphi_{XX}=4K_{XX}+5XK_{XXX}+X^2K_{XXXX}$ and the first four derivatives of $K_0$ with respect to $X$ are bounded near $0$, uniformly in the ray: on a ray $K_0$ is an even function of $\sqrt X$ of class $C^9$, so it is of class $C^4$ in $X$. Now $2-(t^2\psi)''=t\,q(t)$ with a polynomial $q\ge1$ on $[0,1]$. So for $c\,\eps^2\le2$ the change of $\kap$ is at most $2a(1-s)(2-t+t)=4a(1-s)$.\end{proof}
+An example for $K_0$ is $\ln(1+X)$.
+
+\section{$C$ in type IIA string theory}\label{s:string}
+A stack of D6-branes that meets its image under an orientifold at three angles is the limit of small string coupling of these models. Klebanov and Witten \cite{KW} computed the amplitude of four fields of the $\ten$. At zero momentum, with the angles $\pi(1-\theta_i)$, $\theta_i\in(0,1)$, $\sum\theta_i=2$, and $F_\theta(x)={}_2F_1(\theta,1-\theta;1;x)$, it gives $C=I(\theta)\,g_s^{1/3}/4\pi^2$ with
+\begin{equation}\label{I} I(\theta)=\int_0^1\frac{dx}{x(1-x)}\prod_{i=1}^3\Bigl(\frac{\sin\pi\theta_i}{F_{\theta_i}(x)F_{\theta_i}(1-x)}\Bigr)^{1/2} .\end{equation}
+
+\begin{thm}\label{t:levels} There are functions $w_n\ge0$ on $\R^3$ with
+\[ I(\theta)=\int_{\R^3}\sum_{n\ge0}\frac{w_n(q)}{q^2+n}\,d^3q,\qquad w_0(q)=\prod_i\delta(\theta_i)^{-q_i^2},\quad\ln\delta(\theta)=2\psi(1)-\psi(\theta)-\psi(1-\theta) .\]
+Consequently
+\[ I(\theta)\ \ge\ \int_S\frac{w_0}{q^2}\,d^3q\ \text{ for measurable }S\subset\R^3,\qquad I(\theta)\ \ge\ 2\int_{\R^3}2^{-q^2}\frac{w_0}{q^2}\,d^3q .\]
+For $\theta_i=\frac23$ one has $\delta=27$ and $I\ge4\pi^{3/2}/\sqrt{\ln54}>11.15$, that is, $C>0.2824\,g_s^{1/3}$.\end{thm}
+\begin{proof} \emph{1. Coefficients.} Let $R(a,b,c)=F(a,b+1;c+1)/F(a,b;c)$. The relation $F(a,b;c)=F(a,b+1;c+1)-exF(a+1,b+1;c+2)$, $e=\frac{a(c-b)}{c(c+1)}$, gives $R(a,b,c)=1+ex\,R(b+1,a,c+1)R(a,b,c)$. The region $0\le a\le c+1$, $0\le b\le c$, $c>0$ is mapped to itself and $e\ge0$ there, so by induction all coefficients of $R$ are $\ge0$. Now $\theta F_\theta-(1-x)F'_\theta=\theta^2F(\theta+1,1-\theta;2;x)$, so the coefficients of $F'_\theta/F_\theta$ are at most $\theta$, and by symmetry at most $\min(\theta,1-\theta)$. Let $Y=\frac1{(1-x)\prod F_{\theta_i}}$. Then $xY'=Y\sum_{n\ge1}(1-\sum_ib^{(i)}_n)x^n$ with $b_n^{(i)}\le\min(\theta_i,1-\theta_i)$. Since $\sum(1-\theta_i)=1$, $Y$ has coefficients $\ge0$. The same holds for $\frac1{(1-x)F_\theta^2}$, because $2\min(\theta,1-\theta)\le1$.
+
+\emph{2. Logarithm.} Let $\tau_\theta=\frac\pi{\sin\pi\theta}\frac{F_\theta(1-x)}{F_\theta(x)}$ and $A_\theta=\sum_{n\ge1}\frac{x^n}n[x^n]\frac1{(1-x)F_\theta^2}$. The Wronskian of the two solutions of the hypergeometric equation gives $\tau'_\theta=-\frac1{x(1-x)F_\theta^2}$, and Euler's integral gives $\tau_\theta+\ln x\to\ln\delta(\theta)$ for $x\to0$. So $\tau_\theta=\ln\delta(\theta)-\ln x-A_\theta$, with coefficients of $A_\theta$ that are $\ge0$.
+
+\emph{3. Sum.} The integrand of \eqref{I} is $\frac1{x(1-x)\prod F_{\theta_i}(x)}\,\pi^{3/2}\prod\tau_{\theta_i}^{-1/2}$, and $\pi^{3/2}\prod\tau_i^{-1/2}=\int e^{-\sum\tau_iq_i^2}d^3q$. By 1 and 2, $Y\,e^{-\sum\tau_iq_i^2}=\sum_nw_n(q)x^{q^2+n}$ with $w_n\ge0$. Integrate over $x$.
+
+\emph{4. Bounds.} For the first drop all $n\ge1$ and the complement of $S$. The integrand of \eqref{I} is symmetric under $x\to1-x$; integrate over $[0,\frac12]$ twice and drop $n\ge1$. For $\theta_i=\frac23$: $\int e^{-aq^2}q^{-2}d^3q=2\pi^{3/2}/\sqrt a$ with $a=\ln27+\ln2$.\end{proof}
+The level $n=0$ is the exchange of the seven-dimensional gauge bosons with momentum $q$ along $Q$. The exact value is $I(\frac23,\frac23,\frac23)=11.519$, so $C=0.292\,g_s^{1/3}$. The gauge bosons in both channels without the factor $2^{-q^2}$ would give $12.27>I$, so this is not a lower bound. If all brane angles are at least $\pi/10$, $C/g_s^{1/3}$ lies between $0.19$ and $0.30$ (calculated on a grid of step $\pi/40$, \prog{positivity.py}). The factor $g_s^{1/3}$ cannot continue to strong coupling, where $C$ is a constant \cite[\S4]{KW}.
+
+\section{$C$ from the metric on field space}\label{s:field}
+\subsection{An exact average}
+Let one charged field $\Phi$ live at a conical point, with the K\"ahler potential $K(X)$, $X=|\Phi|^2$, $K_X(0)=1$ and $-K_{XX}(0)=2G$. Then $G=8\pi^3C$ in units $\Me=1$. Put
+\begin{equation}\label{kappa} \mu=XK_X,\qquad\varphi=X\frac{d\mu}{dX},\qquad\kap=-\frac12\frac{d^2\varphi}{d\mu^2} .\end{equation}
+The metric is $\varphi|d\Phi|^2/|\Phi|^2$, and $\kap$ is the coupling of four fields at the field value $X$; $\kap(0)=2G$.
+\begin{thm}\label{t:avg} Let $K$ be of class $C^4$ with positive metric on $[0,X]$, and $q=\varphi/\mu$ at $X$. Then
+\[ \frac{\mu-\varphi}{\mu^2}=\int_0^12(1-t)\,\kap(t\mu)\,dt .\]
+\begin{enumerate}\itemsep0pt
+\item[(a)] If \textup{(i)} holds, $\kap\le\kap(0)$ on $[0,X]$, then $2G\ge\dfrac{1-q}\mu$.
+\item[(b)] If \textup{(i$'$)} holds, $-K_{XX}\le-K_{XX}(0)$ on $[0,X]$, and $q\le1$, then $2G\ge\dfrac{1-q}{\mu(2-q)^2}$.
+\end{enumerate}
+\textup{(i)} together with $\kap\ge0$ implies \textup{(i$'$)}.\end{thm}
+\begin{proof} $\mu$ increases on $[0,X]$, $\varphi$ is a $C^2$ function of $\mu$ with $\varphi=0$, $d\varphi/d\mu=1$ at $0$, and $\varphi(\mu)=\mu+\int_0^\mu(\mu-s)\varphi''(s)ds$. This is the formula, and (a) follows.
+
+(b) $(1-q)\mu=-X^2K_{XX}(X)\le y:=2GX^2$, and $K_X\ge1-2GX$ gives $\mu\ge X-y$. Put $A=(1-q)\mu$, so $0\le A\le\min(y,\mu)$. If $y\le\mu$, then $2G=\frac y{X^2}\ge\frac y{(\mu+y)^2}\ge\frac A{(\mu+A)^2}$, because $y/(\mu+y)^2$ increases on $[0,\mu]$; this is the claim. If $y>\mu$, then $X>\frac1{4G}$, and since $\mu$ increases, $\mu\ge\frac1{8G}$; and $\frac{1-q}{(2-q)^2}\le\frac14$.
+
+Last statement: $-K_{XX}=K_X^2\,\frac{\mu-\varphi}{\mu^2}$, $K_X\le1$ for $\kap\ge0$, and the average is at most $2G$.\end{proof}
+In (b) the positive metric on the whole segment is needed: $K=X-\frac12X^2+\frac{13}{150}X^3$ at $X=\frac{19}{10}$ satisfies (i$'$), and the right side of (b) is $3.18$ there, while $2G=1$.
+
+\subsection{The bound for two cones}
+For large field values the cone is smoothed: a $4$-cycle of volume $vr^4$ appears, and the dual fibre has the regularised volume $-pr^3$: the volume up to the radius $R$ minus that of the cone tends to $-pr^3$ for $R\to\infty$. The string charged under the field is an M5-brane on the $4$-cycle, with tension $2\pi\mu$. We use
+\begin{equation}\label{ii} \text{(ii)}\qquad\mu=\frac{vr^4}{(2\pi)^6},\qquad\varphi=\frac43\,\frac\mu x,\qquad x=\frac{2pr^3}{(2\pi)^2},\end{equation}
+the result of eleven-dimensional supergravity for large $r$ (calculated in two ways, \prog{moduli\_metric.py}, \prog{cp3\_second\_route.py}). For the metrics of Bryant and Salamon \cite{BS}, $p=\frac{\pi^{3/2}}6\frac{\Gamma(1/4)}{\Gamma(3/4)}=2.7458\dots$, $v=\frac{2\pi^2}3$ for the cone on $\CP^3$, and $v=\frac{\pi^2}2$ for the cone on $SU(3)/U(1)^2$.
+\begin{thm}\label{t:cond} Let \textup{(ii)} hold at one field value with $x=\frac73$, and \textup{(i)} up to this value. Then
+\[ C\ \ge\ \tfrac3{14}\bigl(\tfrac37\bigr)^{4/3}2^{5/3}\pi^{1/3}\,\frac{p^{4/3}}v\ \ge\ 0.3219\,\frac{p^{4/3}}v .\]
+This is $C\ge0.188$ for the cone on $\CP^3$ and $C\ge0.250$ for the cone on $SU(3)/U(1)^2$. Among all $x$ the bound is best at $x=\frac73$. With \textup{(i$'$)} in the place of \textup{(i)} and $x=\frac{15}8$ the numbers are $0.102$ and $0.136$.\end{thm}
+\begin{proof} Insert \eqref{ii} in Theorem \ref{t:avg}: $2G\ge(1-\frac4{3x})\frac{(2\pi)^6}{vr^4}$ with $r^3=\frac{(2\pi)^2x}{2p}$, and $C=G/8\pi^3$. The function $(1-\frac4{3x})x^{-4/3}$ is largest at $x=\frac73$. For $p$: up to the radius $Rr$ the fibre has the volume $\pi r^3\int_1^R\sqrt{s^4-1}\,ds$, and $3\int_1^R\sqrt{s^4-1}\,ds=R\sqrt{R^4-1}-2\int_1^R\frac{ds}{\sqrt{s^4-1}}$, so $p=\frac{2\pi}3\int_1^\infty\frac{ds}{\sqrt{s^4-1}}=\frac\pi6B(\frac14,\frac12)$.\end{proof}
+The value $x=\frac73$ means $r=2.6/\Me$, so (ii) is used at a few Planck lengths. At $r=3/\Me$ the bound for $\CP^3$ is $0.15$, at $4/\Me$ it is $0.06$. In type IIA string theory the same bound can be compared with the exact $C$; the ratio exact/bound is between $2.54$ and $2.93$ for the $16$ triples of angles computed. With the factor $2.54$ the cone on $\CP^3$ would have $C\approx0.48$ (estimated).
+
+\subsection{Small angles: assumption (i$'$) is a theorem}
+If the Higgs field near the point has a small gradient, the seven-dimensional gauge theory describes $C$ completely, and $K(X)$ is the lowest energy of a map from $\R^3$ to the hyperbolic plane. Let $m_1,m_2>0$ and $w_0=\frac12\bigl((m_1+m_2)z^2-m_1x^2-m_2y^2\bigr)$, a harmonic function. For $w=w_0+u$ and $\xi=\xi_0+\eta$, with $u$, $\eta$ Lipschitz of compact support and $\xi_0=\sqrt{\frac{m_1+m_2}\pi}\int_0^ze^{-(m_1+m_2)s^2}ds$, let
+\begin{equation}\label{harm} K(X)=\inf_{u,\eta}\Bigl(\tfrac12\int|\nabla u|^2+\tfrac X2\int e^{2w}|\nabla\xi|^2\Bigr),\qquad k_1=\frac{\sqrt\pi}2\sqrt{\frac{m_1+m_2}{m_1m_2}} .\end{equation}
+\begin{thm}\label{t:small} $K(X)/X$ is convex on $(0,\infty)$, $K$ is continuously differentiable, $G=\lim_{X\to0}(k_1X-K(X))/X^2$ exists and is finite, and $K_X+2GX$ does not decrease. Where $K_{XX}$ exists,
+\[ -K_{XX}(X)\ \le\ \frac{2(K-XK_X)}{X^2}\ \le\ 2G ,\]
+and the middle term does not increase with $X$.\end{thm}
+\begin{proof} Write $v=(u,\eta)$, $A(v)=\frac12\int|\nabla u|^2$, $B(v)=\frac12\int e^{2w}|\nabla\xi|^2$, $E_X=A+XB$, $f(X)=K(X)/X=\inf(A/X+B)$. $B(0)=k_1$.
+
+\emph{1. Convexity.} Let $\varrho$ be the pointwise distance of two competitors for the metric $dw^2+Xe^{2w}d\xi^2$ of curvature $-1$. The midpoint of two competitors is a competitor, and $\int\nabla w_0\cdot\nabla u=0$. Since the curvature is negative, the energy of the midpoint is at most $\frac12E_X(v)+\frac12E_X(v')-\frac18\int|\nabla\varrho|^2$. Let $E_X(v_0)\le K(X)+\eps$. Repeated midpoints towards $v_0$ give for $t=2^{-j}$
+\begin{equation}\label{grow} E_X(v)\ge E_X(v_0)-\frac\eps t+\frac{1-t}2\int|\nabla\varrho|^2 .\end{equation}
+
+\emph{2. Comparison of two values of $X$.} For $h\ge0$, $B(u_0-\sqrt\eps h,\eta_0)\le B(u_0,\eta_0)$, so $\int\nabla u_0\cdot\nabla h\le\sqrt\eps\,(1+\frac12\int|\nabla h|^2)$. Take $h=\varrho-(u-u_0)\ge0$. With $n=\|\nabla u\|$, $n_0=\|\nabla u_0\|$, $P=\|\nabla\varrho\|$ in $L^2$ this gives $n\ge n_0-P-o(1)$ for $\eps\to0$. Let $X<X_0$, let $v_0$ be almost best for $X_0$ and $v$ for $X$. By \eqref{grow} for $X_0$
+\[ f(X)\ \ge\ f(X_0)+\min_P\Bigl(\frac{P^2}{2X_0}+\frac{(n_0-P)^2(X_0-X)}{2XX_0}\Bigr)-o(1)=f(X_0)+\frac{n_0^2}{2X_0^2}(X_0-X)-o(1) .\]
+Inserting $v_0$ gives $f(X)\le f(X_0)+\frac{n_0^2}2\bigl(\frac1X-\frac1{X_0}\bigr)+o(1)$ for every $X$. So $N(X_0)=\lim A(v_0)$ exists, and the left derivative of $f$ at $X_0$ is $-N(X_0)/X_0^2$. By \eqref{grow} with the roles exchanged $N$ is continuous, and then the right derivative is the same. So $f\in C^1$ and $f'=-N/X^2$.
+
+\emph{3.} The first inequality in 2 says $f(X)\ge f(X_0)+f'(X_0)(X-X_0)$ for $X<X_0$. If $f$ were not convex, $f$ minus a chord would have a positive maximum at an inner point $X_0$ of some interval. There the derivative of the difference is $0$, so at the left end the difference would be positive, but it is $0$.
+
+\emph{4. $G$ is finite.} Let $v=(u,\eta)$ be a competitor and $\varrho$ its distance from $(0,0)$. The energy $E_X$ along the geodesic from $(0,0)$ to $v$ is convex as in 1. Its derivative at $(0,0)$ is $X\int g\,a$, where $a$ is the initial velocity of $w$, $|a|\le\varrho$, and
+\[ g=e^{2w_0}|\nabla\xi_0|^2=\tfrac{m_1+m_2}\pi e^{-(m_1+m_2)z^2-m_1x^2-m_2y^2} ;\]
+the velocity of $\xi$ does not contribute, because $e^{2w_0}\nabla\xi_0$ has divergence $0$. So
+\[ E_X(v)\ \ge\ k_1X-X\int g\varrho+\tfrac12\int|\nabla\varrho|^2 .\]
+Hardy's inequality in $\R^3$ gives $\int g\varrho\le2\,\bigl\||x|g\bigr\|\,\|\nabla\varrho\|$ with norms in $L^2$. So $0\le k_1X-K(X)\le2\,\bigl\||x|g\bigr\|^2X^2$ for all $X>0$.
+
+\emph{5. End.} $f$ is convex with $f(0)=k_1$, so $(f(0)-f(X))/X$ decreases and tends to $G$ for $X\to0$. $(K-XK_X)/X^2=-f'$ decreases and tends to $G$. For $X<Y$: $K_X(Y)-K_X(X)=[f+Xf']_X^Y\ge2f'(X)(Y-X)\ge-2G(Y-X)$, and the quotient for $Y\to X$ gives the first inequality.\end{proof}
+So (i$'$) holds for all ratios of the angles. The numerical solution also satisfies (i) for the four ratios $1$, $3$, $9$ and $39$ (\prog{small\_angle.py}, \prog{unequal\_angles.py}). For larger angles (i) and (i$'$) are assumptions. They do not follow from supersymmetry: a heavy chiral field with $W=\frac12\lam_0\Phi^2Y+mYZ$ gives $\kap(0)<0$ \cite{EKT}.
+
+\section{An estimate of $C$ at the conical point}\label{s:tip}
+\subsection{Expansion in the gradient of the Higgs field}
+Let the Higgs field near the point have the gradients $\mu_H(1,q,-1-q)$ and put $z=\sqrt{\mu_H}/\Me$. For small $z$ the geometry is a fibration of smooth ADE spaces over $Q$, and $C(z)$ has an expansion. For $z\to\infty$ the cone extends to all distances that matter. For the $\ten$ and $q=1$ we find
+\begin{equation}\label{exp} C(z)=\frac{\sqrt\pi}2\,z\,\bigl(1-6.34\,z^3+\dots\bigr) .\end{equation}
+\emph{First term.} In the seven-dimensional $SO(10)$ gauge theory the two field directions of Section \ref{ss:far} belong to orthogonal roots, $K(X_1,X_2)=K(X_1)+K(X_2)$ with \eqref{harm}, so $c_2=0$ and all of the coupling is $c_1$. This agrees with \eqref{I} for small angles.
+
+\emph{Second term.} There is no term $z^4$ relative to the first. Such a term comes from an operator with four derivatives, $f(\phi)(\partial\phi)^4$, where $\phi\sim(\text{length})^2$ are the periods of the ADE space. On a large smooth ADE space eleven-dimensional supergravity holds, and its action scales like $\ell^9$ with the length $\ell$. So it gives $f\propto\phi^{-1}$, which is of relative order $z^3$ and has the form of the one-loop term below. The corrections of M-theory are smaller for large $\phi$. Relative order $z^4$ is a constant $f$; it would scale like $\ell^{11}$ and be larger than the classical term, so it is absent. For $SU(k)$ this is \cite[eqs.\ 6.1, 6.3]{CPWY}. At relative order $z^3$ one needs the one-loop correction of the seven-dimensional theory. Split $\R^{3,1}\times\R^3$; from the one-loop K\"ahler potential $K_1=-\frac1{32\pi^2}\bigl[\tr M_\Phi^2\ln M_\Phi^2-2\tr M_V^2\ln M_V^2\bigr]$ of four-dimensional theories \cite{GRU,Br} we get
+\begin{equation}\label{K1} K_1=-\frac1{32\pi^2}\int_0^\infty\frac{dt}{t^2}H(t),\qquad H(t)=\sum_{p=0}^3(-1)^p\,p\,\tr e^{-t\Delta_p} ,\end{equation}
+with the Laplacians $\Delta_p$ on $p$-forms of the complexified flat connection $\mathcal A=A+i\phi$ on $\R^3$.
+
+\begin{prop}\label{p:dual} Let $\mathcal A$ be a flat connection on a hermitian bundle over $\R^3$, not necessarily unitary, and let $-\mathcal A^\dagger$ be the connection of the dual bundle, carried to the same bundle by the metric. Then $\Delta_3(\mathcal A)=\Delta_0(-\mathcal A^\dagger)$ and $\Delta_2(\mathcal A)=\Delta_1(-\mathcal A^\dagger)$. If a constant antiunitary map $c$ satisfies $c\mathcal A_ic^{-1}=-\mathcal A_i^\dagger$, then $H(t)=\tr e^{-t\Delta_1}-3\tr e^{-t\Delta_0}$, where the traces are sums over the eigenvalues with smooth square-integrable eigenforms. Such a $c$ exists for the adjoint bundle and for the sum of a bundle and its dual.\end{prop}
+\begin{proof} $D_i=\partial_i+\mathcal A_i$ and $D_i^*=-\partial_i+\mathcal A_i^\dagger$ satisfy $D_i(-\mathcal A^\dagger)=-D_i^*(\mathcal A)$; insert this in the definitions. From $c$ one gets $D_i^*(cf)=-cD_if$ and $D_i(cf)=-cD_i^*f$, so $f\mapsto cf$ maps eigenforms of $\Delta_0$ to those of $\Delta_3$ and eigenforms of $\Delta_1$ to those of $\Delta_2$, with the same eigenvalue. So $H=-T_1+2T_1-3T_0$ with $T_p=\tr e^{-t\Delta_p}$. For the adjoint bundle $c$ is the hermitian conjugation.\end{proof}
+For a single charged field without its conjugate the formula with two traces is false: for $\mathcal A=\nabla w_0$ with \eqref{harm} one has $\Delta_1(\pm\mathcal A)=D\pm2\operatorname{diag}(-m_1,-m_2,m_1+m_2)$ with the oscillator $D=-\nabla^2+|\nabla w_0|^2$, so $\tr e^{-t\Delta_2(\mathcal A)}=\tr e^{-t\Delta_1(-\mathcal A)}\ne\tr e^{-t\Delta_1(\mathcal A)}$.
+
+The coefficient $6.34$ was calculated in two ways: from a variation formula for $H$ with fermion matrices (\prog{oneloop.py}), and by direct expansion of the two traces of Proposition \ref{p:dual} to fourth order in the field (\prog{direct.py}, \prog{tadpole.py}). The two calculations agree to three digits; both use \eqref{K1}. For one charged field the coefficient is $5.84$.
+
+At relative order $z^6$ there is a logarithm. From the two-loop amplitude of four gluons in seven dimensions we get $+95\,z^6\ln(1/z)$ for the $\ten$ and $q=1$ (\prog{logterm.py}, \prog{logs.py}). For $SU(k)$, equation (6.9) of \cite{CPWY} says that these logarithms cancel against the exchange of a graviton; from equations (6.7) and (6.8) there we find that the part with a single trace stays. The constant next to the logarithm is not known.
+
+\subsection{Limits with the same first correction}
+Let $C(z)=\mathsf Az(1-az^3+o(z^3))$ for $z\to0$ and $C^3=\mathsf F(z^3)$.
+\begin{thm}\label{t:lim} Let $\nu$ be a finite positive measure on $[0,\infty)$.
+\begin{enumerate}\itemsep0pt
+\item[(a)] If $\mathsf F(w)=\int\frac w{1+sw}d\nu(s)$, then $\liminf_{z\to\infty}C\ge\mathsf A(3a)^{-1/3}$.
+\item[(b)] If $\mathsf F'(w)=\int e^{-sw}d\nu(s)$, then $\liminf C\ge\mathsf A(6a)^{-1/3}$.
+\item[(c)] If $\mathsf F'\ge0$ is convex, then $\liminf C\ge\mathsf A(12a)^{-1/3}$.
+\end{enumerate}
+Each bound is reached. Each class contains the one before. Already in \textup{(a)} the limit can be arbitrarily large. For $\mathsf A=\frac{\sqrt\pi}2$ and $a=6.34$ the numbers are $0.332$, $0.263$ and $0.209$.\end{thm}
+\begin{proof} $\mathsf F(w)=\mathsf A^3w-3a\mathsf A^3w^2+o(w^2)$. (a) For $w\to0$ monotone convergence gives $\nu(\R)=\mathsf A^3$ and $\int s\,d\nu=3a\mathsf A^3$. Jensen's inequality for $s\mapsto\frac w{1+sw}$ gives $\mathsf F(w)\ge\mathsf A^3\frac w{1+3aw}$. (b) In the same way $\int s\,d\nu=6a\mathsf A^3$ and $\mathsf F'(w)\ge\mathsf A^3e^{-6aw}$. (c) $\mathsf F'$ lies above its tangent at $0$: $\mathsf F'(w)\ge\mathsf A^3(1-6aw)_+$. Integrate. Equality: $\nu=\mathsf A^3\delta_{3a}$, $\nu=\mathsf A^3\delta_{6a}$, $\mathsf F'=\mathsf A^3(1-6aw)_+$. Inclusions: $(1+sw)^{-2}=\int_0^\infty e^{-rw}\frac r{s^2}e^{-r/s}dr$ for $s>0$, and $w\mapsto e^{-sw}$ is convex. Large limits: $\nu=\mathsf A^3((1-\eps)\delta_s+\eps\delta_{s'})$ with mean $3a$ and $s'\to0$.\end{proof}
+None of the three properties is known for $C$.
+
+\subsection{The estimate}
+The function in (a) that reaches the bound, $C^{-3}=(\mathsf Az)^{-3}+3a\mathsf A^{-3}$, approaches its limit like $z^{-3}$. For $C$ we expect $C=C_\infty-\kap_\infty z^{-2}+\dots$, because gauge bosons with a wavelength larger than the cone see the flat part of $Q$. For the cone on $\CP^3$ no deformation of the $G_2$ metric gives a slower power, by the spectrum of the Laplacian on two-forms \cite{MS}: an eigenvalue $\nu$ belongs to a deformation $r^\lambda$ with $\lambda=\frac12(-7+\sqrt{1+4\nu})$, it changes $C$ by $z^{-2\lambda}$, and no coclosed form has $0<\lambda<1$ (\prog{spectrum.py}). The coefficient is estimated, $\kap_\infty\approx0.08$ with values from $0.025$ to $0.16$ for different interpolations of the metric (\prog{kappa.py}). It belongs to the cone on $\CP^3$; for the cone of the $\ten$ no metric is known.
+
+\emph{Estimate.} Extrapolating the calculated expansion \eqref{exp} with forms that have a finite limit and approach it like $z^{-2}$, we estimate
+\[ C\approx0.5\]
+at the conical point of the $\ten$. The forms give $0.38$ to $0.62$ (Table \ref{tab:tip}). The lowest value of the first form times $0.76$ and the highest times $1.24$ are $0.33$ and $0.77$; rounded outwards this is $0.3$ to $0.8$. This spread is neither a bound nor a confidence interval. The estimate assumes a finite limit independent of the gradient ratio $q$. It would be changed by the coefficient of $z^{-2}$ for the cone of the $\ten$, by the constant that accompanies the calculated term $+95\,z^6\ln(1/z)$, and by strongly coupled states in the $\rep{75}$ or $\rep{50}$ of $SU(5)$ near $\Me$, which lower $C$ by \eqref{sum} and can make it negative.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{l|ccccc}\hline
+$\kap_\infty$ & $0.025$ & $0.061$ & $0.08$ & $0.121$ & $0.16$\\\hline
+first form & $0.43$ & $0.51$ & $0.54$ & $0.58$ & $0.62$\\
+gap equations & $0.38$ & $0.40$--$0.43$ & $0.41$--$0.44$ & $0.41$--$0.45$ & $0.41$--$0.46$\\\hline
+\end{tabular}
+\caption{Limits $C(\infty)$ for the $\ten$, $q=1$, from two families of forms with the first correction \eqref{exp} and the given $\kap_\infty$ (\prog{extrap.py}). First form: $C^{-3}=(\mathsf Az)^{-3}+R_\infty+\sigma(z^3+t)^{-2/3}$. Gap equations: $M^2=z^{-2}+M^{-1}+cM^{-k}$ with $k=4,7,10$, rescaled, $C\propto1/M$. On $22$ test functions with known limits the ratio of the true limit to that of the first form lies between $0.89$ and $1.24$; three of them have the powers $z^3$ and $z^{-2}$ of $C$, with ratios $0.89$ to $0.90$. On the gap equations the ratio is $0.89$ for $\kap_\infty=0.025$, $0.76$ to $0.85$ for $0.061$ and $0.08$, and $0.67$ to $0.77$ for $0.121$ and $0.16$.}\label{tab:tip}
+\end{table}
+The estimate for $\CP^3$ at the end of Section \ref{s:field}, $0.48$, uses neither \eqref{exp} nor $\kap_\infty$.
+
+If $C$ does not fall when the gradient grows, \eqref{exp} at $z=\frac14$ gives $C\ge0.199$ for the $\ten$; this condition is not proved.
+
+\section{Comparison with experiments}\label{s:exp}
+Table \ref{tab:exp} combines \eqref{rate}, the values of $\MG$, $\aG$ and $A_S$ of Table \ref{tab:scale}, and Section \ref{s:tip}, for the aligned case and $L=8$. Its entries are rounded to the nearest digit.
+\begin{table}[ht]\centering\small
+\begin{tabular}{l|ccc|ccc}\hline
+& \multicolumn{3}{c|}{$\tau(p\to\pi^0e^+)$ in $10^{34}$ years} & \multicolumn{3}{c}{excluded if not seen: $C$ above}\\
+superpartners & $C=0.8$ & $C=0.5$ & $C=0.3$ & $2.4\cdot10^{34}$ & $7.8\cdot10^{34}$ & $10^{35}$\\\hline
+all $1$ TeV & $5.1$ & $13$ & $37$ & $1.17$ & $0.65$ & $0.57$\\
+all $3$ TeV & $1.9$ & $4.8$ & $13$ & $0.71$ & $0.39$ & $0.35$\\
+all $10$ TeV & $0.6$ & $1.6$ & $4.5$ & $0.41$ & $0.23$ & $0.20$\\
+wino $0.67$, gluino $2.5$, others $30$ TeV & $4.3$ & $11$ & $31$ & $1.07$ & $0.60$ & $0.53$\\\hline
+\end{tabular}
+\caption{Lifetimes for the estimated range of $C$, and the values of $C$ that a limit excludes. $2.4\cdot10^{34}$ years is the present limit of Super-Kamiokande \cite{SK}; $7.8\cdot10^{34}$ and $10^{35}$ years are the expected limits of Hyper-Kamiokande after $10$ and $20$ years \cite{HK,HKw}. All at $90\,\%$ confidence. The error of the lattice matrix element multiplies $\tau$ by $0.66$ to $1.66$.}\label{tab:exp}
+\end{table}
+\begin{itemize}\itemsep1pt
+\item For $L=8$, superpartners at $10$ TeV and the central lattice value the present limit excludes $C>0.41$. With the error of the matrix element this is $C>0.53$, so the estimate $C=0.5$ is not excluded.
+\item With $C=0.5$ Hyper-Kamiokande reaches in ten years all models of the table with $L=8$ except those with superpartners at $1$ TeV and those with light gauginos and heavy scalars, which have $1.7$ and $1.4$ times the expected limit.
+\item For another $L$ the lifetimes are multiplied by $(L/8)^{-4/3}$, and the excluded values of $C$ by $(L/8)^{-2/3}$.
+\item A limit on $\tau$ bounds $C$ from above only if the mass matrices are related (Proposition \ref{p:zero}). Table \ref{tab:exp} is for the aligned case. Under the assumptions of Theorem \ref{t:A} with $N=3$ and for the leading term the limits on $C$ are weaker by a factor of at most $3$.
+\item A lower bound $C_{\min}$ would give an upper limit on the lifetime. With $M_2\ge0.67$ TeV (pure wino) \cite{ATLASw} and $M_3\ge2.2$ TeV (massless lightest superpartner) \cite{ATLAS}, the grid of Section \ref{s:scale}, no other charged fields below $\MG$, and the aligned case, it is $\tau\le4.1\cdot10^{34}\,(8/L)^{4/3}/C_{\min}^2$ years for the central lattice value and $6.7\cdot10^{34}$ with its error. With a higgsino mass of $10^4$ TeV the first number is $4.7\cdot10^{34}$. For the $\ten$ no $C_{\min}$ is proved.
+\end{itemize}
+
+\section{Assumptions and open problems}\label{s:ass}
+\emph{Physical input.} (1) The formulas \eqref{exch}--\eqref{coef}, the torsion formula for $L$ and the definition of $\MG$ with one triplet are those of \cite{FW}. (2) The Green function is that of the metric on $Q$; near a conical point $Q$ itself may be a cone, which we did not include in $F$. (3) Supersymmetry at the masses in the tables. Decays through operators of dimension five are left out. (4) The cone for the $\ten$ exists; this is predicted in \cite{AcW}, and no explicit metric is known. (5) The supergravity form \eqref{ii} at $r\approx2.6/\Me$. (6) No charged fields below $\MG$ except those of the supersymmetric standard model and one pair of triplets. The models of \cite{DT} need further light matter in pairs because of anomalies \cite[\S6]{FW}.
+
+\emph{Open problems.} (a) The metric on the cone of the $\ten$, or the coefficient $\kap_\infty$ for it. (b) The constant next to the logarithm $z^6\ln z$. (c) A proof of (i) or (i$'$) for the cone on $\CP^3$. (d) The spectrum in the $\rep{75}$ and the $\rep{50}$ between $0.3\Me$ and $\Me$, which decides the sign of $c_1$. (e) Anomalies and Yukawa couplings of the split families of Theorem \ref{t:split}.
+
+\section{Lean and programs}\label{s:prog}
+\subsection{Lean}\label{ss:lean}
+The proofs are written for Lean 4.37.1 and Mathlib v4.37.1 and add no axioms. They are in the folder \texttt{lean/proton-decay} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}.
+{\small\begin{longtable}{L{3.5cm}L{7.6cm}L{3.4cm}}\hline
+in this paper & in Lean & hypotheses\\\hline\endhead
+\hline\endfoot
+Proposition \ref{p:scale} & \lean{bSM_eq}, \lean{scale_eq}, \lean{scale_eq_of_degenerate}, \lean{scale_eq_of_pairs}, \lean{comb_yukawa} & one-loop running is the definition\\
+Proposition \ref{p:L} & \lean{le_lensL}, \lean{exists_lensL_eq}, \lean{lt_lensL_of_dvd}, \lean{lensL_le}, \lean{lensL_values}, \lean{tendsto_lensL} & the formula for $L$ is the definition\\
+Theorem \ref{t:A} & \lean{le_norm_leading_of_mass}, \lean{rate_ratio_le}, \lean{le_norm_amplitude}, \lean{exists_leading_eq} & none\\
+Theorem \ref{t:B} & \lean{IsMassPair.eq_smul_of_transpose}, \lean{sum_sq_leading}, \lean{two_le_sum_sq}, \lean{le_sum_sq}, \lean{exists_sum_sq_eq} & none\\
+Proposition \ref{p:zero} & \lean{exists_isDiag_leading_eq_zero}, \lean{exists_isDiag_amplitude_eq} & none\\
+Propositions \ref{p:max}, \ref{p:ratio} & \lean{norm_leading_le}; \lean{rate_le_rate}, \lean{ratio_value} & none; phase space and isospin\\
+Proposition \ref{p:circle} & \lean{phase_down_sub_phase_lepton}, \lean{same_circle} & none\\
+Theorem \ref{t:split} (a) & \lean{phase_tensE_eq_iff}, \lean{sum_mul_eq_zero_iff}, \lean{injective_mulVec}, \lean{phase_lightE}, \lean{injective_lightE} & none\\
+Theorem \ref{t:split} (b) & \lean{exists_partners}, \lean{not_exists_partners_E}, \lean{exists_allowed_same_ten}, \lean{exists_common_ten_of_generic} & none\\
+Proposition \ref{p:split0} & \lean{amplitude_eq_zero}, \lean{amplitude_eq_zero_of_masses}, \lean{phase_ne_of_charge_eq}, \lean{exists_leading_ne_zero}; \lean{one_pair_without_ec} & none\\
+Proposition \ref{p:sel} & \lean{eq_zero_of_circles}, \lean{isSection_greenLens} & none\\
+Theorem \ref{t:zero} & \lean{exists_zero_of_equivariant}, \lean{exists_zero_of_flat}, \lean{IsGreenSection.exists_zero}, \lean{exists_nonvanishing_circle} & none\\
+Theorem \ref{t:dir} & \lean{IsGreenSection.finitePart_ge}, \lean{IsGreenSection.amplitude_ge}, \lean{exists_isGreenSection} & none\\
+Proposition \ref{p:round} & \lean{laplace_greenS3}, \lean{tendsto_greenS3}, \lean{greenLens_two}, \lean{finite_part} & none\\
+Proposition \ref{p:groups} & \lean{currents}, \lean{deltaB_fiveBar}, \lean{exists_ww}, \lean{deltaB_PS}, \lean{deltaB_333} & none\\
+Proposition \ref{p:chan} & \lean{hasValues_T1}, \lean{hasValues_T2}, \lean{coefficients_eq}, \lean{proj_r5}, \lean{proj_r50}, \lean{hasValues_proj} & none\\
+Proposition \ref{p:sum} & \lean{sum_rule}, \lean{sum_rule_integral}, \lean{coefficients_unique}, \lean{weights_eq_zero}, \lean{exchange_vector} & the dispersion relation\\
+Proposition \ref{p:wt} & \lean{lengthSq_le_two}, \lean{dominant_of_lengthSq_le_two}, \lean{seventyFive_weight}, \lean{fifty_weight} & none\\
+Proposition \ref{p:fifty} & \lean{critical_iff}, \lean{sum_sq_square}, \lean{c1_of_fifty}, \lean{c1_of_five}, \lean{anomaly_eq_zero} & none\\
+Proposition \ref{p:G} & \lean{quartic_twoBlocks}, \lean{c1_eq} & none\\
+Theorem \ref{t:far} & \lean{exists_potential_lower_cOne}, \lean{not_bddBelow_cOne}, \lean{margin_profilePsi}, \lean{isTenPotential_log} & none\\
+Theorem \ref{t:levels} & \lean{coeff_gaussSeries_mul_inv_nonneg}, \lean{hasSum_tau}, \lean{levelWeight_nonneg}, \lean{levelWeight_zero}, \lean{kwIntegral_eq_levels}, \lean{one_channel_le}, \lean{two_channels_le}, \lean{symmetric_bound}, \lean{symmetric_bound_num}, \lean{two_channels_without_cutoff} & none\\
+Theorem \ref{t:avg} & \lean{average_of_coupling}, \lean{le_of_assumptionOne}, \lean{le_of_assumptionOne'}, \lean{AssumptionOne.assumptionOne'}, \lean{weak_bound_needs_metric} & none\\
+Theorem \ref{t:cond} & \lean{constC_ge}, \lean{coefficient_bounds}, \lean{best_point}, \lean{fibreP_eq_gamma}, \lean{constC_cone_CP3}, \lean{constC_cone_flag}, \lean{constC_cones'}, \lean{exists_conditional_at} & (i) or (i$'$), and (ii)\\
+Theorem \ref{t:small} & \lean{convexOn_harmonicK_div}, \lean{contDiffOn_harmonicK}, \lean{exists_coefficient}, \lean{monotoneOn_deriv_harmonicK}, \lean{neg_second_deriv_le}, \lean{antitoneOn_right_side} & none\\
+Proposition \ref{p:dual} & \lean{lap3_eq_lap0_dual}, \lean{lap2_eq_lap1_dual}, \lean{torsionH_eq}, \lean{isSelfDual_adjointBundle}, \lean{isSelfDual_sum} & none\\
+Theorem \ref{t:lim} & \lean{limit_stieltjes}, \lean{limit_bernstein}, \lean{limit_convex}, \lean{limits_sharp}, \lean{first_class_subset}, \lean{second_class_subset}, \lean{no_upper_bound}, \lean{numbers_ten} & none\\
+\end{longtable}}
+\emph{Not in Lean:} everything that the text calls calculated, estimated or quoted; in particular \eqref{rate}, Table \ref{tab:scale}, the coefficients in \eqref{exp}, Table \ref{tab:tip} and Table \ref{tab:exp}; and the example with curvature $-1/100$ after Theorem \ref{t:dir}.
+
+\subsection{Programs}
+The programs are in the folder \prog{code} next to this paper. The outputs have the names of the programs, with the parameters where there are any, and the ending \prog{.out}. \prog{common.py}, \prog{engine.py} and \prog{eikonal\_high.py} are used by the others.
+{\small\begin{longtable}{L{5.2cm}L{9.6cm}}\hline
+program & used for\\\hline\endhead
+\hline\endfoot
+\prog{p1\_lifetime.py} & \eqref{rate}, \eqref{tau}, the value of \eqref{I} at equal angles\\
+\prog{p2\_running.py} & Table \ref{tab:scale} and the uncertainties of the scale\\
+\prog{lifetimes.py} & Table \ref{tab:exp} and the upper limits on the lifetime in Section \ref{s:exp}\\
+\prog{p4\_loopholes.py} & the numbers $0.349$ and $0.149$ in Section \ref{s:flav}\\
+\prog{ratios.py} & ratios of decay rates on $S^3/\Z_n$\\
+\prog{eikonal.py}, \prog{inequality.py}, \prog{eikonal\_high.py} & the eikonal form of $f_{24}-f_{75}$; the estimate $-0.33\le C\le0.79$\\
+\prog{positivity.py}, \prog{common.py} & $C$ in type IIA for other angles\\
+\prog{moduli\_metric.py}, \prog{cp3\_second\_route.py}, \prog{weaker\_assumption.py} & \eqref{ii}; the bounds at other $r$; the comparison with type IIA\\
+\prog{small\_angle.py}, \prog{unequal\_angles.py} & numerical solution of \eqref{harm}\\
+\prog{oneloop.py}, \prog{engine.py} & the coefficient $6.34$, first way\\
+\prog{direct.py}, \prog{tadpole.py} & the coefficient $6.34$, second way\\
+\prog{logterm.py}, \prog{logs.py} & the logarithm $95\,z^6\ln(1/z)$\\
+\prog{kappa.py}, \prog{spectrum.py}, \prog{eft.py} & $\kap_\infty$\\
+\prog{extrap.py}, \prog{extrapolate.py} & Table \ref{tab:tip}, the test functions\\
+\end{longtable}}
+
+\begin{thebibliography}{CPWY}\itemsep1pt\small\raggedright
+\bibitem[AcW]{AcW} B. Acharya, E. Witten, \emph{Chiral fermions from manifolds of $G_2$ holonomy}, \ax{hep-th/0109152}.
+\bibitem[ATLAS]{ATLAS} ATLAS Collaboration, \emph{The quest to discover supersymmetry at the ATLAS experiment}, Phys. Rep. 1116 (2025) 261--300, \ax{2403.02455}.
+\bibitem[ATLAS2]{ATLASw} ATLAS Collaboration, \emph{Search for long-lived charginos and $\tau$-sleptons using final states with a disappearing track in $pp$ collisions at $\sqrt s=13$ TeV with the ATLAS detector}, J. High Energy Phys. 07 (2026) 152, \ax{2603.08315}.
+\bibitem[AtW]{AtW} M. Atiyah, E. Witten, \emph{M-theory dynamics on a manifold of $G_2$ holonomy}, Adv. Theor. Math. Phys. 6 (2003) 1--106, \ax{hep-th/0107177}.
+\bibitem[AV]{AV} B. S. Acharya, R. Valandro, \emph{Suppressing proton decay in theories with localised fermions}, J. High Energy Phys. 08 (2006) 038, \ax{hep-ph/0512144}.
+\bibitem[Br]{Br} A. Brignole, \emph{One-loop K\"ahler potential in non-renormalizable theories}, Nucl. Phys. B 579 (2000) 101--116, \ax{hep-th/0001121}.
+\bibitem[BS]{BS} R. L. Bryant, S. M. Salamon, \emph{On the construction of some complete metrics with exceptional holonomy}, Duke Math. J. 58 (1989) 829--850.
+\bibitem[But]{But} D. Buttazzo, G. Degrassi, P. P. Giardino, G. F. Giudice, F. Sala, A. Salvio, A. Strumia, \emph{Investigating the near-criticality of the Higgs boson}, J. High Energy Phys. 12 (2013) 089, \ax{1307.3536}.
+\bibitem[CPWY]{CPWY} S. M. Chester, S. S. Pufu, Y. Wang, X. Yin, \emph{Bootstrapping M-theory orbifolds}, \ax{2312.13112}.
+\bibitem[Ch]{Ch} M. Chemtob, \emph{Nucleon decay in gauge unified models with intersecting D6-branes}, Phys. Rev. D 76 (2007) 025002, \ax{hep-ph/0702065}.
+\bibitem[DF1]{DF1} I. Dorsner, P. Fileviez Perez, \emph{Could we rotate proton decay away?}, Phys. Lett. B 606 (2005) 367--370, \ax{hep-ph/0409190}.
+\bibitem[DF2]{DF2} I. Dorsner, P. Fileviez Perez, \emph{How long could we live?}, Phys. Lett. B 625 (2005) 88--95, \ax{hep-ph/0410198}.
+\bibitem[EKT]{EKT} Y. Ema, R. Kitano, T. Terada, \emph{Unitarity constraint on the K\"ahler curvature}, J. High Energy Phys. 09 (2018) 075, \ax{1807.06940}.
+\bibitem[EYY]{EYY} J. L. Evans, T. T. Yanagida, N. Yokozaki, \emph{W boson mass anomaly and grand unification}, Phys. Lett. B 833 (2022) 137306, \ax{2205.03877}.
+\bibitem[FW]{FW} T. Friedmann, E. Witten, \emph{Unification scale, proton decay, and manifolds of $G_2$ holonomy}, Adv. Theor. Math. Phys. 7 (2003) 577--617, \ax{hep-th/0211269}.
+\bibitem[GRU]{GRU} M. T. Grisaru, M. Rocek, R. von Unge, \emph{Effective K\"ahler potentials}, Phys. Lett. B 383 (1996) 415--421, \ax{hep-th/9605149}.
+\bibitem[HK]{HK} Hyper-Kamiokande Proto-Collaboration, \emph{Hyper-Kamiokande design report}, \ax{1805.04163}.
+\bibitem[HKw]{HKw} J. Bian et al., \emph{Hyper-Kamiokande experiment: a Snowmass white paper}, \ax{2203.02029}.
+\bibitem[KW]{KW} I. R. Klebanov, E. Witten, \emph{Proton decay in intersecting D-brane models}, Nucl. Phys. B 664 (2003) 3--20, \ax{hep-th/0304079}.
+\bibitem[MR]{MR} S. P. Martin, D. G. Robertson, \emph{Standard model parameters in the tadpole-free pure $\overline{\rm MS}$ scheme}, Phys. Rev. D 100 (2019) 073004, \ax{1907.02500}.
+\bibitem[MS]{MS} A. Moroianu, U. Semmelmann, \emph{The Hermitian Laplace operator on nearly K\"ahler manifolds}, Comm. Math. Phys. 294 (2009) 251--272, \ax{0810.0164}.
+\bibitem[SK]{SK} Super-Kamiokande Collaboration, \emph{Search for proton decay via $p\to e^+\pi^0$ and $p\to\mu^+\pi^0$ with an enlarged fiducial volume in Super-Kamiokande I--IV}, Phys. Rev. D 102 (2020) 112011, \ax{2010.16098}.
+\bibitem[SK$\mu$]{SKmuK} Super-Kamiokande Collaboration, \emph{Search for proton decay via $p\to\mu^+K^0$ in 0.37 megaton-years exposure of Super-Kamiokande}, \ax{2208.13188}.
+\bibitem[SK$\nu$]{SKnu} Super-Kamiokande Collaboration, \emph{Search for nucleon decay via $p\to\nu\pi^+$ and $n\to\nu\pi^0$ in $0.484$ Mton-year of Super-Kamiokande data}, Phys. Rev. D 113 (2026) 012015, \ax{2510.26232}.
+\bibitem[W]{DT} E. Witten, \emph{Deconstruction, $G_2$ holonomy, and doublet-triplet splitting}, \ax{hep-ph/0201018}.
+\bibitem[Yoo]{Yoo} J.-S. Yoo et al., \emph{Proton decay matrix elements on the lattice at physical pion mass}, Phys. Rev. D 105 (2022) 074501, \ax{2111.01608}.
+\end{thebibliography}
+\end{document}

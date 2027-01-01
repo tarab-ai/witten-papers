@@ -1,0 +1,27 @@
+(1) upper bound B_n for sqrt(lambda_1) V^(1/n), and the best flat torus known (densest lattice)
+  n= 1  B =   6.2832   torus   6.2832   ratio 1.0000
+  n= 2  B =   6.7915   torus   6.7517   ratio 1.0059
+  n= 3  B =   7.2433   torus   7.0526   ratio 1.0270
+  n= 4  B =   7.6544   torus   7.4720   ratio 1.0244
+  n= 5  B =   8.0342   torus   7.7355   ratio 1.0386
+  n= 6  B =   8.3891   torus   8.1084   ratio 1.0346
+  n= 7  B =   8.7235   torus   8.4565   ratio 1.0316
+  n= 8  B =   9.0406   torus   8.8858   ratio 1.0174
+  n=24  B =  12.8696   torus  12.5664   ratio 1.0241
+(2) test function: min over 20000 random densities of  k^2 Var(F) - int F'^2  (must be >= 0), scaled
+  n=2: -1.21e-04
+  n=3: -5.24e-05
+  n=7: -4.27e-06
+  n=8: -2.53e-06
+(3) n=7: largest first radial eigenvalue over 3000 random densities / that of the ball
+  ball: 6.9879 expected 6.9879
+  largest ratio 1.0014
+(4) other spaces, n=7: round S^7 4.350
+(5) same as Levenshtein's packing bound: density <= j^n/((n/2)!^2 4^n): n=7 gives 0.36706, E7 has 0.29530
+(6) the inequality in exact form (no grid): min over 200000 random measures of int F G dnu - n (int G dnu)^2, int s^n dnu = 1; and pointwise steps
+  n= 1: smallest value -4.9e-16; steps hold: True
+  n= 2: smallest value -3.2e-17; steps hold: True
+  n= 3: smallest value -4.7e-18; steps hold: True
+  n= 7: smallest value -3.3e-19; steps hold: True
+  n= 8: smallest value -9.3e-20; steps hold: True
+  n=24: smallest value -5.7e-23; steps hold: True

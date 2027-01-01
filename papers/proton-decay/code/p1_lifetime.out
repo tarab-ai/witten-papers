@@ -1,0 +1,18 @@
+== 1. operator normalisation from the generators of SU(5) in the 10
+   sum_a T(uc1,u2)T(ec,d3) = +0.500, T(uc1,u3)T(ec,d2) = -0.500, T(uc1,d2)T(ec,u3) = -0.500, T(uc1,d3)T(ec,u2) = +0.500
+   Fierz: (sigmabar^mu)(sigmabar_mu) = k eps eps with k = 2.0, error 0e+00
+   L_eff = -(g^2/2M^2) J^a J_a: coefficient of eps_ijk (uc*_i ec*)(u_j d_k) = g^2/M^2 x [1+1] (two contractions) = with 2 orderings x 1/2 x T T(=1/2) x Fierz 2 x 2/2
+   flavour: one 10 at one point aligned with the up- or the down-basis: 2|Vud|^2 = 1.8961 ; 4d (sum over three 10's) 1+|Vud|^2 = 1.9480 ; largest for one point 1+|Vud| = 1.9737
+== 2. hadronic part
+   W0(pi0) = 0.1124 GeV^2, relative error 0.222, of W^2: +49% -40%
+   alpha_3(4.18) = 0.224, alpha_3(2 GeV) = 0.297; A_L one loop 1.264, two loops 1.245 (Nihei-Arafune: 1.247)
+== 3. constants of Friedmann-Witten and Klebanov-Witten
+   g7^2 M11/4pi = 7.3489e-33, formula 2 pi (L alpha)^(2/3)/M^2 = 7.3489e-33 ; 4 pi alpha V_Q = 5.0265e-49, g7^2 = 5.0265e-49 ; M11 = 1.837e+17, 2 pi M/(alpha L)^(1/3) = 1.837e+17
+   I(2/3,2/3,2/3) = 11.5194 ; C(string) = I g_s^(1/3)/4pi^2 = 0.2918 g_s^(1/3) ; for I = 7: 0.177
+== 4. lifetime at alpha = 1/25, M_GUT = 2e16 GeV, L = 8, C = 1
+   notes: A = 1.25 x 2.4, 1+Vud^2 :  9.994e+34 yr (lifetime.md: 1.0e35)
+   same with flavour factor 2 Vud^2:  1.055e+35 yr ; with 1+Vud (largest): 9.736e+34 yr
+   lattice error alone: 7.11e+34 - 1.76e+35 yr
+   four dimensions, M_X = 2e16, alpha = .04: e+_L and e+_R: 2.71e+36 yr
+== 5. C for a Higgs field with small gradient mu (angles eps, eps, 2 eps): J = int d^3q/(2pi)^3 q^-2 exp(-sum q_i^2/2mu_i), C = 4 pi J/M11
+   J/sqrt(mu) = 0.070524, 1/(8 sqrt(pi)) = 0.070524 ; C = 0.8862 sqrt(mu)/M11, sqrt(pi)/2 = 0.8862

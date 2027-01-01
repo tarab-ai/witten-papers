@@ -1,0 +1,16 @@
+--- type I, A = Z5, T = Z8 (the group G40 of section 2A), induced from <A,B^4> = Z10, B^4 -> -1
+Z5:Z8 (G40)                            |G|=  40 free=True <chi,chi>=1.000 FS=-1.000 invariant harmonics k=1..8: [0, 0, 0, 17, 0, 62, 0, 252]  lambda1=40  m=6.138888
+   same group with B^4 -> +1 (the other degree-4 irreducible): order 20 , free = False
+--- type I, A = Z5, T = Z16 ; A = Z13, T = Z8 (r = 5, order 4 mod 13)
+Z5:Z16                                 |G|=  80 free=True <chi,chi>=1.000 FS=-0.000 invariant harmonics k=1..8: [0, 0, 0, 7, 0, 34, 0, 120]  lambda1=40  m=5.560137
+Z13:Z8                                 |G|= 104 free=True <chi,chi>=1.000 FS=-1.000 invariant harmonics k=1..8: [0, 0, 0, 9, 0, 23, 0, 106]  lambda1=40  m=5.355596
+--- type II, A = Z3, T = Q16, the index-2 subgroup Q8 of T centralising A (Allcock type II, |A| = 3)
+   relations: x^8=1 True  y^2=x^4 True  yxy^-1=x^-1 True  xax^-1=a^-1 True  ya=ay True
+Z3:Q16 (type II, order 48)             |G|=  48 free=True <chi,chi>=1.000 FS=-1.000 invariant harmonics k=1..8: [0, 0, 0, 15, 0, 47, 0, 223]  lambda1=40  m=5.981060
+--- type II, A = Z15, T = Q8 acting on A through Q8/Z4 x ... = Z2 x Z2 (i -> inversion on Z3, j -> inversion on Z5)
+   relations: i a i^-1 = a^11 True  j a j^-1 = a^4 True  i^2 = j^2 True
+Z15:Q8 (type II, I_T = Z2xZ2)          |G|= 120 free=True <chi,chi>=1.000 FS=-1.000 invariant harmonics k=1..8: [0, 0, 0, 12, 0, 14, 0, 91]  lambda1=40  m=5.247224
+--- 2O (type IV, order 48): its only 4-dimensional irreducible representation (spin 3/2) is not free
+   eigenvalues at an element of order 3: [ 1. -0.j       -0.5+0.866025j -0.5-0.866025j  1. +0.j      ]
+--- reducible example for comparison: RP^7 = 5.956363155415947
+--- bound of section 2A: sqrt(40)(pi^4/120)^(1/7) = 6.138888493003211 ;  bound with |G| >= 17: 6.937085394252249

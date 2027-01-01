@@ -1,0 +1,6 @@
+d=4  <th,(B.DDR)slash th> = x DDR J J, x = -15.0000000000, error 3.4e-13
+   H_ii(4) - G^2/12 : 5.34e-16   size of G^2/12 0.147
+   G^2/12 = a tr(DDR J J)+b tr(RJ RJ): best fit [0.0078125  0.00390625] residual 4.996003610813204e-16  coefficients used: 0.00781249999999999 0.00390625
+d=5  <th,(B.DDR)slash th> = x DDR J J, x = -15.0000000000, error 2.8e-12
+   H_ii(4) - G^2/12 : 4.44e-15   size of G^2/12 1.554
+   G^2/12 = a tr(DDR J J)+b tr(RJ RJ): best fit [0.0078125  0.00390625] residual 4.551914400963142e-15  coefficients used: 0.007812500000000019 0.00390625

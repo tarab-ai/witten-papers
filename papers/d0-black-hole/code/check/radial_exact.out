@@ -1,0 +1,9 @@
+without insertion: 36 moments, largest relative residual 4e-09 ; I8(1) = -8057.24453, exact -8057.24454
+with insertion: 285 moments, largest relative residual 3e-08
+   I(1) with 20 x 200 nodes: 2722171.7170
+   I(1) with 40 x 400 nodes: 2722171.7170
+   I(1) with 80 x 400 nodes: 2722171.7170
+   I(1) with one of the 12 points left out: 2722171.605 ... 2722171.847
+   table: 0.00: 54957837.2 ; 0.16: 30036421.3 ; 0.49: 5225303.93 ; 0.81: 1771700.71 ;
+covariance, T-Z: 21 values alpha<=0.92, 7 functions: largest relative deviation 4e-13 ; predicted I(1) = 2722171.719 , direct 2722171.717
+covariance, T  : 21 values alpha<=0.92, 7 functions: largest relative deviation 2e-06 ; predicted I(1) = -13818948.090 , direct -13851008.358

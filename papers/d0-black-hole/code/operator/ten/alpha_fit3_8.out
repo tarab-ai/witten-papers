@@ -1,0 +1,46 @@
+m=8 insertion t-Z(v)
+  L8 alpha=1 direct: -8057.24453 +- 0.09 ; relative errors for alpha<=.81: 2e-09..2e-08
+    L8 j<=3: 4 coefficients, rank 4, chi^2/dof 4.84e+14, largest deviation 5.04e+07 errors, alpha=1 fitted  : -18449.3503 +- 8e-05
+    L8 j<=3: 4 coefficients, rank 4, chi^2/dof 5.09e+14, largest deviation 5.04e+07 errors, alpha=1 predicted: -18449.358 +- 8e-05
+    L8 j<=4: 5 coefficients, rank 5, chi^2/dof 0.0274, largest deviation 0.649 errors, alpha=1 fitted  : -8057.24456 +- 0.0001
+    L8 j<=4: 5 coefficients, rank 5, chi^2/dof 0.0289, largest deviation 0.649 errors, alpha=1 predicted: -8057.24456 +- 0.0001
+    L8 j<=5: 6 coefficients, rank 6, chi^2/dof 0.0222, largest deviation 0.581 errors, alpha=1 fitted  : -8057.2445 +- 0.0002
+    L8 j<=5: 6 coefficients, rank 6, chi^2/dof 0.0236, largest deviation 0.581 errors, alpha=1 predicted: -8057.2445 +- 0.0002
+  L12 alpha=1 direct: 2722172.41 +- 2e+04 ; relative errors for alpha<=.81: 2e-09..3e-06
+    L12 j<=2: 9 coefficients, rank 5, chi^2/dof 3.22e+13, largest deviation 1.15e+07 errors, alpha=1 fitted  : 606463726 +- 1e+01
+    L12 j<=2: 9 coefficients, rank 5, chi^2/dof 3.4e+13, largest deviation 1.15e+07 errors, alpha=1 predicted: 606463863 +- 1e+01
+    L12 j<=3: 12 coefficients, rank 6, chi^2/dof 1.73e+11, largest deviation 7.68e+05 errors, alpha=1 fitted  : -137323186 +- 3e+01
+    L12 j<=3: 12 coefficients, rank 6, chi^2/dof 1.83e+11, largest deviation 7.68e+05 errors, alpha=1 predicted: -137323470 +- 3e+01
+    L12 j<=4: 15 coefficients, rank 7, chi^2/dof 2.71, largest deviation 4.55 errors, alpha=1 fitted  : 2722072.83 +- 9e+01
+    L12 j<=4: 15 coefficients, rank 7, chi^2/dof 2.88, largest deviation 4.55 errors, alpha=1 predicted: 2722072.83 +- 8e+01
+    L12 j<=5: 18 coefficients, rank 8, chi^2/dof 2.52, largest deviation 4.44 errors, alpha=1 fitted  : 2722547.6 +- 2e+02
+    L12 j<=5: 18 coefficients, rank 8, chi^2/dof 2.69, largest deviation 4.44 errors, alpha=1 predicted: 2722547.64 +- 2e+02
+    L12 j<=6: 21 coefficients, rank 9, chi^2/dof 1.93, largest deviation 3.95 errors, alpha=1 fitted  : 2720931.66 +- 5e+02
+    L12 j<=6: 21 coefficients, rank 9, chi^2/dof 2.07, largest deviation 3.95 errors, alpha=1 predicted: 2720930.98 +- 6e+02
+    L12 j<=4+l: 18 coefficients, rank 7, chi^2/dof 2.71, largest deviation 4.55 errors, alpha=1 fitted  : 2722072.83 +- 9e+01
+    L12 j<=4+l: 18 coefficients, rank 7, chi^2/dof 2.88, largest deviation 4.55 errors, alpha=1 predicted: 2722072.83 +- 9e+01
+    L12 j<=5+l: 21 coefficients, rank 8, chi^2/dof 2.52, largest deviation 4.44 errors, alpha=1 fitted  : 2722547.6 +- 2e+02
+    L12 j<=5+l: 21 coefficients, rank 8, chi^2/dof 2.69, largest deviation 4.44 errors, alpha=1 predicted: 2722547.64 +- 2e+02
+m=8 insertion t alone (control)
+  L8 alpha=1 direct: -8057.24453 +- 0.09 ; relative errors for alpha<=.81: 2e-09..2e-08
+    L8 j<=3: 4 coefficients, rank 4, chi^2/dof 4.84e+14, largest deviation 5.04e+07 errors, alpha=1 fitted  : -18449.3503 +- 8e-05
+    L8 j<=3: 4 coefficients, rank 4, chi^2/dof 5.09e+14, largest deviation 5.04e+07 errors, alpha=1 predicted: -18449.358 +- 8e-05
+    L8 j<=4: 5 coefficients, rank 5, chi^2/dof 0.0274, largest deviation 0.649 errors, alpha=1 fitted  : -8057.24456 +- 0.0001
+    L8 j<=4: 5 coefficients, rank 5, chi^2/dof 0.0289, largest deviation 0.649 errors, alpha=1 predicted: -8057.24456 +- 0.0001
+    L8 j<=5: 6 coefficients, rank 6, chi^2/dof 0.0222, largest deviation 0.581 errors, alpha=1 fitted  : -8057.2445 +- 0.0002
+    L8 j<=5: 6 coefficients, rank 6, chi^2/dof 0.0236, largest deviation 0.581 errors, alpha=1 predicted: -8057.2445 +- 0.0002
+  L12 alpha=1 direct: -13851007.8 +- 4e+04 ; relative errors for alpha<=.81: 2e-09..3e-06
+    L12 j<=2: 9 coefficients, rank 5, chi^2/dof 4.01e+13, largest deviation 1.21e+07 errors, alpha=1 fitted  : 626569927 +- 1e+01
+    L12 j<=2: 9 coefficients, rank 5, chi^2/dof 4.23e+13, largest deviation 1.21e+07 errors, alpha=1 predicted: 626569979 +- 1e+01
+    L12 j<=3: 12 coefficients, rank 6, chi^2/dof 1.86e+11, largest deviation 7.98e+05 errors, alpha=1 fitted  : -183351918 +- 3e+01
+    L12 j<=3: 12 coefficients, rank 6, chi^2/dof 1.97e+11, largest deviation 7.98e+05 errors, alpha=1 predicted: -183352042 +- 3e+01
+    L12 j<=4: 15 coefficients, rank 7, chi^2/dof 762, largest deviation 45.2 errors, alpha=1 fitted  : -13804930.6 +- 1e+02
+    L12 j<=4: 15 coefficients, rank 7, chi^2/dof 809, largest deviation 45.2 errors, alpha=1 predicted: -13804930.3 +- 9e+01
+    L12 j<=5: 18 coefficients, rank 8, chi^2/dof 68, largest deviation 22.6 errors, alpha=1 fitted  : -13777786.1 +- 3e+02
+    L12 j<=5: 18 coefficients, rank 8, chi^2/dof 72.2, largest deviation 22.6 errors, alpha=1 predicted: -13777782.2 +- 3e+02
+    L12 j<=6: 21 coefficients, rank 9, chi^2/dof 19.7, largest deviation 8.19 errors, alpha=1 fitted  : -13794174.8 +- 6e+02
+    L12 j<=6: 21 coefficients, rank 9, chi^2/dof 21, largest deviation 8.21 errors, alpha=1 predicted: -13794157.2 +- 7e+02
+    L12 j<=4+l: 18 coefficients, rank 7, chi^2/dof 762, largest deviation 45.2 errors, alpha=1 fitted  : -13804930.6 +- 9e+01
+    L12 j<=4+l: 18 coefficients, rank 7, chi^2/dof 809, largest deviation 45.2 errors, alpha=1 predicted: -13804930.3 +- 9e+01
+    L12 j<=5+l: 21 coefficients, rank 8, chi^2/dof 68, largest deviation 22.6 errors, alpha=1 fitted  : -13777786.1 +- 3e+02
+    L12 j<=5+l: 21 coefficients, rank 8, chi^2/dof 72.2, largest deviation 22.6 errors, alpha=1 predicted: -13777782.2 +- 3e+02

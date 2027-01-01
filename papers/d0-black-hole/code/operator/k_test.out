@@ -1,0 +1,14 @@
+chirality 0 8v  |K_L| =890   gauge variation of leg 1: 1.6e-13
+chirality 0 8s  |K_L| =898   gauge variation of leg 1: 1.1e-13
+chirality 1 8v  |K_L| =890   gauge variation of leg 1: 1.6e-13
+chirality 1 8s  |K_L| =1.04e+03   gauge variation of leg 1: 2.3e-13
+kinematics: k4^2 = 9.9e-16
+chirality 0 : on-shell errors 1e-15 3e-15;  str K12 = 1.0e-12, str K12 (f3.J) = 4.5e-13, str K34 K12 / (s^2 t8F^4) = 1.0000000000-2e-14j  (size of one term 5.5e+03)
+chirality 1 : on-shell errors 1e-15 3e-15;  str K12 = 0.0e+00, str K12 (f3.J) = 0.0e+00, str K34 K12 / (s^2 t8F^4) = 1.0000000000-2e-14j  (size of one term 5.5e+03)
+gravity: product of the two chiralities: Str_256 K34 K12 / (s^4 (t8F^4)^2) = (1-0j)
+H_ii: {(1, 0): '3e-16', (2, 0): '2e-15', (1, 2): '2e-16', (2, 2): '2e-14', (1, 4): '3e-16', (2, 4): '2e-13', (3, 4): '6e+01'}
+degree 0 in theta (p^4): K_L K_R / T_12 = 128.0000000000-5.7e-15j   rest 0.0e+00   size 1.62e+03
+degree 2 in theta (p^3): K_L K_R / T_12 = 128.0000000000+5.3e-15j   rest 5.4e-12   size 5.45e+03
+degree 4 in theta (p^2): K_L K_R / T_12 = 128.0000000000+8.9e-15j   rest 1.6e-10   size 1.65e+04
+degree 6 in theta (p^1): K_L K_R / T_12 = 128.0000000000+8.9e-15j   rest 9.2e-11   size 3.44e+04
+degree 8 in theta (p^0): K_L K_R / T_12 = 128.0000000000+1.9e-14j   rest 2.9e-10   size 5.31e+04

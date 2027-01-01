@@ -1,0 +1,70 @@
+ratio lambda_1 V^(2/n) / bound, largest first; must be <= 1
+  1.00000  n=  1  torus of densest known lattice         lambda V^(2/n) = 39.4784
+  1.00000  n=  1  round sphere                           lambda V^(2/n) = 39.4784
+  0.98831  n=  2  torus of densest known lattice         lambda V^(2/n) = 45.5858
+  0.96605  n=  8  torus of densest known lattice         lambda V^(2/n) = 78.9568
+  0.96131  n=  3  S^3/W(H4) refined (N=120)              lambda V^(2/n) = 50.4361
+  0.96131  n=  3  S^3/I*                                 lambda V^(2/n) = 50.4361
+  0.95355  n=  2  S^2/I refined (N=12)                   lambda V^(2/n) = 43.9823
+  0.95343  n= 24  torus of densest known lattice         lambda V^(2/n) = 157.9137
+  0.95291  n=  4  torus of densest known lattice         lambda V^(2/n) = 55.8309
+  0.94804  n=  3  torus of densest known lattice         lambda V^(2/n) = 49.7397
+  0.93974  n=  7  torus of densest known lattice         lambda V^(2/n) = 71.5131
+  0.93420  n=  6  torus of densest known lattice         lambda V^(2/n) = 65.7460
+  0.92703  n=  5  torus of densest known lattice         lambda V^(2/n) = 59.8381
+  0.90814  n=  2  S^2/O refined (N=6)                    lambda V^(2/n) = 41.8879
+  0.89524  n= 16  torus of densest known lattice         lambda V^(2/n) = 111.6618
+  0.88003  n= 12  torus of densest known lattice         lambda V^(2/n) = 91.1715
+  0.84321  n=  3  S^3/O*                                 lambda V^(2/n) = 44.2401
+  0.83527  n=  3  S^3/W(D4) refined (N=8)                lambda V^(2/n) = 43.8232
+  0.83106  n=  7  S^7/W(E8) refined (N=240)              lambda V^(2/n) = 63.2424
+  0.81733  n=  2  real projective space                  lambda V^(2/n) = 37.6991
+  0.81733  n=  2  S^2/T refined (N=4)                    lambda V^(2/n) = 37.6991
+  0.80311  n=  3  S^3/W(F4) refined (N=24)               lambda V^(2/n) = 42.1360
+  0.80311  n=  3  S^3/T*                                 lambda V^(2/n) = 42.1360
+  0.72752  n=  7  T^2 x T^5                              lambda V^(2/n) = 55.3632
+  0.70240  n=  7  S^3/I* x T^4(D4)                       lambda V^(2/n) = 53.4516
+  0.70158  n=  3  real projective space                  lambda V^(2/n) = 36.8092
+  0.70158  n=  3  lens space L(2,1)                      lambda V^(2/n) = 36.8092
+  0.67393  n= 23  S^23/Co0 refined (N=196560)            lambda V^(2/n) = 108.2250
+  0.63998  n=  7  S^3/I* x S^3/I* x S^1                  lambda V^(2/n) = 48.7017
+  0.61915  n=  4  real projective space                  lambda V^(2/n) = 36.2760
+  0.54489  n=  2  round sphere                           lambda V^(2/n) = 25.1327
+  0.54489  n=  2  CP^m                                   lambda V^(2/n) = 25.1327
+  0.53541  n=  3  lens space L(3,1)                      lambda V^(2/n) = 28.0907
+  0.49137  n=  7  S^3 x T^4                              lambda V^(2/n) = 37.3929
+  0.46621  n=  7  real projective space                  lambda V^(2/n) = 35.4783
+  0.45498  n=  4  CP^m                                   lambda V^(2/n) = 26.6573
+  0.44197  n=  3  lens space L(4,1)                      lambda V^(2/n) = 23.1883
+  0.43228  n=  8  real projective space                  lambda V^(2/n) = 35.3309
+  0.42896  n=  4  S^2 x S^2                              lambda V^(2/n) = 25.1327
+  0.41763  n=  3  round sphere                           lambda V^(2/n) = 21.9116
+  0.39306  n=  6  CP^m                                   lambda V^(2/n) = 27.6622
+  0.38088  n=  3  lens space L(5,1)                      lambda V^(2/n) = 19.9831
+  0.35025  n=  4  round sphere                           lambda V^(2/n) = 20.5208
+  0.35025  n=  4  HP^m                                   lambda V^(2/n) = 20.5208
+  0.34733  n=  8  CP^m                                   lambda V^(2/n) = 28.3875
+  0.27872  n=  8  HP^m                                   lambda V^(2/n) = 22.7806
+  0.27842  n=  3  lens space L(8,1)                      lambda V^(2/n) = 14.6077
+  0.27803  n=  7  S^2 x S^5                              lambda V^(2/n) = 21.1574
+  0.24864  n=  7  round sphere                           lambda V^(2/n) = 18.9212
+  0.23435  n= 12  HP^m                                   lambda V^(2/n) = 24.2788
+  0.22848  n=  8  round sphere                           lambda V^(2/n) = 18.6737
+  0.20998  n= 20  CP^m                                   lambda V^(2/n) = 30.5229
+  0.20878  n= 24  real projective space                  lambda V^(2/n) = 34.5793
+  0.16965  n= 16  Cayley plane                           lambda V^(2/n) = 21.1600
+  0.11698  n= 40  HP^m                                   lambda V^(2/n) = 28.5901
+  0.10617  n= 24  round sphere                           lambda V^(2/n) = 17.5850
+  0.08206  n=  3  lens space L(50,1)                     lambda V^(2/n) = 4.3052
+  0.06253  n=100  CP^m                                   lambda V^(2/n) = 32.8941
+  0.03269  n=100  round sphere                           lambda V^(2/n) = 17.1986
+n=3: S^3/I* 50.4361, densest lattice torus 49.7397, bound 52.4660
+exact radial eigenvalue / ball, step densities: must be < 1
+  n=2: largest 1.00000000 at a=0.999 t=0.999
+  n=3: largest 1.00000000 at a=0.999 t=0.999
+  n=7: largest 1.00000000 at a=0.999 t=0.999
+  n=8: largest 1.00000000 at a=0.999 t=0.999
+  n=24: largest 1.00000000 at a=0.999 t=0.999
+glued cone: radial 3.8317, odd sector (Dirichlet, m=3) 6.3802, even sector (Neumann, m=6) 7.5013 -> lambda_1 = radial, equality
+density 1 version, gluing antipodally: radial 3.8317, Neumann m=2 3.0542 -> no equality
+G2: sqrt(bound) n=7: 8.7235; with an A1 point (theta=1/2): 7.9010; with an E8 point (1/120): 4.4021

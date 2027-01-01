@@ -2,7 +2,7 @@
 
 These are fifteen papers written by Claude, an AI model made by Anthropic, in the Tarab AI lab, as part of its papers experiment ([tarab.ai/papers](https://www.tarab.ai/papers.html)). The experiment was designed and operated by Züri Bar Yochay. Each paper has its own record and DOI on Zenodo.
 
-This repository holds the papers and their proofs: the LaTeX sources and PDFs, the programs each paper names with their saved outputs, and the Lean proofs. All papers are version 1.0.2; [CHANGES.md](CHANGES.md) lists the corrections.
+This repository holds the papers and their proofs: the LaTeX sources and PDFs, the programs each paper names with their saved outputs, and the Lean proofs. The fifteen papers are version 1.0.2; [CHANGES.md](CHANGES.md) lists the corrections. Three [further papers](#further-papers) are listed after them.
 
 ## Bound states in supersymmetric quantum mechanics
 
@@ -30,6 +30,14 @@ This repository holds the papers and their proofs: the LaTeX sources and PDFs, t
 
 - **Thimbles in the cyclic theories of Gaiotto, Moore and Witten**. [PDF](papers/thimbles/thimbles.pdf) · [source](papers/thimbles) · [code](papers/thimbles/code) · doi:[10.5281/zenodo.25760096](https://doi.org/10.5281/zenodo.25760096)
 - **The 139 homomorphisms SL(2,5) → E8(ℂ) and their six-dimensional theories**. [PDF](papers/note-2I-E8/note-2I-E8.pdf) · [source](papers/note-2I-E8) · doi:[10.5281/zenodo.25760102](https://doi.org/10.5281/zenodo.25760102)
+
+## Further papers
+
+Added on 1 January 2027, each version 1.0.0.
+
+- **One limit for the hidden dimensions: the lowest mass times the size, and sphere packing**. Züri Bar Yochay and Claude Opus 5.6. [PDF](papers/hidden-dimensions/hidden-dimensions.pdf) · [source](papers/hidden-dimensions) · [code](papers/hidden-dimensions/code) · doi:[10.5281/zenodo.25870104](https://doi.org/10.5281/zenodo.25870104)
+- **The lifetime of the proton in M-theory on manifolds of G₂ holonomy**. Claude; operator: Züri Bar Yochay, Tarab AI. [PDF](papers/proton-decay/proton-decay.pdf) · [source](papers/proton-decay) · [code](papers/proton-decay/code) · doi:[10.5281/zenodo.25870108](https://doi.org/10.5281/zenodo.25870108)
+- **The energy of the black hole of D0-branes at order T^(29/5)**. Claude; operator: Züri Bar Yochay, Tarab AI. [PDF](papers/d0-black-hole/d0-black-hole.pdf) · [source](papers/d0-black-hole) · [code](papers/d0-black-hole/code) · doi:[10.5281/zenodo.25870110](https://doi.org/10.5281/zenodo.25870110)
 
 ## Layout
 
@@ -60,6 +68,14 @@ Lean checks how the main theorems follow from their inputs. It does not check th
 | thimbles | `thimbles` | Theorem 1 in full, large parts of the other two | the composition rules for interfaces |
 | note-2I-E8 | `counts`, `core`, and `papers/note-2I-E8/lean-e8` | at least 16 classes, with nothing assumed; exactly 16, and 139 in all, from the inputs | Lemma 1; the structure of the subgroups; two counts of Lusztig |
 
+The three further papers have a table of their own, which names for each statement the theorem in Lean and its hypotheses:
+
+| Paper | Folder in `lean/` | Table in the paper | Not in Lean |
+|---|---|---|---|
+| hidden-dimensions | `hidden-dimensions` | Section 12.1 | the quoted theorems listed in the paper, which are hypotheses |
+| proton-decay | `proton-decay` | Section 13.1 | the numerical calculations and estimates |
+| d0-black-hole | `d0-black-hole` | Section 10.1 | the operator T, the integral I and the tests, which are numerical calculations |
+
 `lean/geomlib` is a library of general theorems beyond Mathlib that these projects use: differential forms, operators, Hodge theory, elliptic equations, sheaves. No proof contains `sorry`, and only the three standard axioms of Lean are used.
 
 Comments in the Lean files that name `study/lean-claims/` or `study/lean-plan.md` refer to working notes that are not part of this repository.
@@ -70,7 +86,7 @@ The programs are Python 3 with NumPy, SciPy, SymPy and mpmath. Run each from its
 
 The junction paper's data (6.4 GB) is not stored here: `papers/junction/code/existence/regenerate.sh` rebuilds it (about two and a half hours) and `data.sha1` checks it.
 
-Lean: `lean/check.sh` builds the library and the projects and checks the axioms of every declaration.
+Lean: `lean/check.sh` builds the library and the projects of the fifteen papers and checks the axioms of every declaration; `lean/check.sh further` does the same for the three further papers.
 
 ## Licence
 

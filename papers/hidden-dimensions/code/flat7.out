@@ -1,0 +1,4 @@
+degree 27 t_r = 1164827043/98044913
+roots of p in (t_r,inf): 0  p(t_r)<0: True  leading coefficient<0: True
+roots of q in (0,inf): 0  q(0)>0: True  leading coefficient>0: True
+m <= [8.5824517232418561243090774520532337, 8.5824517232418561243090774520611223]  below 8.5825: True

@@ -1,0 +1,32 @@
+== 1. type IIA. Units a' = 1, g^2 = g_D6^2 = (2pi)^4 g_s; G = 2 pi g_s a' I = g^2 I/(2pi)^3
+  symmetric neck Im z^3 = rho^3: sum of angles 1.0  area/rho^2 = 1.214325324  closed form B(1/6,1/2)/6 = 1.214325324
+  direct kinetic term: K'' = N1/(2g^2), N1 = 4pi rho/c = 5.1742191 ; from (3/2)mu/x: 5.1742191
+  brane angles (sum 1, KW: theta = 1-t)   I (string)   I_low (largest curvature at 0)   I_int (interpolation)   I/I_low   I/I_int
+   (0.333,0.333,0.333)    11.5194     4.5241    16.2237   2.546   0.710
+   (0.200,0.400,0.400)    11.1030     4.3244    15.5077   2.568   0.716
+   (0.300,0.300,0.400)    11.4354     4.4857    16.0863   2.549   0.711
+   (0.100,0.350,0.550)     9.7531     3.6901    13.2329   2.643   0.737
+   (0.100,0.450,0.450)     9.8939     3.7369    13.4007   2.648   0.738
+   (0.250,0.250,0.500)    11.0207     4.3025    15.4290   2.561   0.714
+   (0.200,0.300,0.500)    10.9105     4.2469    15.2297   2.569   0.716
+   (0.100,0.300,0.600)     9.5705     3.6287    13.0128   2.637   0.735
+   (0.200,0.200,0.600)    10.2778     3.9866    14.2964   2.578   0.719
+   (0.100,0.100,0.800)     7.6753     2.9389    10.5391   2.612   0.728
+   (0.050,0.150,0.800)     7.1397     2.6697     9.5739   2.674   0.746
+   (0.050,0.050,0.900)     5.5045     2.0982     7.5243   2.623   0.732
+   (0.020,0.490,0.490)     6.6864     2.2868     8.2008   2.924   0.815
+   (0.020,0.180,0.800)     5.8678     2.0749     7.4406   2.828   0.789
+   (0.010,0.010,0.980)     2.4734     0.9412     3.3751   2.628   0.733
+   (0.002,0.002,0.996)     1.1064     0.4210     1.5096   2.628   0.733
+  range of I/I_low: 2.546 - 2.924 ; of I/I_int: 0.710 - 0.815
+== 2. M-theory. Units M11 = 1: 2 kappa^2 = (2pi)^8, T_M2 = (2pi)^-2, T_M5 = (2pi)^-5; C = G/(8 pi^3)
+  regularised fibre volume / r0^3 = -2.745812173  closed form -pi c_M = -2.74581225
+  Dirac: T_M5 - 2pi/(2 kappa^2 T_M2) = 0.0
+  cone on CP^3 (zero section S^4) : K'' from the kinetic term / (4/3)mu/x = 1.0
+    C_low = 0.1881 (at r0 = 2.56/M11, membrane action 1.167)   C_int = 0.6943   C_int x (IIA ratio at the symmetric angles) = 0.493   C_low x (IIA ratio) = 0.479
+    weaker values of (mu - phi)/(2 mu^2) at larger r0: r0=3.0: C >= 0.150, r0=3.5: C >= 0.098, r0=4.0: C >= 0.063, r0=5.0: C >= 0.028, r0=6.0: C >= 0.014
+    n branes on each locus (cone/Z_n), (c1 + n c2)/(8 pi^3) for n = 1..5:  low [0.188, 0.149, 0.13, 0.119, 0.11]  scaled by the IIA ratio [0.479, 0.38, 0.332, 0.302, 0.28]
+  cone on SU(3)/U(1)^2 (zero section CP^2) : K'' from the kinetic term / (4/3)mu/x = 1.0
+    C_low = 0.2509 (at r0 = 2.56/M11, membrane action 1.167)   C_int = 0.9258   C_int x (IIA ratio at the symmetric angles) = 0.657   C_low x (IIA ratio) = 0.639
+    weaker values of (mu - phi)/(2 mu^2) at larger r0: r0=3.0: C >= 0.200, r0=3.5: C >= 0.130, r0=4.0: C >= 0.083, r0=5.0: C >= 0.037, r0=6.0: C >= 0.019
+    n branes on each locus (cone/Z_n), (c1 + n c2)/(8 pi^3) for n = 1..5:  low [0.251, 0.199, 0.174, 0.158, 0.147]  scaled by the IIA ratio [0.639, 0.507, 0.443, 0.402, 0.374]

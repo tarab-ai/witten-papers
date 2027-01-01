@@ -1,0 +1,47 @@
+1. Classes of functions.  F = C^3 as a function of w = z^3:  F'(0) = A^3, F''(0) = -6 a A^3.  Jensen's inequality:
+   F = sum of w/(1+s w), weights > 0 (Stieltjes type):  limit >= A (3a)^(-1/3)   10: 0.332   one field: 0.341
+   F' = sum of exp(-s w), weights > 0 (Bernstein):        limit >= A (6a)^(-1/3)   10: 0.264   one field: 0.271
+   F' >= 0 convex:                                         limit >= A (12a)^(-1/3)   10: 0.209   one field: 0.215
+   C increasing and only the first correction kept: C >= max = (3/4) A (4a)^(-1/3) = 0.2263 at z = 0.340 (10)
+2. Two-loop coefficient: C = A z (1 - a z^3 + c a^2 z^6 ...), form (1 + 6 a w + 9 b a^2 w^2)^(-1/6), c = 3.5 - 1.5 b (root form: c = 2)
+   c = -4.0   limit for the 10: 0.254   ratio to root form 0.765
+   c = -1.0   limit for the 10: 0.276   ratio to root form 0.833
+   c =  0.0   limit for the 10: 0.288   ratio to root form 0.868
+   c =  1.0   limit for the 10: 0.305   ratio to root form 0.918
+   c =  2.0   limit for the 10: 0.332   ratio to root form 1.000
+   c =  2.5   limit for the 10: 0.355   ratio to root form 1.070
+   c =  3.0   limit for the 10: 0.399   ratio to root form 1.201
+   c =  3.3   limit for the 10: 0.465   ratio to root form 1.399
+3. Calibration.  f = z (1 - a z^p ..) -> const.  ratio = limit/(p a)^(-1/p);  R3 = ratio^(p/3) is the ratio the same shape would give for p = 3
+   level 0 of p^2 + w^2 x^2 + x^4       p = 3   ratio 1.236   R3 = 1.236
+   level 2 of p^2 + w^2 x^2 + x^4       p = 3   ratio 1.208   R3 = 1.208
+   level 8 of p^2 + w^2 x^2 + x^4       p = 3   ratio 1.200   R3 = 1.200
+   level 0 of p^2 + w^2 x^2 + x^6       p = 4   ratio 1.446   R3 = 1.634
+   level 2 of p^2 + w^2 x^2 + x^6       p = 4   ratio 1.364   R3 = 1.512
+   level 8 of p^2 + w^2 x^2 + x^6       p = 4   ratio 1.324   R3 = 1.454
+   level 0 of p^2 + w^2 x^2 + x^8       p = 5   ratio 1.640   R3 = 2.280
+   level 2 of p^2 + w^2 x^2 + x^8       p = 5   ratio 1.494   R3 = 1.953
+   level 8 of p^2 + w^2 x^2 + x^8       p = 5   ratio 1.408   R3 = 1.768
+   x/(1+x)                              p = 1   ratio 1.000   R3 = 1.000
+   1 - exp(-x)                          p = 1   ratio 0.500   R3 = 0.794
+   tanh x                               p = 2   ratio 0.816   R3 = 0.874
+   erf                                  p = 2   ratio 0.724   R3 = 0.806
+   arctan                               p = 2   ratio 1.283   R3 = 1.180
+   coth x - 1/x (times 3)               p = 2   ratio 1.095   R3 = 1.063
+   I1/I0 (times 2)                      p = 2   ratio 1.000   R3 = 1.000
+   I2/I1 (times 4)                      p = 2   ratio 1.155   R3 = 1.101
+   sin of tanh-type: gd x               p = 2   ratio 0.907   R3 = 0.937
+   x/sqrt(1+x^2)                        p = 2   ratio 1.000   R3 = 1.000
+   <x^2> of exp(-w x^2/2 - x^4)         p = 2   ratio 1.656   R3 = 1.400
+   <x^2> of exp(-w x^2/2 - x^6)         p = 3   ratio 2.058   R3 = 2.058
+   21 functions: R3 from 0.794 to 2.280, median 1.200
+   harmonic map (../constant-c): ratio 0.813 for a constant ~ (2G)^(-2/3): R3 = 0.902
+   type IIA disc amplitude along pi(e,e,1-2e): not of this kind: the gradient ratio tan(2 pi e)/tan(pi e) changes with e, e ends at 1/2 and the amplitude goes back to 0 there.
+4. The other route for the cone on CP^3: bound 0.188 times (true value)/(bound) where the truth is known: type IIA 2.55-2.92 (../constant-c/moduli_metric.out)
+   harmonic map (small angles): bound 0.1073, true 0.2821, ratio 2.63
+   -> C(CP3) = 0.48 to 0.55;  root form 0.341 needs the ratio 1.82;  range of the note 0.27-0.42
+5. Meaning of z.  Local gradient at the point against the gradient far away, one charged field, q = 1
+   w_zz(0) = 2 mu (1 +4.19 z^3),  w_xx(0) = -mu (1 -4.32 z^3)
+   z from w_zz(0)               first coefficient 7.93 instead of 5.84, limit of the root form 0.308 instead of 0.341
+   z from w_xx(0)               first coefficient 3.68 instead of 5.84, limit of the root form 0.398 instead of 0.341
+   z from the geometric mean    first coefficient 5.09 instead of 5.84, limit of the root form 0.357 instead of 0.341

@@ -1,0 +1,10 @@
+density 6t^3/s^2+6s, atom 3t^2 : combination = (t - u)*(t**2 + t*u + u**2)   target t^3-u^3
+the density printed in the paper, (6t^3/s^2+6s)/5, atom 3t^2/5 : combination = (t - u)*(t**2 + t*u + u**2)/5   target t^3-u^3
+sum of g0K^3 s^2/14 over the combination = 3*t**4/4 * g0K^3  (paper: 3/4 t^4)
+Lap rho^-4 in dimension 7: coefficient -4
+S3xS3 homogeneous 10 pi/(27 sqrt3)       theta=0.6717775  m*theta^(1/7)=8.2415071
+S3xS3 inhomogeneous (Table 2)            theta=0.5929000  m*theta^(1/7)=8.0957575
+S6 inhomogeneous (Table 2)               theta=0.5752000  m*theta^(1/7)=8.0607810
+sine-cone / conifold 16/27               theta=0.5925926  m*theta^(1/7)=8.0951577
+1-1.0e-7                                 theta=0.9999999  m*theta^(1/7)=8.7234587
+1-2.9e-7                                 theta=0.9999997  m*theta^(1/7)=8.7234584

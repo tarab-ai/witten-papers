@@ -1,0 +1,7 @@
+Schwarzschild_10, coefficient of x^6: [  52920. 2030805. 2004345.]  -> I at alpha=1: [ 1924.36363636 73847.45454545 72885.27272727]  alpha=0: [ 1176. 45129. 44541.]
+case a: A-B = 0.02301, relative 1.5e-06 ; one scalar alone: change of I [433.3 340.8 339.8], change of a2 [0.00218 0.00172 0.00171]
+case b: A-B = -0.008267, relative 5.0e-07 ; one scalar alone: change of I [-387.9 -191.3 -190.1], change of a2 [-0.00196 -0.00096 -0.00096]
+case c: A-B = -7.973e-05, relative 1.8e-08 ; one scalar alone: change of I [88.5 27.8 27.6], change of a2 [0.00045 0.00014 0.00014]
+S1 and S2 together, cases a,b: changes of I [ 1815. -1087.]  change of a2 0.0037
+S1 and S2 together, cases a,c: changes of I [ 663. -181.]  change of a2 0.0024
+S1 and S2 together, cases b,c: changes of I [-1228.   414.]  change of a2 -0.0041

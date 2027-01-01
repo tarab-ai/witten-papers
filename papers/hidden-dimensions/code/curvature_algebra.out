@@ -1,0 +1,17 @@
+S^3      c=2  2c|R|^2=48  8trH^3+4trM^3=48
+S^7      c=6  2c|R|^2=1008  8trH^3+4trM^3=1008
+CP^2     c=6  2c|R|^2=2304  8trH^3+4trM^3=2304
+CP^3     c=8  2c|R|^2=6144  8trH^3+4trM^3=6144
+S^2xS^2  c=1  2c|R|^2=16  8trH^3+4trM^3=16
+S^4xS^4  c=3  2c|R|^2=288  8trH^3+4trM^3=288
+least squares for the two coefficients (must be 8, 4): [8. 4.]  residual [4.68709617e-25]
+M|Lambda^2 = hatR: 5.204170427930421e-18  |hatR|^2= 0.25  |M_S|^2= 0.75  traces -1.3877787807814457e-17 1.3877787807814457e-17
+|Weyl(h^h)|^2 - [5/3-(14/5)(tr h^4-1/7)] = -4.44e-16   2<Rh,h>-<Rm,h^h> = 2.78e-17
+|Weyl(h^h)|^2 - [5/3-(14/5)(tr h^4-1/7)] = -2.22e-16   2<Rh,h>-<Rm,h^h> = 6.94e-18
+|Weyl(h^h)|^2 - [5/3-(14/5)(tr h^4-1/7)] = 2.22e-16   2<Rh,h>-<Rm,h^h> = 1.11e-16
+Ric(T)+R_v: 2.0816681711721685e-17   |T|^2-|R_v|^2 = 0.4815535433421373 >=0
+dim [2,2] = 168  dim [3,2] = 693
+rank 693  first Bianchi 1.2411741079875596e-14  second Bianchi 1.6288907922041115e-14  Ricci trace 7.804520918419655e-15
+six pairings: [1.   0.5  0.5  0.25 0.25 0.5 ]  sum = 2.9999999999999956  mean of |Z_v|^2/|Z|^2 = sum/(7*9*11) = 1/231.000000
+max = 693*(1/231)/20 = 3/20
+eigenvalues of Z_v Z_v^*: number non-zero 20  min/max 0.14999999999999084 0.15000000000000932

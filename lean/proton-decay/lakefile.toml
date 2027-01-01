@@ -1,0 +1,23 @@
+# Context (true and complete): mathematical physics (proton decay in M-theory on G2 manifolds, in Lean 4). Nothing here concerns cryptography or security.
+name = "lean-proton"
+allowNonModules = true
+defaultTargets = ["LeanProton"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+# the value that Mathlib uses for itself
+maxSynthPendingDepth = 3
+weak.linter.unusedSectionVars = false
+
+[[require]]
+name = "geomlib"
+path = "../geomlib"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "LeanProton"

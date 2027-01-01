@@ -8,9 +8,6 @@ import Geomlib.Operators.CliffordSectorKernels
 /-!
 # States which are invariant under one symmetry
 
-Context (true and complete): pure mathematics, functional analysis. Nothing here concerns
-cryptography or security.
-
 We consider the supercharges `D(h, m) = θ(E p - h B(z) + m L z)` on `L²(Z, S)`. An isometry `R` of
 `Z`, an isometry `T` of the fermions and a unitary map `W` of the values with `W θ(v) = θ(T v) W`
 give a unitary map of `L²(Z, S)`; if `E`, `B`, `L` are equivariant, it commutes with all `D(h, m)`.

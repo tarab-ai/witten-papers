@@ -1,0 +1,5 @@
+degree 2: |Om| 1.27, n Om - flow: 8.9e-16
+degree 4: |Om| 4.03, n Om - flow: 8.9e-15
+degree 6: |Om| 8.14, n Om - flow: 3.2e-14
+degree 8: |Om| 25.7, n Om - flow: 3.0e-13
+sdet by degree: {0: 1.0, 2: 1.092e-17, 4: 2.773, 6: 8.439e-16, 8: 14.42}  entries {0: 1, 2: 8, 4: 28, 6: 289, 8: 90}  0 s

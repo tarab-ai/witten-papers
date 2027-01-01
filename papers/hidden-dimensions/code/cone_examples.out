@@ -1,0 +1,14 @@
+EH at the bolt: -1/2 Lap|Rm|^2 = 9216   divided by |Rm|^3 = sqrt(6)/2 1.224744871391589
+type D tensor, sign 1 : Bianchi/Ricci 0.0 0.0  cubic/|R|^3 = 1.2247448713915894  sqrt(3/2) = 1.224744871391589
+type D tensor, sign -1 : Bianchi/Ricci 0.0 0.0  cubic/|R|^3 = -1.2247448713915894  sqrt(3/2) = 1.224744871391589
+|grad Rm|^2 on EH = 1/2 Lap|Rm|^2 + cubic, with cubic = sqrt(3/2)|Rm|^3: 23040*(r - 1)*(r + 1)*(r**2 + 1)/r**18
+S3xS3     E=1.66667  |Rm_cone| at rho=1: K=10.95445  cubic/K^3=1.09545  (lower bound for K: 6/3.3272=1.8033, with sqrt(3/2): 4.8990)  need cubic/K^3*K>=6: 12.0000
+  S3xS3: vol(Z)/vol(S^6) = 0.6717775423089705  (closed form 10*sqrt(3)*...?) ratio^2 = 0.4512850663506806
+SU3/T2    E=2.50000  |Rm_cone| at rho=1: K=14.69694  cubic/K^3=0.81650  (lower bound for K: 6/3.3272=1.8033, with sqrt(3/2): 4.8990)  need cubic/K^3*K>=6: 12.0000
+CP3       E=2.50000  |Rm_cone| at rho=1: K=10.95445  cubic/K^3=1.09545  (lower bound for K: 6/3.3272=1.8033, with sqrt(3/2): 4.8990)  need cubic/K^3*K>=6: 12.0000
+  CP3 through the twistor fibration: E=12-4t=4/t+4t at t=1/2: 10; vol=pi^3/12; ratio = 5/8 ;  SU3/T2: base CP^2 has 3/4 of the volume of S^4(1/2): 15/32
+R^7/E7 (minimum 2, covolume sqrt2) : inj at V=omega = 0.8400843663249232   m = 8.085886490676826
+R^7/E7* (minimum 3/2, covolume 1/sqrt2) : inj at V=omega = 0.8032631047029256   m = 8.456540315277795
+bound for Lambda=0: 2^(-1/2)(9/2)^(1/7) = 0.8765992112855737
+functions 1/180  1-forms -2/45  spinors -7/180  7560*11/7 = 11880.0 ; Gray-Vanhecke 360*9*11/3 = 11880.0
+P7(nu^u) norm ratio: 0.3333333333333333

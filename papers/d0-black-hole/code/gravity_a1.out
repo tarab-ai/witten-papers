@@ -1,0 +1,13 @@
+winding sum / [-(E-A2)^3(E-9A2)/(12288 pi^5)] = 1
+Str 1 = 0.0
+random product of 2 generators: Str/size = 3.207918620246296e-16
+random product of 4 generators: Str/size = 4.409309960907296e-16
+random product of 6 generators: Str/size = 8.564264458864868e-16
+random product of 8 generators: Str/size = 0.15128901096504235
+Ricci = 0.0
+Schwarzschild : Str E^4 / (48 W) = 1.0
+random Ricci-flat 1 : Str E^4 / (48 W) = 0.9999999999999368
+random Ricci-flat 2 : Str E^4 / (48 W) = 0.9999999999998146
+Q = -3190668.83789064  paper: -3190668.837890625  without the gauge field: 26127360.0
+a0 = 7.407166148768201
+F coefficient = 3.437605865462927  a1 = (1-23/5) F1 = -12.375381115666537  paper: -12.375

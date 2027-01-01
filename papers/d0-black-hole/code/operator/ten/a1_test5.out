@@ -1,0 +1,9 @@
+x=0.0469  K=(1.0, 1.0): 20.907002+7e-16j (quadrature 3e-08) light-cone 0.17158048; K=(0.5, 1.0): 0.39374995+2e-16j (quadrature 2e-15) light-cone 0.18176581; K=(0.8, 1.0): 2.6724953+4e-16j (quadrature 1e-15) light-cone 0.40086865; K=(0.0, 1.0): 0.12725942+0e+00j (quadrature 5e-15) light-cone 0.12725942  13 s
+x=0.2308  K=(1.0, 1.0): 116.31331-1e-13j (quadrature 2e-13) light-cone 9.2093499; K=(0.5, 1.0): 40.076886-3e-15j (quadrature 4e-16) light-cone 80.335537; K=(0.8, 1.0): 23.422527-2e-14j (quadrature 5e-15) light-cone 69.207798; K=(0.0, 1.0): 74.525984+0e+00j (quadrature 5e-15) light-cone 74.525984  13 s
+x=0.5000  K=(1.0, 1.0): 94.949245-3e-13j (quadrature 1e-13) light-cone 63.63961; K=(0.5, 1.0): 882.16712-2e-14j (quadrature 1e-15) light-cone 1211.7119; K=(0.8, 1.0): 187.9619-1e-13j (quadrature 6e-14) light-cone 437.76543; K=(0.0, 1.0): 1642.5+0e+00j (quadrature 5e-15) light-cone 1642.5  15 s
+x=0.7692  K=(1.0, 1.0): 29.897845+4e-13j (quadrature 6e-12) light-cone 186.83129; K=(0.5, 1.0): 4707.5248+4e-14j (quadrature 8e-15) light-cone 4806.3322; K=(0.8, 1.0): 1070.2202+7e-14j (quadrature 3e-14) light-cone 1027.7895; K=(0.0, 1.0): 9201.5444+0e+00j (quadrature 5e-15) light-cone 9201.5444  16 s
+x=0.9531  K=(1.0, 1.0): 34.449254+3e-12j (quadrature 7e-12) light-cone 319.25462; K=(0.5, 1.0): 10581.495+1e-12j (quadrature 2e-15) light-cone 9102.5125; K=(0.8, 1.0): 2444.1217+2e-12j (quadrature 7e-14) light-cone 1534.4764; K=(0.0, 1.0): 21685.072+0e+00j (quadrature 5e-15) light-cone 21685.072  17 s
+K=(1.0,1.0): integral SO(10) gauge 29.9781636   light-cone 30   ratio 0.99927212
+K=(0.5,1.0): integral SO(10) gauge 735.8844036   light-cone 735.884321   ratio 1.000000112
+K=(0.8,1.0): integral SO(10) gauge 169.3349051   light-cone 169.3590401   ratio 0.9998574923
+K=(0.0,1.0): integral SO(10) gauge 1459.998826   light-cone 1459.998826   ratio 1

@@ -1,0 +1,56 @@
+== A. Green function on S^3/Z_n (radius 1), X boson with holonomy exp(2 pi i r/n)
+  n=2 closed form cot(x)/4pi, max error 3.9968040844473105e-15
+  Laplacian away from the source (should be 0): ['4.6e-10', '1.1e-07', '8.9e-07', '9.9e-09']
+  n= 2 r=1: regular part at P=P' x V^(1/3) = +0.000-3e-18i ; circle S1 to circle S2: 0e+00
+  n= 4 r=1: regular part at P=P' x V^(1/3) = +0.000+7e-18i ; circle S1 to circle S2: 0e+00
+  n= 6 r=1: regular part at P=P' x V^(1/3) = +0.068+0e+00i ; circle S1 to circle S2: 0e+00
+  n= 8 r=1: regular part at P=P' x V^(1/3) = +0.152+2e-17i ; circle S1 to circle S2: 0e+00
+  n= 8 r=3: regular part at P=P' x V^(1/3) = -0.152+3e-17i ; circle S1 to circle S2: 0e+00
+  n=12 r=1: regular part at P=P' x V^(1/3) = +0.336+8e-17i ; circle S1 to circle S2: 0e+00
+  n=12 r=5: regular part at P=P' x V^(1/3) = -0.228-1e-16i ; circle S1 to circle S2: 0e+00
+== B. size of the amplitudes, relative to the one at a single point
+  F_loc V^(1/3): {'IIA, I=7': 0.259, 'IIA, I=11.5': 0.427, 'M, C=1': 1.462}
+  n= 2 IIA, I=7   : x anywhere on Q: median 0.29, 90% below 0.89, P(x<1)=0.922 | both on the circle S1: smallest possible 0.00, median 0.66
+  n= 2 IIA, I=11.5: x anywhere on Q: median 0.18, 90% below 0.54, P(x<1)=0.977 | both on the circle S1: smallest possible 0.00, median 0.40
+  n= 2 M, C=1     : x anywhere on Q: median 0.05, 90% below 0.16, P(x<1)=0.999 | both on the circle S1: smallest possible 0.00, median 0.12
+  n= 4 IIA, I=7   : x anywhere on Q: median 0.47, 90% below 0.97, P(x<1)=0.908 | both on the circle S1: smallest possible 0.74, median 1.28
+  n= 4 IIA, I=11.5: x anywhere on Q: median 0.28, 90% below 0.59, P(x<1)=0.976 | both on the circle S1: smallest possible 0.45, median 0.78
+  n= 4 M, C=1     : x anywhere on Q: median 0.08, 90% below 0.17, P(x<1)=0.999 | both on the circle S1: smallest possible 0.13, median 0.23
+  n= 6 IIA, I=7   : x anywhere on Q: median 0.49, 90% below 1.03, P(x<1)=0.887 | both on the circle S1: smallest possible 1.08, median 1.59
+  n= 6 IIA, I=11.5: x anywhere on Q: median 0.33, 90% below 0.68, P(x<1)=0.974 | both on the circle S1: smallest possible 0.72, median 1.05
+  n= 6 M, C=1     : x anywhere on Q: median 0.11, 90% below 0.22, P(x<1)=0.999 | both on the circle S1: smallest possible 0.23, median 0.34
+  n= 8 IIA, I=7   : x anywhere on Q: median 0.47, 90% below 1.02, P(x<1)=0.892 | both on the circle S1: smallest possible 1.25, median 1.72
+  n= 8 IIA, I=11.5: x anywhere on Q: median 0.34, 90% below 0.73, P(x<1)=0.974 | both on the circle S1: smallest possible 0.89, median 1.23
+  n= 8 M, C=1     : x anywhere on Q: median 0.12, 90% below 0.26, P(x<1)=0.999 | both on the circle S1: smallest possible 0.32, median 0.44
+  n=12 IIA, I=7   : x anywhere on Q: median 0.43, 90% below 0.94, P(x<1)=0.920 | both on the circle S1: smallest possible 1.38, median 1.80
+  n=12 IIA, I=11.5: x anywhere on Q: median 0.33, 90% below 0.73, P(x<1)=0.971 | both on the circle S1: smallest possible 1.08, median 1.41
+  n=12 M, C=1     : x anywhere on Q: median 0.14, 90% below 0.31, P(x<1)=0.999 | both on the circle S1: smallest possible 0.46, median 0.60
+== C. ratios of decay rates
+  four dimensions, SU(5):    nu pi+/e+ pi0 = 0.36   mu+ K0/e+ pi0 = 0.122   polarisation 0.61
+  four dimensions, SO(10) with equal masses (x=2): 0.92, 0.188, 0.02
+  n= 2 IIA, I=7    anywhere: nu/e 0.038 (0.003-0.201)  muK/e 0.0206 (0.0043-0.0785)  pol 0.96
+  n= 2 IIA, I=7    on S1   : nu/e 0.174 (0.013-1.158)  muK/e 0.0998 (0.0109-1.2853)  pol 0.82
+  n= 2 IIA, I=11.5 anywhere: nu/e 0.014 (0.001-0.078)  muK/e 0.0078 (0.0017-0.0298)  pol 0.99
+  n= 2 IIA, I=11.5 on S1   : nu/e 0.070 (0.005-0.697)  muK/e 0.0477 (0.0056-0.5973)  pol 0.93
+  n= 2 M, C=1      anywhere: nu/e 0.001 (0.000-0.007)  muK/e 0.0007 (0.0001-0.0027)  pol 1.00
+  n= 2 M, C=1      on S1   : nu/e 0.006 (0.000-0.084)  muK/e 0.0045 (0.0006-0.0547)  pol 0.99
+  n= 4 IIA, I=7    anywhere: nu/e 0.095 (0.022-0.253)  muK/e 0.0387 (0.0147-0.0944)  pol 0.90
+  n= 4 IIA, I=7    on S1   : nu/e 0.526 (0.242-1.502)  muK/e 0.2487 (0.0657-2.7702)  pol 0.44
+  n= 4 IIA, I=11.5 anywhere: nu/e 0.036 (0.008-0.106)  muK/e 0.0149 (0.0057-0.0363)  pol 0.96
+  n= 4 IIA, I=11.5 on S1   : nu/e 0.236 (0.097-1.112)  muK/e 0.1185 (0.0323-1.3029)  pol 0.75
+  n= 4 M, C=1      anywhere: nu/e 0.003 (0.001-0.009)  muK/e 0.0013 (0.0005-0.0032)  pol 1.00
+  n= 4 M, C=1      on S1   : nu/e 0.023 (0.009-0.216)  muK/e 0.0133 (0.0037-0.1332)  pol 0.98
+  n=12 IIA, I=7    anywhere: nu/e 0.080 (0.018-0.247)  muK/e 0.0345 (0.0126-0.0864)  pol 0.92
+  n=12 IIA, I=7    on S1   : nu/e 0.824 (0.613-1.532)  muK/e 0.3452 (0.1265-2.2145)  pol 0.13
+  n=12 IIA, I=11.5 anywhere: nu/e 0.050 (0.011-0.161)  muK/e 0.0218 (0.0079-0.0533)  pol 0.95
+  n=12 IIA, I=11.5 on S1   : nu/e 0.605 (0.427-1.366)  muK/e 0.2481 (0.1097-1.6416)  pol 0.36
+  n=12 M, C=1      anywhere: nu/e 0.009 (0.002-0.030)  muK/e 0.0040 (0.0015-0.0099)  pol 0.99
+  n=12 M, C=1      on S1   : nu/e 0.149 (0.095-0.625)  muK/e 0.0657 (0.0320-0.4158)  pol 0.84
+== D. four dimensions: smallest Gamma(nu pi+)/Gamma(e+ pi0 + mu+ pi0) for every mixing (symmetric up-quark matrix)
+  SU(5) bosons only:      0.362
+  SO(10)-type bosons too, not lighter than the SU(5) ones: 0.35
+== E. lifetime of p -> pi0 e+ in the M-theory case, and what the present limit says about C
+  check, four dimensions, M_X = 2e16 GeV: 2.7e+36 years
+  L= 8: {'IIA, I=7': '3.2e+36', 'IIA, I=11.5': '1.2e+36', 'M, C=1': '1.0e+35'}  limit 2.4e34 gives C < 2.04
+  L=16: {'IIA, I=7': '1.3e+36', 'IIA, I=11.5': '4.7e+35', 'M, C=1': '4.0e+34'}  limit 2.4e34 gives C < 1.29
+  L=48: {'IIA, I=7': '2.9e+35', 'IIA, I=11.5': '1.1e+35', 'M, C=1': '9.2e+33'}  limit 2.4e34 gives C < 0.62

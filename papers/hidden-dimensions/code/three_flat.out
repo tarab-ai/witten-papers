@@ -1,0 +1,18 @@
+n=3 K=800: reflected part on 109 pairs (s,u): |mass - psi[-1,c*]| <= 7.5e-03, |mean - mean psi[-1,c*]| <= 4.9e-03, convex-order excess 4.9e-03, max cbar - c_E = -4.27e-03 at (s,u,r-r_f) = (np.float64(0.5), np.float64(0.55), np.float64(0.05))
+n=3 K=1600: reflected part on 109 pairs (s,u): |mass - psi[-1,c*]| <= 4.1e-03, |mean - mean psi[-1,c*]| <= 2.6e-03, convex-order excess 2.6e-03, max cbar - c_E = -4.41e-03 at (s,u,r-r_f) = (np.float64(0.5), np.float64(0.55), np.float64(0.05))
+n=3 K=3200: reflected part on 109 pairs (s,u): |mass - psi[-1,c*]| <= 2.3e-03, |mean - mean psi[-1,c*]| <= 1.4e-03, convex-order excess 1.4e-03, max cbar - c_E = -4.48e-03 at (s,u,r-r_f) = (np.float64(0.5), np.float64(0.55), np.float64(0.05))
+   n=3 K=3200 (s,u)=(0.6,0.6): reflected mass 0.55528 (psi: 0.55556); LP least violation of a coupling with c <= c_E(r): 7.24e-03
+   n=3 K=3200 (s,u)=(0.6,0.9): reflected mass 0.92582 (psi: 0.92593); LP least violation of a coupling with c <= c_E(r): 7.12e-03
+   n=3 K=3200 (s,u)=(0.8,0.8): reflected mass 0.93742 (psi: 0.93750); LP least violation of a coupling with c <= c_E(r): 7.00e-03
+   n=3 K=3200 (s,u)=(0.9,0.9): reflected mass 0.98763 (psi: 0.98765); LP least violation of a coupling with c <= c_E(r): 6.89e-03
+   n=3 K=3200 (s,u)=(0.55,1.0): reflected mass 0.99980 (psi: 1.00000); LP least violation of a coupling with c <= c_E(r): 7.04e-03
+   n=3 K=3200 (s,u)=(1.0,1.0): reflected mass 1.00000 (psi: 1.00000); LP least violation of a coupling with c <= c_E(r): 6.78e-03
+n=7 K=800: reflected part on 109 pairs (s,u): |mass - psi[-1,c*]| <= 7.4e-04, |mean - mean psi[-1,c*]| <= 2.8e-03, convex-order excess 2.8e-03, max cbar - c_E = 1.04e-03 at (s,u,r-r_f) = (np.float64(0.2), np.float64(0.85), np.float64(0.0))
+n=7 K=1600: reflected part on 109 pairs (s,u): |mass - psi[-1,c*]| <= 3.7e-04, |mean - mean psi[-1,c*]| <= 1.4e-03, convex-order excess 1.4e-03, max cbar - c_E = 5.21e-04 at (s,u,r-r_f) = (np.float64(0.2), np.float64(0.85), np.float64(0.0))
+n=7 K=3200: reflected part on 109 pairs (s,u): |mass - psi[-1,c*]| <= 1.9e-04, |mean - mean psi[-1,c*]| <= 6.9e-04, convex-order excess 6.9e-04, max cbar - c_E = 2.60e-04 at (s,u,r-r_f) = (np.float64(0.2), np.float64(0.85), np.float64(0.0))
+   n=7 K=3200 (s,u)=(0.6,0.6): reflected mass 0.60332 (psi: 0.60331); LP least violation of a coupling with c <= c_E(r): 2.37e-02
+   n=7 K=3200 (s,u)=(0.6,0.9): reflected mass 0.99637 (psi: 0.99637); LP least violation of a coupling with c <= c_E(r): 1.43e-02
+   n=7 K=3200 (s,u)=(0.8,0.8): reflected mass 0.99778 (psi: 0.99778); LP least violation of a coupling with c <= c_E(r): 1.29e-02
+   n=7 K=3200 (s,u)=(0.9,0.9): reflected mass 0.99998 (psi: 0.99998); LP least violation of a coupling with c <= c_E(r): 7.19e-03
+   n=7 K=3200 (s,u)=(0.55,1.0): reflected mass 1.00000 (psi: 1.00000); LP least violation of a coupling with c <= c_E(r): 5.98e-03
+   n=7 K=3200 (s,u)=(1.0,1.0): reflected mass 1.00000 (psi: 1.00000); LP least violation of a coupling with c <= c_E(r): 3.10e-03

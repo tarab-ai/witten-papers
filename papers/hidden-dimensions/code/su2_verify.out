@@ -1,0 +1,34 @@
+n=7 (S3xS3xR)/<Q8xQ8,(w,w,t)>: eigenvalues [np.float64(47.999952), np.float64(48.0)]  m = 7.9426952877915005  closed form 48^(1/2)(pi^4/16*2pi/216^(1/2))^(1/7) = 7.942699259142122
+   with (w,w^-1,t): [np.float64(47.999952), np.float64(48.0)]
+n=6 (S3xS3)/G192:  [(48, 0, 6), (48, 4, 4), (48, 6, 0)]  lambda1 V^(1/3) = 60.77066496460796
+n=4 (S3xR)/<2T,(o,t)>: eigenvalues [np.float64(80.0)]  m = 7.353063884707269
+
+homogeneous and symmetric spaces: name, n, lambda1, V, m
+  S^2                          n=2   2.0000     12.56637  lambda V^(2/n)=  25.1327  m=5.0133
+  RP^2                         n=2   6.0000      6.28319  lambda V^(2/n)=  37.6991  m=6.1400
+  S^3                          n=3   3.0000     19.73921  lambda V^(2/n)=  21.9116  m=4.6810
+  RP^3                         n=3   8.0000      9.86960  lambda V^(2/n)=  36.8092  m=6.0671
+  S^4                          n=4   4.0000     26.31895  lambda V^(2/n)=  20.5208  m=4.5300
+  RP^4                         n=4  10.0000     13.15947  lambda V^(2/n)=  36.2760  m=6.0230
+  S^7                          n=7   7.0000     32.46970  lambda V^(2/n)=  18.9212  m=4.3499
+  RP^7                         n=7  16.0000     16.23485  lambda V^(2/n)=  35.4783  m=5.9564
+  CP^2                         n=4  12.0000      4.93480  lambda V^(2/n)=  26.6573  m=5.1631
+  S^2xS^2                      n=4   2.0000    157.91367  lambda V^(2/n)=  25.1327  m=5.0133
+  CP^3                         n=6  16.0000      5.16771  lambda V^(2/n)=  27.6622  m=5.2595
+  vol SU(3):  8480.666274629119  fibration: 8480.666274629119
+  SU(3)/U(1)_1,1 normal        n=7   6.0000    551.02903  lambda V^(2/n)=  36.4203  m=6.0349
+  SU(3)/U(1)_1,0 normal        n=7   2.6667    954.41028  lambda V^(2/n)=  18.9375  m=4.3517
+  SU(3)/U(1)_1,2 normal        n=7   6.0000    360.73318  lambda V^(2/n)=  32.2683  m=5.6805
+  SU(3)/U(1)_2,3 normal        n=7   6.0000    218.95673  lambda V^(2/n)=  27.9785  m=5.2895
+  V_5,2 = SO(5)/SO(3) normal   n=7   4.0000    519.51515  lambda V^(2/n)=  23.8751  m=4.8862
+  V_5,2 / +-1                  n=7   6.0000    259.75758  lambda V^(2/n)=  29.3784  m=5.4202
+  quintic, Fermat (literature) n=6  41.1000      1.00000  lambda V^(2/n)=  41.1000  m=6.4109
+  T^4/Z2 with D4 (K3 limit)    n=4  55.8309      0.50000  lambda V^(2/n)=  39.4784  m=6.2832
+  G40 distinct elements 40  min|det(1-g)| 1.0  invariants by degree [np.float64(0.0), np.float64(-0.0), np.float64(-0.0), np.float64(17.0), np.float64(-0.0), np.float64(62.0), np.float64(0.0), np.float64(252.0)]
+  S^7/G40                      n=7  40.0000      0.81174  lambda V^(2/n)=  37.6860  m=6.1389
+  bound S^7/G, G irreducible, |G|>=17, lambda1<=40: m <= 6.937085394252249
+
+products: K3 x T^3 with any Ricci-flat K3: m <= 7.39045115552191 ;  Kummer limit: 6.602098673407317
+(S^3xR^4)/G', G' in SU(2)xR^4: 2I 7.311058677904393  2O 7.848490475275932  2T 8.230141404742522  2D_n, n>=3 8.161191065120434  U(1) 7.545246903857377  Q8 with K=C4 7.832585683485471  Q8, K=+-1 refined 7.9654929520135545
+n=2: 8pi, 12pi, 4pi^2 (flat Klein bottle), 8pi^2/sqrt3 = 25.132741228718345 37.69911184307752 39.47841760435743 45.58575006211245
+  flat Klein bottle, scan over the shape a/b: (np.float64(39.47841760435743), np.float64(2.0))

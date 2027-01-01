@@ -1,0 +1,64 @@
+n=3 (s,u)=(0.6,0.6): r_f = 0.800, c_* = 0.11111, (c_*-1)/2 = -0.44444, c_E(1) = -0.38889
+   r - r_f = 0.002: density / Euclidean = 1.9879, cbar = -0.43980, c_E = 0.10666
+   r - r_f = 0.005: density / Euclidean = 2.0041, cbar = -0.44270, c_E = 0.09997
+   r - r_f = 0.01: density / Euclidean = 2.0173, cbar = -0.44360, c_E = 0.08875
+   r - r_f = 0.02: density / Euclidean = 2.0391, cbar = -0.44407, c_E = 0.06611
+   r - r_f = 0.05: density / Euclidean = 2.1022, cbar = -0.44435, c_E = -0.00347
+   r - r_f = 0.1: density / Euclidean = 2.2102, cbar = -0.44445, c_E = -0.12500
+   LP 100 r-bins x 201 angles: least violation conservative 1.81e-02, liberal 9.67e-03
+   LP 200 r-bins x 401 angles: least violation conservative 9.38e-03, liberal 5.15e-03
+   LP 400 r-bins x 801 angles: least violation conservative 4.82e-03, liberal 2.74e-03
+n=3 (s,u)=(0.8,0.8): r_f = 0.400, c_* = 0.87500, (c_*-1)/2 = -0.06250, c_E(1) = 0.21875
+   r - r_f = 0.002: density / Euclidean = 1.9879, cbar = -0.05474, c_E = 0.87375
+   r - r_f = 0.005: density / Euclidean = 2.0041, cbar = -0.05959, c_E = 0.87186
+   r - r_f = 0.01: density / Euclidean = 2.0173, cbar = -0.06108, c_E = 0.86867
+   r - r_f = 0.02: density / Euclidean = 2.0392, cbar = -0.06183, c_E = 0.86219
+   r - r_f = 0.05: density / Euclidean = 2.1022, cbar = -0.06228, c_E = 0.84180
+   r - r_f = 0.1: density / Euclidean = 2.2103, cbar = -0.06242, c_E = 0.80469
+   r - r_f = 0.2: density / Euclidean = 2.4428, cbar = -0.06249, c_E = 0.71875
+   LP 100 r-bins x 201 angles: least violation conservative 1.36e-02, liberal 9.03e-03
+   LP 200 r-bins x 401 angles: least violation conservative 7.03e-03, liberal 4.85e-03
+   LP 400 r-bins x 801 angles: least violation conservative 3.58e-03, liberal 2.54e-03
+n=3 (s,u)=(0.6,0.9): r_f = 0.500, c_* = 0.85185, (c_*-1)/2 = -0.07407, c_E(1) = 0.15741
+   r - r_f = 0.002: density / Euclidean = 1.9879, cbar = -0.06642, c_E = 0.85000
+   r - r_f = 0.005: density / Euclidean = 2.0041, cbar = -0.07121, c_E = 0.84720
+   r - r_f = 0.01: density / Euclidean = 2.0173, cbar = -0.07269, c_E = 0.84250
+   r - r_f = 0.02: density / Euclidean = 2.0391, cbar = -0.07343, c_E = 0.83296
+   r - r_f = 0.05: density / Euclidean = 2.1021, cbar = -0.07387, c_E = 0.80324
+   r - r_f = 0.1: density / Euclidean = 2.2102, cbar = -0.07401, c_E = 0.75000
+   r - r_f = 0.2: density / Euclidean = 2.4428, cbar = -0.07407, c_E = 0.62963
+   LP 100 r-bins x 201 angles: least violation conservative 1.56e-02, liberal 1.01e-02
+   LP 200 r-bins x 401 angles: least violation conservative 7.82e-03, liberal 5.15e-03
+   LP 400 r-bins x 801 angles: least violation conservative 3.95e-03, liberal 2.64e-03
+n=7 (s,u)=(0.6,0.6): r_f = 0.800, c_* = 0.11111, (c_*-1)/2 = -0.44444, c_E(1) = -0.38889
+   r - r_f = 0.002: density / Euclidean = 1.0001, cbar = 0.10652, c_E = 0.10666
+   r - r_f = 0.005: density / Euclidean = 1.0005, cbar = 0.09936, c_E = 0.09997
+   r - r_f = 0.01: density / Euclidean = 1.0021, cbar = 0.08653, c_E = 0.08875
+   r - r_f = 0.02: density / Euclidean = 1.0083, cbar = 0.05782, c_E = 0.06611
+   r - r_f = 0.05: density / Euclidean = 1.0543, cbar = -0.04659, c_E = -0.00347
+   r - r_f = 0.1: density / Euclidean = 1.2446, cbar = -0.23727, c_E = -0.12500
+   LP 100 r-bins x 201 angles: least violation conservative 2.99e-02, liberal 1.61e-02
+   LP 200 r-bins x 401 angles: least violation conservative 1.51e-02, liberal 8.27e-03
+   LP 400 r-bins x 801 angles: least violation conservative 7.56e-03, liberal 4.18e-03
+n=7 (s,u)=(0.8,0.8): r_f = 0.400, c_* = 0.87500, (c_*-1)/2 = -0.06250, c_E(1) = 0.21875
+   r - r_f = 0.002: density / Euclidean = 1.0001, cbar = 0.87344, c_E = 0.87375
+   r - r_f = 0.005: density / Euclidean = 1.0007, cbar = 0.87045, c_E = 0.87186
+   r - r_f = 0.01: density / Euclidean = 1.0027, cbar = 0.86358, c_E = 0.86867
+   r - r_f = 0.02: density / Euclidean = 1.0103, cbar = 0.84361, c_E = 0.86219
+   r - r_f = 0.05: density / Euclidean = 1.0561, cbar = 0.75044, c_E = 0.84180
+   r - r_f = 0.1: density / Euclidean = 1.1852, cbar = 0.55935, c_E = 0.80469
+   r - r_f = 0.2: density / Euclidean = 1.5643, cbar = 0.25505, c_E = 0.71875
+   LP 100 r-bins x 201 angles: least violation conservative 2.99e-03, liberal 1.08e-03
+   LP 200 r-bins x 401 angles: least violation conservative 1.31e-03, liberal 5.97e-04
+   LP 400 r-bins x 801 angles: least violation conservative 5.71e-04, liberal 2.87e-04
+n=7 (s,u)=(0.6,0.9): r_f = 0.500, c_* = 0.85185, (c_*-1)/2 = -0.07407, c_E(1) = 0.15741
+   r - r_f = 0.002: density / Euclidean = 1.0002, cbar = 0.84954, c_E = 0.85000
+   r - r_f = 0.005: density / Euclidean = 1.0011, cbar = 0.84505, c_E = 0.84720
+   r - r_f = 0.01: density / Euclidean = 1.0042, cbar = 0.83473, c_E = 0.84250
+   r - r_f = 0.02: density / Euclidean = 1.0156, cbar = 0.80546, c_E = 0.83296
+   r - r_f = 0.05: density / Euclidean = 1.0798, cbar = 0.67976, c_E = 0.80324
+   r - r_f = 0.1: density / Euclidean = 1.2446, cbar = 0.45675, c_E = 0.75000
+   r - r_f = 0.2: density / Euclidean = 1.6859, cbar = 0.15932, c_E = 0.62963
+   LP 100 r-bins x 201 angles: least violation conservative 4.23e-03, liberal 1.74e-03
+   LP 200 r-bins x 401 angles: least violation conservative 1.93e-03, liberal 8.73e-04
+   LP 400 r-bins x 801 angles: least violation conservative 8.33e-04, liberal 4.40e-04

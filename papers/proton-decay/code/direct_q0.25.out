@@ -1,0 +1,26 @@
+gradients (1, 0.250, -1.250), steps 0.150, 0.500
+k1 = 1.9816636
+  R = 2  A (order X,   without u1 tadpole): integral dt H/t^2 = 0.1223793   (tails 5.28e-04, 9.99e-05; exponent at small t 0.500, at large t -1.550)
+  R = 2  B (order X^2, without u2 tadpole): integral dt H/t^2 = -0.0636761   (tails -4.45e-04, -3.92e-05; exponent at small t 0.494, at large t -1.531)
+     t = 4.540e-05  H_X/t = +2.99734381e-04   H_XX/t = -2.51483719e-04   largest single piece 1.30e+01
+     t = 2.035e-04  H_X/t = +6.34506367e-04   H_XX/t = -5.26127697e-04   largest single piece 6.14e+00
+     t = 9.119e-04  H_X/t = +1.34295253e-03   H_XX/t = -1.08682452e-03   largest single piece 2.90e+00
+     t = 4.087e-03  H_X/t = +2.84020609e-03   H_XX/t = -2.18919773e-03   largest single piece 1.37e+00
+     t = 1.832e-02  H_X/t = +5.98582390e-03   H_XX/t = -4.20759880e-03   largest single piece 6.49e-01
+     t = 8.208e-02  H_X/t = +1.24130015e-02   H_XX/t = -7.47592103e-03   largest single piece 3.10e-01
+     t = 3.679e-01  H_X/t = +2.36981613e-02   H_XX/t = -1.17210466e-02   largest single piece 1.50e-01
+     t = 1.649e+00  H_X/t = +2.74041361e-02   H_XX/t = -1.21062364e-02   largest single piece 7.11e-02
+     t = 7.389e+00  H_X/t = +6.27140420e-03   H_XX/t = -2.47671749e-03   largest single piece 7.10e-02
+     t = 3.312e+01  H_X/t = +4.94943880e-04   H_XX/t = -1.90921829e-04   largest single piece 3.19e-01
+  R = 3  A (order X,   without u1 tadpole): integral dt H/t^2 = 0.4895170   (tails 2.11e-03, 4.00e-04; exponent at small t 0.500, at large t -1.550)
+  R = 3  B (order X^2, without u2 tadpole): integral dt H/t^2 = -0.3613375   (tails -2.89e-03, -3.09e-04; exponent at small t 0.493, at large t -1.484)
+     t = 4.540e-05  H_X/t = +1.19893753e-03   H_XX/t = -1.62756412e-03   largest single piece 5.20e+01
+     t = 2.035e-04  H_X/t = +2.53802547e-03   H_XX/t = -3.39549104e-03   largest single piece 2.46e+01
+     t = 9.119e-04  H_X/t = +5.37181012e-03   H_XX/t = -6.97277341e-03   largest single piece 1.16e+01
+     t = 4.087e-03  H_X/t = +1.13608244e-02   H_XX/t = -1.38724826e-02   largest single piece 5.49e+00
+     t = 1.832e-02  H_X/t = +2.39432956e-02   H_XX/t = -2.59905747e-02   largest single piece 2.60e+00
+     t = 8.208e-02  H_X/t = +4.96520058e-02   H_XX/t = -4.39318694e-02   largest single piece 1.24e+00
+     t = 3.679e-01  H_X/t = +9.47926450e-02   H_XX/t = -6.36655491e-02   largest single piece 6.01e-01
+     t = 1.649e+00  H_X/t = +1.09616544e-01   H_XX/t = -6.35044616e-02   largest single piece 2.84e-01
+     t = 7.389e+00  H_X/t = +2.50856168e-02   H_XX/t = -1.49133487e-02   largest single piece 5.76e-01
+     t = 3.312e+01  H_X/t = +1.97977552e-03   H_XX/t = -1.43900817e-03   largest single piece 2.56e+00

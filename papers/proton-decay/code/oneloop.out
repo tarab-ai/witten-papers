@@ -1,0 +1,21 @@
+gradients (1, 1.000, -2.000):  K1 = 1.2533141  K2 = 0.2215567  C = 0.886227 z (1 - (pi^2/2) S z^3)
+h = 1.000  a_R/C0 without tadpole (R = 2, 3): [0.22656142 0.90624566], ratio 4.000000000
+h = 0.700  a_R/C0 without tadpole (R = 2, 3): [0.2265811  0.90632438], ratio 4.000000000
+h = 0.500  a_R/C0 without tadpole (R = 2, 3): [0.2265813  0.90632519], ratio 4.000000000
+h = 1.000  tadpole tau = -0.0327631, charge (exactly 4) 3.999996
+h = 0.500  tadpole tau = -0.0327771, charge (exactly 4) 3.999994
+h = 1.000  C1 [-0.01510955 -0.11567175] C2 [-0.0822857  -0.40386271] C3 [-0.02516538 -0.20132304] C4 [0.00226455 0.00905819]
+           b_R/C0 without tadpole [-0.10015862 -0.55330192]
+           SO10_c1  S = 1.28331   relative correction -6.3329 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.3321
+           SU2      S = 1.18216   relative correction -5.8337 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.3413
+           SU6_5    S = 2.16835   relative correction -10.7004 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.2789
+h = 0.800  C1 [-0.01511062 -0.11567896] C2 [-0.08229342 -0.40389579] C3 [-0.02516752 -0.20134013] C4 [0.00226384 0.00905535]
+           b_R/C0 without tadpole [-0.10016865 -0.55334998]
+           SO10_c1  S = 1.28399   relative correction -6.3363 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.3321
+           SU2      S = 1.18238   relative correction -5.8348 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.3413
+           SU6_5    S = 2.16893   relative correction -10.7032 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.2788
+h = 0.650  C1 [-0.01511072 -0.11567956] C2 [-0.08229366 -0.40389698] C3 [-0.02516717 -0.20133739] C4 [0.00226378 0.0090551 ]
+           b_R/C0 without tadpole [-0.10016884 -0.55335036]
+           SO10_c1  S = 1.28401   relative correction -6.3363 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.3321
+           SU2      S = 1.18238   relative correction -5.8348 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.3413
+           SU6_5    S = 2.16893   relative correction -10.7033 z^3   C_root = lead (3 pi^2 S/2)^(-1/3) = 0.2788

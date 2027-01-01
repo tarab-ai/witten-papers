@@ -1,0 +1,35 @@
+n = 3: K = 3200 modes (Fejer), j = 4.493409, omega = 4.188790
+   A. symmetry of Pi under permutations: max rel. dev. 1.6e-10 (400 random triples)
+   A. Euclidean law for perimeter < 2 (margin 0.02, 131 triples): max rel. dev. 1.4e-03
+   A. |density| off the triangles (margin 0.02): max 8.5e-03
+   A. min over 50x50x60 grid inside the triangles (margin 0.01) of density / max Euclidean density at (s,u): 1.00e-02
+   B. vertex test on 109 pairs (s,u), s+u > 1 (for s+u <= 1 the law is exactly Euclidean):
+      max |E cbar(R)| = 9.9e-04 (must be 0);  max_kappa [E(cbar-k)+ - E_psi(c-k)+] = 1.41e-05 (must be <= 0)
+      max E[cbar^2] over the grid = 0.3313  (psi_n has 1/n = 0.3333)
+      mass of the r-law (must be 1): min 0.997742, max 1.000000
+   C. flat chart, necessary: max over reflected r of cbar - c_E = -4.48e-03 (must be <= 0)
+   C. LP coupling at (s,u) = (0.6,0.6): least total violation with c <= c_E(r): 3.58e-02; without it: 0.00e+00 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.6,0.9): least total violation with c <= c_E(r): 2.74e-02; without it: 6.89e-05 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.8,0.8): least total violation with c <= c_E(r): 2.71e-02; without it: 0.00e+00 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.9,0.9): least total violation with c <= c_E(r): 2.57e-02; without it: 0.00e+00 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.55,1.0): least total violation with c <= c_E(r): 1.75e-02; without it: 0.00e+00 (grid step 0.012)
+   C. LP coupling at (s,u) = (1.0,1.0): least total violation with c <= c_E(r): 1.68e-02; without it: 0.00e+00 (grid step 0.012)
+   n = 3: cbar in the reflected part against -(1-s)(1-u)/(su): max dev 4.2e-04
+   time 198 s
+n = 7: K = 3200 modes (Fejer), j = 6.987932, omega = 4.724766
+   A. symmetry of Pi under permutations: max rel. dev. 1.6e-08 (400 random triples)
+   A. Euclidean law for perimeter < 2 (margin 0.02, 131 triples): max rel. dev. 1.1e-02
+   A. |density| off the triangles (margin 0.02): max 6.3e-03
+   A. min over 50x50x60 grid inside the triangles (margin 0.01) of density / max Euclidean density at (s,u): 1.87e-10
+   B. vertex test on 109 pairs (s,u), s+u > 1 (for s+u <= 1 the law is exactly Euclidean):
+      max |E cbar(R)| = 4.5e-05 (must be 0);  max_kappa [E(cbar-k)+ - E_psi(c-k)+] = 3.29e-05 (must be <= 0)
+      max E[cbar^2] over the grid = 0.1428  (psi_n has 1/n = 0.1429)
+      mass of the r-law (must be 1): min 0.999832, max 1.000012
+   C. flat chart, necessary: max over reflected r of cbar - c_E = 1.42e-04 (must be <= 0)
+   C. LP coupling at (s,u) = (0.6,0.6): least total violation with c <= c_E(r): 3.27e-02; without it: 3.41e-05 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.6,0.9): least total violation with c <= c_E(r): 1.71e-02; without it: 5.70e-08 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.8,0.8): least total violation with c <= c_E(r): 1.68e-02; without it: 0.00e+00 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.9,0.9): least total violation with c <= c_E(r): 8.67e-03; without it: 0.00e+00 (grid step 0.012)
+   C. LP coupling at (s,u) = (0.55,1.0): least total violation with c <= c_E(r): 6.91e-03; without it: 0.00e+00 (grid step 0.012)
+   C. LP coupling at (s,u) = (1.0,1.0): least total violation with c <= c_E(r): 3.88e-03; without it: 0.00e+00 (grid step 0.012)
+   time 422 s

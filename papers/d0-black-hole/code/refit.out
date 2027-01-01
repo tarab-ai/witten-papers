@@ -1,0 +1,25 @@
+# 2016, T<=0.9
+a1,a2 free (the published kind of fit)                         a1=   -9.90+- 0.37 a2=    5.79+- 0.46  chi2=  4.03/4 p=0.402
+a1=gravity, a2 free                                            a2=    8.83+- 0.06  chi2= 48.64/5 p=0.000
+a1,a2,a3 free                                                  a1=   -9.61+- 2.47 a2=    4.58+-10.25 a3=    0.95+- 7.99  chi2=  4.01/3 p=0.260
+a1=gravity, a2,a3 free                                         a2=   16.00+- 1.09 a3=   -7.91+- 1.20  chi2=  5.27/4 p=0.261
+a1=-9.90, a2,a3 free                                           a2=    5.78+- 1.09 a3=    0.02+- 1.20  chi2=  4.03/4 p=0.402
+# 2016+2022, T<=0.9
+a1,a2 free (the published kind of fit)                         a1=   -9.92+- 0.37 a2=    5.81+- 0.45  chi2=  4.92/7 p=0.669
+a1=gravity, a2 free                                            a2=    8.83+- 0.06  chi2= 49.84/8 p=0.000
+a1,a2,a3 free                                                  a1=   -9.93+- 2.21 a2=    5.86+- 9.21 a3=   -0.03+- 7.20  chi2=  4.92/6 p=0.554
+a1=gravity, a2,a3 free                                         a2=   16.01+- 1.09 a3=   -7.91+- 1.20  chi2=  6.16/7 p=0.522
+a1=-9.90, a2,a3 free                                           a2=    5.75+- 1.09 a3=    0.05+- 1.20  chi2=  4.92/7 p=0.669
+# 2016+2022, T<=0.7
+a1,a2 free (the published kind of fit)                         a1=  -10.09+- 1.03 a2=    6.17+- 1.70  chi2=  4.42/5 p=0.490
+a1=gravity, a2 free                                            a2=    9.93+- 0.20  chi2=  9.40/6 p=0.152
+a1,a2,a3 free                                                  a1=  -17.04+- 6.10 a2=   44.75+-33.38 a3=  -34.65+-29.95  chi2=  3.09/4 p=0.544
+a1=gravity, a2,a3 free                                         a2=   19.37+- 3.95 a3=  -12.05+- 5.04  chi2=  3.67/5 p=0.598
+a1=-9.90, a2,a3 free                                           a2=    5.92+- 3.95 a3=   -0.07+- 5.04  chi2=  4.46/5 p=0.486
+# what would decide: difference of energies between the two fits, and error needed for 5 sigma
+T=0.1: two-term fit 0.01150  gravity 0.01145  difference 0.00005  = 0.43 %  leading only 0.01174
+T=0.15: two-term fit 0.03502  gravity 0.03475  difference 0.00027  = 0.78 %  leading only 0.03653
+T=0.2: two-term fit 0.07623  gravity 0.07537  difference 0.00086  = 1.15 %  leading only 0.08176
+T=0.25: two-term fit 0.13772  gravity 0.13572  difference 0.00201  = 1.48 %  leading only 0.15271
+T=0.3: two-term fit 0.22082  gravity 0.21705  difference 0.00378  = 1.74 %  leading only 0.25444
+T=0.4: two-term fit 0.45149  gravity 0.44287  difference 0.00862  = 1.95 %  leading only 0.56939

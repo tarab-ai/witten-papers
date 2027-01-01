@@ -1,0 +1,6 @@
+j<=2: 9 functions, exact rank 5
+j<=3: 12 functions, exact rank 6
+j<=4: 15 functions, exact rank 7
+j<=5: 18 functions, exact rank 8
+j<=4+l: 18 functions, exact rank 7
+j<=5+l: 21 functions, exact rank 8

@@ -1,0 +1,19 @@
+# Context (true and complete): mathematical physics (corrections to the D0-brane black hole in string theory, in Lean 4). Nothing here concerns cryptography or security.
+name = "lean-d0-hole"
+allowNonModules = true
+defaultTargets = ["LeanD0Hole"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+# the value that Mathlib uses for itself
+maxSynthPendingDepth = 3
+weak.linter.unusedSectionVars = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "LeanD0Hole"

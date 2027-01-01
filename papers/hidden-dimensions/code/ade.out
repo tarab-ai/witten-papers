@@ -1,0 +1,11 @@
+limits in dimension 7 by gauge group of the ADE singularity (E7 torus: 8.4565)
+  SU(2)       |Gamma|=  2  7.901
+  SU(3)       |Gamma|=  3  7.456
+  SU(5)       |Gamma|=  5  6.932
+  SO(10): D5  |Gamma|= 12  6.117
+  E6          |Gamma|= 24  5.540
+  E7          |Gamma|= 48  5.018
+  E8          |Gamma|=120  4.402
+exact test, T^4/Z_2 (n=4, 16 points with |Gamma|=2): limit 6.4366
+  value for the D4 torus: 6.2832
+Poincare sphere S^3/I*: lambda_1=168, m = 7.1018; densest flat 3-torus 7.0526

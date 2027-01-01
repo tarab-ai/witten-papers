@@ -1,0 +1,6 @@
+Schwarzschild_10, coefficient of x^6: [  52920. 2030805. 2004345.]  -> I at alpha=1: [ 1924.36363636 73847.45454545 72885.27272727]  alpha=0: [ 1176. 45129. 44541.]
+nz 2 Qz 0.3: contributions to the T-duality value of A for coefficient (1/I of the scalar at alpha=1, i.e. change of I by 1): [2.13142085e-05 4.32077781e-05 4.34968021e-05]
+nz 2 Qz 0.1: contributions to the T-duality value of A for coefficient (1/I of the scalar at alpha=1, i.e. change of I by 1): [-9.01326608e-07 -2.86354787e-06 -2.88945178e-06]
+nz 6 Qz 0.5: contributions to the T-duality value of A for coefficient (1/I of the scalar at alpha=1, i.e. change of I by 1): [5.31021082e-05 6.75242453e-05 6.77146365e-05]
+nz 6 Qz -0.1: contributions to the T-duality value of A for coefficient (1/I of the scalar at alpha=1, i.e. change of I by 1): [5.80281371e-07 6.34691225e-07 6.35409507e-07]
+nz 2 Qz -0.2: contributions to the T-duality value of A for coefficient (1/I of the scalar at alpha=1, i.e. change of I by 1): [-4.23980141e-08 -4.78490713e-08 -4.79210324e-08]

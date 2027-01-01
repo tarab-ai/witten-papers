@@ -1,0 +1,6 @@
+N=5: derived minus printed e0, e1: 4.5e-14 6.1e-14   linear in s_0k: 5.1e-14
+N=6: gravity, zeta3, zeta5 terms [ 1.21376655e+05-1.57720463e+04j -5.95047113e+06-1.81572741e+06j
+ -1.93281336e+08-1.42717418e+08j] 
+  relation between orderings 1.9e-15; S0,S0M3,S0M5 symmetric to [4.3e-15, 6.8e-13, 1.2e-12]
+  gauge variation of leg 1 (relative): [8.72963077e-15 3.46273012e-15 3.98329860e-15]
+  permutation [0 4 3 1 2 5] [6.68608740e-15 1.17064157e-12 1.83506041e-12]

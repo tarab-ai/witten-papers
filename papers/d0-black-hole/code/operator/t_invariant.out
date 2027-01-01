@@ -1,0 +1,24 @@
+n = -1.0  residual of d(H_ii - G^2/12) = 2.1764829777356159e-16
+n = -0.5  residual of d(H_ii - G^2/12) = 0.3983859158989598
+n = 0.0  residual of d(H_ii - G^2/12) = 0.7967718317979194
+n = 1.0  residual of d(H_ii - G^2/12) = 1.5935436635958393
+gamma-trace of d psi, trace identities: [np.float64(1.1102230246251565e-15), np.float64(1.7276983488680194e-16), np.float64(1.1102230246251565e-16)]
+gamma-trace of d psi, trace identities: [np.float64(1.0547118733938987e-15), np.float64(2.9824290603447483e-16), np.float64(1.1102230246251565e-16)]
+gamma-trace of d psi, trace identities: [np.float64(1.5543122344752192e-15), np.float64(2.1858729859712052e-16), np.float64(1.1102230246251565e-16)]
+number of equations 13824  unknowns 14  singular values [3.130e+04 2.718e+03 2.015e+03 1.427e+03 6.957e+02 5.013e+02 2.864e+02
+ 2.386e+02 1.955e+02 1.505e+02 1.263e+02 9.002e+01 8.056e+01 1.275e-13]
+dimension of solution space 1
+  H.H            1.000000000000  1
+  a Gd.Gd        0.083333333333  1/12
+  b psi.psid     1.000000000000  1
+  c1 H.GG        -0.250000000000  -1/4
+  c2 (G2_ij)^2   0.000000000000  0
+  c3 (G.G)^2     -0.000000000000  0
+  c4 G^4 tetra   0.020833333333  1/48
+  d1 psi G3 psi  0.041666666667  1/24
+  d2 psi G1 psi  -0.500000000000  -1/2
+  D H g psi      -0.500000000000  -1/2
+  D Gd g2 psi    -0.125000000000  -1/8
+  D G2 g psi     0.125000000000  1/8
+  D GG g3 psi    -0.062500000000  -1/16
+  D GG g3g2 psi  0.003472222222  1/288

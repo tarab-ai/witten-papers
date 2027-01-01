@@ -1,0 +1,9 @@
+m=2 k2=1.0  degree 1: size psi 0.2, Gamma^a psi_ab 1.1e-16;  degree 3: size psi 0.31, Gamma^a psi_ab 2.8e-01
+m=2 k2=-1.0  degree 1: size psi 0.2, Gamma^a psi_ab 1.1e-16;  degree 3: size psi 0.31, Gamma^a psi_ab 3.1e-16
+m=2 k2=0.5  degree 1: size psi 0.2, Gamma^a psi_ab 1.1e-16;  degree 3: size psi 0.212, Gamma^a psi_ab 2.1e-01
+m=4 k2=1.0  degree 1: size psi 1.2, Gamma^a psi_ab 1.0e-15;  degree 3: size psi 2.07, Gamma^a psi_ab 1.7e+00
+m=4 k2=-1.0  degree 1: size psi 1.2, Gamma^a psi_ab 1.0e-15;  degree 3: size psi 3.61, Gamma^a psi_ab 3.1e-15
+m=4 k2=0.5  degree 1: size psi 1.2, Gamma^a psi_ab 1.0e-15;  degree 3: size psi 1.91, Gamma^a psi_ab 1.3e+00
+m=8 k2=1.0  degree 1: size psi 5.6, Gamma^a psi_ab 2.0e-15;  degree 3: size psi 11.2, Gamma^a psi_ab 1.6e+01
+m=8 k2=-1.0  degree 1: size psi 5.6, Gamma^a psi_ab 2.0e-15;  degree 3: size psi 23.7, Gamma^a psi_ab 2.6e-14
+m=8 k2=0.5  degree 1: size psi 5.6, Gamma^a psi_ab 2.0e-15;  degree 3: size psi 11.6, Gamma^a psi_ab 1.2e+01

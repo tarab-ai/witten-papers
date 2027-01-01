@@ -1,0 +1,40 @@
+1. constants
+  m*_1 = 6.2831853071796
+  m*_2 = 6.791522002432
+  m*_3 = 7.2433398922509
+  m*_6 = 8.3890881976051
+  m*_7 = 8.7234587805215
+  m*_8 = 9.040562479144
+  m*_24 = 12.869604084759
+  j = 6.9879320005005  omega_7 = 4.7247659703314  16 pi^3/105 = 4.7247659703314
+  ADE |Gamma| =   2: m <= 7.9011
+  ADE |Gamma| =   3: m <= 7.4564
+  ADE |Gamma| =   5: m <= 6.9317
+  ADE |Gamma| =  12: m <= 6.1168
+  ADE |Gamma| =  24: m <= 5.5401
+  ADE |Gamma| =  48: m <= 5.0178
+  ADE |Gamma| = 120: m <= 4.4022
+  Levenshtein, n = 7: 0.36705593   T^4/+-1: 2 pi = 6.28319  bound 6.4366
+  Cohn-Elkies 0.06933: 8.5827641   0.069335: 8.5828526   LP density 0.327456: 8.5823448
+  E7 torus 2 pi 2^(3/7) = 8.456540315   /pi = 2.6918004   m*/pi = 2.7767632
+  S^7: V = 32.469697  m = 4.349852  |S^6|/V^(6/7) = 1.674656  pi x = 5.2610865  2 pi x = 10.522173
+  RP^7: 5.9563632   S^7/(Z5:Z8): 6.1388885  = sqrt40 (pi^4/120)^(1/7): 6.1388885
+  Berger: 6.9218679   (S3xS3xR)/G: 7.9426993
+  S^3/2I: 7.1018387   A3 torus: 2 pi 2^(1/6) = 7.052637   2 pi sqrt168 = 81.439389
+  S^3/2I x D4 torus: 7.3110587
+  products: [(1, 6, '8.0498'), (2, 5, '7.6577'), (3, 4, '7.4755')]
+  hypersurface bound on M_eps: 2 pi w6/w7^(6/7) = 8.5790259
+  densities: 16/27 8.0952  15/32 7.8286  5/8 8.157  S3xS3 0.67177754 8.2416  0.5929 8.0958  0.5752 8.0608
+  2 pi 3^(-1/14) = 5.808978629   m* sqrt(1-6e-8) = 8.723458518818   Prop R, kappa = 0.1: m <= 8.72285296
+  D_0 = 1.65785655589   1/(72(D0^7-1)) = 0.00041556861  with 1.657857: 0.00041556781
+  g_0 = 3.327149277   10/g_0 = 3.005576
+  mass: 8.225e+16 GeV
+2. Section 6: F, a, Lemma 6.3, kernel identity, Case B
+  a = 0.0411049024812   int_0^1 F^2 r^6 - a^2/2 = 9.63e-35   G(0.6) - int = 2.27e-19
+  Lemma 6.3: min of (left side - x^3)/x^3 = 0.16586   min of the last expression in the proof = 0.0994
+  kernel identity, max error: 0.0
+  Case B: conjugate radius 5.87677  J_0 = 0.99832337  b_0 = 1.2399957  rho_1 = 0.94244705  pi/(2 sqrt Lambda) = 2.93838
+3. Section 5.3: the law of three points, n = 3
+  marginal 0.0   product formula 9.86e-32   angle law 1.97e-31   comparison identity 7.89e-31
+4. Joyce orbifold of Proposition 7.4
+  order 8   smallest q(k) that survives: 1.0   modes with q < 1: [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 0)]

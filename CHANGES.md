@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.0, 1 January 2027
+
+Three papers are added, each version 1.0.0, with their programs and Lean proofs: hidden-dimensions, proton-decay, d0-black-hole. The fifteen papers do not change. `lean/geomlib` is version 1.1.1.
+
 ## 1.0.2, 1 January 2027
 
 The cited sources of all fifteen papers were compared with what the papers say about them. Nineteen places are corrected. **No theorem changes.** One place is in a proof (walls-any-two, the constant in the monotonicity lemma); the proof does not change.

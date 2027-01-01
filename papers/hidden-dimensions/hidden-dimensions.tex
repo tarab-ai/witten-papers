@@ -1,0 +1,728 @@
+% Context (true and complete): pure mathematics and mathematical physics, spectral geometry of closed manifolds with Ric >= 0 and of the hidden dimensions of M-theory. Nothing here concerns cryptography, code-breaking or security.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,longtable}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}[section]\newtheorem{lem}[thm]{Lemma}\newtheorem{prop}[thm]{Proposition}\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{remark}\newtheorem{rem}[thm]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Q}{\mathbb Q}
+\newcommand{\eps}{\varepsilon}\newcommand{\om}{\omega}\newcommand{\Om}{\Omega}\newcommand{\lam}{\lambda}\newcommand{\Lam}{\Lambda}\newcommand{\Gam}{\Gamma}\newcommand{\gam}{\gamma}\newcommand{\sig}{\sigma}\newcommand{\del}{\partial}
+\newcommand{\vp}{\varphi}\newcommand{\tht}{\theta}\newcommand{\dens}{\vartheta}\newcommand{\kap}{\kappa}
+\newcommand{\Ric}{\operatorname{Ric}}\newcommand{\Rm}{\mathrm{Rm}}\newcommand{\tr}{\operatorname{tr}}\newcommand{\vol}{\operatorname{vol}}\newcommand{\inj}{\operatorname{inj}}\newcommand{\Hol}{\operatorname{Hol}}\newcommand{\Var}{\operatorname{Var}}\newcommand{\Hess}{\operatorname{Hess}}\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\nm}[1]{\lVert #1\rVert}\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\ms}{m^*}\newcommand{\Rh}{\widehat R}\newcommand{\Rr}{\mathring R}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}\newcommand{\prog}[1]{\texttt{#1}}\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\renewcommand{\arraystretch}{1.08}
+\title{One limit for the hidden dimensions:\\ the lowest mass times the size, and sphere packing}
+\author{Z\"uri Bar Yochay and Claude Opus 5.6\thanks{Claude is an AI model made by Anthropic.}}
+\date{1 January 2027}
+\begin{document}\maketitle\sloppy
+\begin{quote}\large
+How heavy can the lightest particle from hidden dimensions be? For a hidden space of a given size there is a limit, whatever its shape, as long as it has no negative Ricci curvature and no warping. The limit comes from the same mathematics as the densest packing of spheres.
+\end{quote}
+\begin{abstract}\noindent
+Let $M$ be a closed Riemannian manifold of dimension $n$ with $\Ric\ge0$, volume $V$ and first eigenvalue $\lam_1$ of the Laplacian, and let $m(M)=\sqrt{\lam_1}\,V^{1/n}$. In a compactification on $M$ without warping, $m(M)$ is the mass of the lightest massive graviton times the size of $M$. We prove $m(M)\le j\,\om_n^{1/n}$, where $\om_n$ is the volume of the unit ball and $j$ the first positive zero of $J_{n/2}$. On flat tori this is Levenshtein's bound for sphere packings. For $n=7$ the number is $8.7235$; the best space we know, the flat torus of the lattice $E_7$, has $8.4565$. At a singularity $\C^2/\Gam$ the bound falls by the factor $|\Gam|^{-1/n}$. The bound of Cohn and Elkies holds for flat orbifolds. With the functions of Viazovska and of Cohn, Kumar, Miller, Radchenko and Viazovska it gives $m\le2\pi\sqrt2$ in dimension $8$ and $m\le4\pi$ in dimension $24$, with equality only for the tori of $E_8$ and of the Leech lattice; in dimension $7$ it gives $m\le8.5825$. A bound by the area of a closed minimal hypersurface is an equality on every flat torus. For $n\ge2$ the first bound is strict on closed manifolds, by an amount that we do not know. For Ricci-flat $7$-manifolds we prove $m\le8.72345852$. Limits of $G_2$-manifolds with ADE singularities have $m\le7.9011$.
+\end{abstract}
+
+\section{Introduction}\label{s:intro}
+\subsection{The question}
+Let $M$ be a closed connected Riemannian manifold of dimension $n$, $V$ its volume, and $0=\lam_0<\lam_1\le\lam_2\le\dots$ the eigenvalues of its Laplacian $\Delta$ on functions. (In this paper $\Delta$ is the positive operator when we speak of eigenvalues; where the sign matters we say so.) The number
+\begin{equation}\label{m} m(M)=\sqrt{\lam_1(M)}\;V(M)^{1/n}\end{equation}
+does not change if the metric is scaled. In a theory of gravity in $4+n$ dimensions on $\R^{3,1}\times M$ the masses of the four-dimensional gravitons are the numbers $\sqrt{\lam_i}$. So $m(M)$ is the lowest mass times the size of the hidden space. For M-theory $n=7$, and for unbroken supersymmetry without flux the holonomy of $M$ lies in $G_2$ \cite{AW}; then $\Ric=0$.
+
+\emph{How large can $m(M)$ be?} The condition we use most of the time is $\Ric\ge0$. Without a condition on the curvature there is no bound for $n\ge3$: every closed manifold of dimension $n\ge3$ has metrics with arbitrarily large $m$ \cite{CD}.
+
+\subsection{The analogy with sphere packing}
+For a flat torus $T=\R^n/\Lam$ the eigenvalues are $4\pi^2|\xi|^2$ with $\xi$ in the dual lattice $\Lam^*$. So
+\begin{equation}\label{torus} m(\R^n/\Lam)=2\pi\,\min_{\xi\in\Lam^*\setminus0}|\xi|\cdot V^{1/n}=4\pi\Bigl(\frac{\Delta(\Lam^*)}{\om_n}\Bigr)^{1/n},\qquad \om_n=\frac{\pi^{n/2}}{\Gam(\frac n2+1)},\end{equation}
+where $\Delta(\Lam^*)$ is the density of the sphere packing with centres in $\Lam^*$ and $\om_n$ the volume of the unit ball. To maximise $m$ over flat tori is the lattice packing problem.
+
+Cohn and Elkies \cite{CE} proved an upper bound for the density of sphere packings that depends on an auxiliary function. Viazovska \cite{V} found a function for which it equals the density of the $E_8$ packing, and so proved that this packing is the densest in dimension $8$. The same was done for the Leech lattice in dimension $24$ \cite{CKMRV}. We use the same inequality for flat orbifolds. For curved spaces we prove a bound with test functions of the distance to one point.
+
+\subsection{Results}\label{ss:results}
+Let $j_n$ be the first positive zero of the Bessel function $J_{n/2}$ and
+\begin{equation}\label{ms} \ms_n=j_n\,\om_n^{1/n},\qquad \ms_3=7.2433\ldots,\quad \ms_7=8.72345878\ldots,\quad \ms_8=9.0405\ldots\end{equation}
+
+\begin{enumerate}\itemsep2pt
+\item[(A)] \emph{One point (Theorem \ref{t:one}).} If $\Ric\ge0$, then $m(M)\le\ms_n$. Equality holds only for $n=1$. If $M$ has a point where the volume of small balls is $\dens$ times the Euclidean one, then $m(M)\le\ms_n\dens^{1/n}$.
+\item[(B)] \emph{Flat orbifolds (Section \ref{s:flat}).} $m\le2\pi\sqrt2$ in dimension $8$, with equality only for $\R^8/E_8$; $m\le4\pi$ in dimension $24$, with equality only for the Leech torus; $m\le8.5825$ in dimension $7$. In dimensions $8$ and $24$ the whole heat trace is smallest at these two tori.
+\item[(C)] \emph{Hypersurfaces (Theorem \ref{t:hyp}).} If $\Ric\ge0$ and $\Sigma$ is a closed minimal hypersurface, then $m\le2\pi|\Sigma|/V^{(n-1)/n}$, and with $\pi$ in the place of $2\pi$ if $\Sigma$ is the full smooth boundary of a compact domain. Both are equalities on every flat torus.
+\item[(D)] \emph{Improvements (Section \ref{s:hard}).} Test functions of the distance to an arbitrary point give no better constant than $\ms_n$. For every $n\ge2$ there is $\delta_n>0$ with $m\le\ms_n-\delta_n$ for all $M$ with $\Ric\ge0$, but the proof gives no value. For $n=3$ an explicit law of three points satisfies the rules (R1)--(R5) of Section \ref{ss:three} and reaches $\ms_3$.
+\item[(E)] \emph{Ricci-flat (Theorem \ref{t:rf}).} Every closed Ricci-flat $7$-manifold has $m\le\sqrt{1-6\cdot10^{-8}}\,\ms_7<8.72345852$.
+\item[(F)] \emph{Holonomy $G_2$ (Theorem \ref{t:g2}).} If closed $G_2$-manifolds converge to a singular space, the limit of $m$ is at most $7.9011$ at ADE singularities, and at most $8.0952$ along a line of Calabi--Yau cones. At isolated conical points the known cones give at most $8.2416$. The supremum of $m$ over all closed manifolds with holonomy $G_2$ lies in $[5.8089,\,8.72345852]$.
+\end{enumerate}
+\subsection{What is new and what is quoted}\label{ss:new}
+\emph{Known.} For $\Ric\ge0$ there is an inequality $\lam_k\le C_n(k/V)^{2/n}$ (Buser \cite{Bu}; see \cite{CM}, also for the version of Li and Yau \cite{LY1}). Cheng's bound $\lam_1\le(2j_{n/2-1,1}/D)^2$ \cite{Che} and $V\le\om_nD^n$ give $m\le14.3898$ for $n=7$. De Luca, De Ponti, Mondino and Tomasiello \cite{DDMT} extended Cheng's bound to metric measure spaces and applied it to the masses of gravitons in warped compactifications; their bounds use the diameter. For flat tori the link with lattice packings is in \cite{KOT}. Cohen, Cohn and Viazovska \cite{CCV} bound the stealth radius of point processes with the functions of Cohn and Elkies and find its maximum in dimensions $8$ and $24$. If $V=1$, the orbit of a generic point under $\Gam$ has a stealth radius of at least $\sqrt{\lam_1}/2\pi$. So their theorems contain Corollary \ref{c:ce} and the inequality in Theorem \ref{t:824}. Verma \cite{Ve} bounds the first Neumann eigenvalue of domains under bounds on the Ricci and the sectional curvature. For the asymptotic expansion of the heat trace on quotients by discrete groups and on orbifolds see \cite{Don,DGGW}. Integrals of products of three eigenfunctions on flat orbifolds are bounded in \cite{BB}. All quoted theorems are listed in Section \ref{s:quoted}. The theorems, propositions, lemmas and corollaries of this paper are also proved in Lean~4, Corollary \ref{c:dens} (c) only for orbifolds; Section \ref{ss:lean} gives the names, the quoted theorems that are hypotheses there, and the differences.
+
+\emph{Not found in our searches} (the web and zbMATH Open): the constant $\ms_n$ for $\Ric\ge0$, its form with the density, and the link with Levenshtein's bound; Theorem \ref{t:heat} on the heat trace of flat orbifolds; the bound with minimal hypersurfaces; Theorems \ref{t:centre} and \ref{t:law}; an explicit constant for Ricci-flat $7$-manifolds in Wu's question or in Anderson's gap theorem; a bound for $m$ special to holonomy $G_2$.
+
+\subsection{Notation}
+$d_p$ is the distance to $p$, $B_r(p)$ a ball, $D$ the diameter, $|\Sigma|$ the area of a hypersurface. $f\mapsto\hat f$ is the Fourier transform $\hat f(x)=\int f(\xi)e^{-2\pi i\xi\cdot x}d\xi$. If $n$ is fixed we write $\om,j,\ms$. Numbers that serve as upper bounds are rounded up, lower bounds are rounded down.
+
+\section{The bound with one point}\label{s:one}
+\subsection{Volumes round a point}
+Let $\Ric\ge0$ and $p\in M$. For a unit vector $v\in T_pM$ let $c(v)$ be the distance to the cut point and $J(v,r)$ the Jacobian of polar coordinates, $d\vol=J\,dr\,dv$. By Bishop and Gromov $r^{1-n}J(v,r)$ does not increase in $r$ for $r<c(v)$, and it tends to $1$ for $r\to0$. Put
+\begin{equation}\label{theta} \tht_p(r)=\frac1{n\om}\int_{r<c(v)}r^{1-n}J(v,r)\,dv .\end{equation}
+Then $\tht_p$ does not increase, $\tht_p(0^+)=1$, $\tht_p(r)=0$ for $r\ge D$, and since cut points have measure $0$,
+\begin{equation}\label{polar} \int_Mh(d_p)=n\om\int_0^\infty h(r)\,\tht_p(r)\,r^{n-1}dr .\end{equation}
+
+\begin{thm}[one point]\label{t:one} Let $M$ be closed and connected with $\Ric\ge0$. Then $\lam_1\le j^2(\om/V)^{2/n}$, that is $m(M)\le\ms_n$. Equality holds only for $n=1$, the circle.\end{thm}
+\begin{proof} Choose $R$ with $\om R^n=V$ and $k=j/R$. Let $F$ be the radial function on $\R^n$ with
+\begin{equation}\label{F} (r^{n-1}F')'=-k^2r^{n-1}F,\qquad F(0)=1 .\end{equation}
+$F'(r)$ is a negative multiple of $r^{1-n/2}J_{n/2}(kr)$. So $F$ falls strictly on $[0,R]$ and $F'(R)=0$. By \eqref{F} $\int_0^RFr^{n-1}dr=0$, so $a:=-F(R)>0$. Put $\psi=F+a$ on $[0,R]$ and $\psi=0$ beyond. Then $\psi\ge0$, $\psi$ is Lipschitz, and
+\begin{equation}\label{psiint} n\om\int_0^R\psi\,r^{n-1}dr=a\,\om R^n=aV .\end{equation}
+Fix $p$ and test with $u=\psi(d_p)$. Then $|\nabla u|=|F'(d_p)|$ almost everywhere on $B_R(p)$, and $u$ is constant elsewhere. Write $A(r)=n\om r^{n-1}\tht_p(r)$. The function $F'A$ has bounded variation, vanishes at $0$, and
+\[ d(F'A)=-k^2FA\,dr+n\om r^{n-1}F'\,d\tht_p ,\qquad F'\,d\tht_p\ge0 .\]
+Since $\psi(R)=0$, partial integration gives
+\begin{equation}\label{energy} \int_M|\nabla u|^2=\int_0^R\psi'F'A\,dr=-\int_0^R\psi\,d(F'A)\le k^2\int_0^R\psi FA\,dr=k^2\Bigl(\int_Mu^2-a\int_Mu\Bigr).\end{equation}
+Since $\tht_p\le1$, \eqref{psiint} gives $\int_Mu\le aV$. So
+\begin{equation}\label{var} \int_M(u-\bar u)^2=\int_Mu^2-\frac1V\Bigl(\int_Mu\Bigr)^2\ge\int_Mu^2-a\int_Mu\ge\frac1{k^2}\int_M|\nabla u|^2 .\end{equation}
+$u$ is not constant. So $\lam_1\le k^2=j^2(\om/V)^{2/n}$.
+
+\emph{Equality.} For $n=1$ one has $\om=2$ and $j=\pi$, so the bound is $4\pi^2/V^2$, the value of $\lam_1$ on the circle of length $V$. Let $n\ge2$ and suppose equality. Then \eqref{var} is an equality for every $p$, so $\int_Mu=aV$. As $\psi>0$ on $[0,R)$, $\tht_p=1$ on $(0,R)$. By the equality case of Bishop and Gromov the metric is flat on $B_R(p)$, for every $p$. So $M=\R^n/\Gam$ is flat (Killing and Hopf), and the ball $B_R(\tilde p)\subset\R^n$ is embedded in $M$. The Dirichlet domain of $\tilde p$ contains this ball and has the same volume $V=\om R^n$, so its closure is a round ball. But it is a polytope with finitely many faces, a contradiction.\end{proof}
+
+The proof uses only two things about $M$: formula \eqref{polar} with a function $\tht_p\le1$ that does not increase, and that $d_p$ is $1$-Lipschitz.
+
+\subsection{Singular spaces}\label{ss:sing}
+In M-theory non-abelian gauge fields and chiral matter come from singularities. Let $X$ be a compact space of one of these types:
+\begin{itemize}\itemsep1pt
+\item[(a)] a non-collapsed Gromov--Hausdorff limit of closed $n$-manifolds with $\Ric\ge0$ and bounded diameter;
+\item[(b)] a non-collapsed RCD$(0,n)$ space with its Hausdorff measure \cite{DPG};
+\item[(c)] a closed orbifold, or a stratified space with an iterated edge metric, with $\Ric\ge0$ on the regular part, no stratum of codimension $1$, and cone angles $\le2\pi$ along the strata of codimension $2$. (Then $X$ is of type (b) \cite{BKMR}.)
+\end{itemize}
+For a point $p$ let $\dens_p=\lim_{r\to0}\vol B_r(p)/\om r^n\in(0,1]$ be its \emph{density}. On these spaces \eqref{polar} holds with $\tht_p$ not increasing and $\tht_p(0^+)=\dens_p$.
+
+\begin{cor}[density form]\label{c:dens} For $X$ of type (a), (b) or (c) and every point $p$, $m(X)\le\ms_n\,\dens_p^{1/n}$.\end{cor}
+\begin{proof} Choose $R$ with $\om\dens_pR^n=V$. Now $\tht_p\le\dens_p$, so $\int u\le\dens_p\,a\om R^n=aV$. The rest of the proof does not change, with $k^2=j^2/R^2=j^2(\dens_p\om/V)^{2/n}$.\end{proof}
+In this form the bound can be attained by curved spaces, for example for $n=2$: a flat cone of angle $2\pi/3$, cut off at radius $R$, whose edge is glued to itself by the half turn, is a closed surface of curvature $\ge0$ with density $\frac13$ at the vertex and $\lam_1=j^2/R^2$.
+
+\subsection{ADE singularities}\label{ss:ade}
+The gauge group $SU(N)$, $SO(2k)$ or $E_k$ arises in M-theory where the space looks like $\R^3\times\C^2/\Gam$ with a finite group $\Gam\subset SU(2)$ of type A, D or E \cite{AW}. There $\dens_p=1/|\Gam|$, so for $n=7$
+\begin{equation}\label{ade} m(X)\le\ms_7\,|\Gam|^{-1/7} .\end{equation}
+\begin{center}\small\begin{tabular}{l|ccccccc}\hline
+gauge group & $SU(2)$ & $SU(3)$ & $SU(5)$ & $SO(10)$ & $E_6$ & $E_7$ & $E_8$\\
+$|\Gam|$ & $2$ & $3$ & $5$ & $12$ & $24$ & $48$ & $120$\\
+$m\le$ & $7.9011$ & $7.4564$ & $6.9317$ & $6.1168$ & $5.5401$ & $5.0178$ & $4.4022$\\\hline
+\end{tabular}\end{center}
+All values are below $8.4565$, the value of the flat $E_7$ torus. So a space with such a singularity cannot reach that torus. As a test take $n=4$ and $X=T^4/\pm1$, where $T$ is the torus with dual lattice $D_4$: all functions $\cos(2\pi\xi\cdot x)$ survive, $m(X)=2\pi=6.2832$, and the bound with $|\Gam|=2$ is $6.4366$.
+
+\subsection{The link with Levenshtein's bound}
+For a flat torus, \eqref{torus} turns $m\le\ms_n$ into
+\begin{equation}\label{lev} \Delta(\Lam^*)\le\frac{\om_n^2j_n^n}{(4\pi)^n}=\frac{j_n^n}{4^n\,\Gam(\frac n2+1)^2} .\end{equation}
+This is Levenshtein's bound \cite{Lev} for the density of sphere packings; for $n=7$ the right side is $0.3671$. So Theorem \ref{t:one} is a form of Levenshtein's bound for curved spaces, where the Laplacian comparison replaces the Fourier transform. The function $\psi$ is hidden in the auxiliary function of \cite[Prop.\ 6.1]{CE}: since $(\Delta-k^2)\psi=-k^2a\,1_{B_R}$ on $\R^n$ (with $\Delta\ge0$), the Fourier transform of that function is a multiple of the convolution $\psi*1_{B_R}$.
+
+\section{Flat orbifolds}\label{s:flat}
+Let $\Gam$ be a crystallographic group of $\R^n$, that is, a discrete group of isometries with compact quotient, which may have fixed points. $O=\R^n/\Gam$ is a compact flat orbifold, $V$ its volume. Its eigenvalues $\lam_i$ are those of the Laplacian on $\Gam$-invariant functions.
+
+\subsection{The trace inequality}
+\begin{thm}\label{t:trace} For every radial Schwartz function $f$ on $\R^n$ with $\hat f\ge0$
+\begin{equation}\label{trace} \sum_{i\ge0}f\bigl(\sqrt{\lam_i}/2\pi\bigr)=\int_{\mathcal D}\sum_{\gam\in\Gam}\hat f(x-\gam x)\,dx\ \ge\ V\hat f(0),\end{equation}
+where $\mathcal D$ is a fundamental domain.\end{thm}
+\begin{proof} Let $\Lam\subset\Gam$ be the lattice of translations; it has finite index (Bieberbach). Put $T=\R^n/\Lam$ and $G=\Gam/\Lam$. The operator $f(\sqrt\Delta/2\pi)$ on $T$ has the smooth kernel $\sum_{v\in\Lam}\hat f(x-y-v)$, because $e^{2\pi i\xi\cdot x}$ has the eigenvalue $4\pi^2|\xi|^2$. Its trace on the $G$-invariant functions is
+\[ \frac1{|G|}\sum_{g\in G}\tr\bigl(f(\sqrt\Delta/2\pi)\circ g\bigr)=\frac1{|G|}\int_T\sum_{\gam\in\Gam}\hat f(x-\gam x)\,dx=\int_{\mathcal D}\sum_{\gam\in\Gam}\hat f(x-\gam x)\,dx .\]
+The sums converge absolutely and uniformly, since $f$ and $\hat f$ are Schwartz functions and there are finitely many rotation parts. The term $\gam=1$ gives $V\hat f(0)$; the others are $\ge0$.\end{proof}
+
+\begin{cor}[Cohn--Elkies for flat orbifolds]\label{c:ce} If moreover $\hat f(0)>0$ and $f(\xi)\le0$ for $|\xi|\ge r$, then $m(O)\le2\pi r\,(f(0)/\hat f(0))^{1/n}$.\end{cor}
+\begin{proof} Scale $O$ so that $\lam_1=4\pi^2r^2$. Then all terms with $i\ge1$ on the left of \eqref{trace} are $\le0$, so $f(0)\ge V\hat f(0)$.\end{proof}
+For tori this is the linear programming bound of \cite{CE}.
+
+\subsection{Dimensions 8 and 24}
+\begin{thm}\label{t:824} Every compact flat orbifold of dimension $8$ has $m\le2\pi\sqrt2=8.8857\ldots$, with equality only for $\R^8/E_8$. Every compact flat orbifold of dimension $24$ has $m\le4\pi$, with equality only for the torus of the Leech lattice.\end{thm}
+\begin{proof} \emph{The inequality.} Viazovska \cite[Thm.\ 3]{V} constructed a radial Schwartz function $f$ on $\R^8$ with $f\le0$ for $|\xi|\ge\sqrt2$, $\hat f\ge0$ and $f(0)=\hat f(0)=1$, such that $f$ and $\hat f$ do not vanish at any vector whose square length is not in $2\Z_{>0}$. In dimension $24$ the function of \cite{CKMRV} has the same properties with $r=2$, except that the statement on zeros is used only for $f$ at $|\xi|\ge2$ and for $\hat f$ at $|x|>\sqrt2$ (see (4.1), (4.2) and (4.4) there). Apply Corollary \ref{c:ce}.
+
+\emph{Equality.} Let $V=1$ and let $m$ be the bound, so $\lam_1=4\pi^2r^2$. Then $f(0)\ge\sum_if(\sqrt{\lam_i}/2\pi)\ge\hat f(0)=f(0)$, and both sides of \eqref{trace} are equalities term by term:
+\begin{equation}\label{eqq} f(\sqrt{\lam_i}/2\pi)=0\quad(i\ge1),\qquad \hat f(x-\gam x)=0\quad(x\in\overline{\mathcal D},\ \gam\ne1).\end{equation}
+If $x=\delta y$ with $\delta\in\Gam$, $y\in\overline{\mathcal D}$, then $x-\gam x=A_\delta(y-\delta^{-1}\gam\delta y)$, where $A_\delta$ is the rotation part of $\delta$. So the second equation holds for all $x\in\R^n$. Suppose that the rotation part of some $\gam$ is $A\ne1$. Then $x-\gam x$ runs through an affine subspace of positive dimension. It contains vectors of every sufficiently large length, but $\hat f\ne0$ at large vectors whose square length is not an even integer. This is a contradiction. So $\Gam$ is a lattice $\Lam$ and $O$ is a torus. By the first equation $|\xi|^2\in2\Z$ for all $\xi\in\Lam^*$. So $\Lam^*$ is an even lattice, and it has covolume $1$. For $n=8$ it is $E_8$, the only even unimodular lattice of rank $8$. For $n=24$ it has no vectors with $|\xi|^2=2$, because $\lam_1=16\pi^2$; the only such even unimodular lattice of rank $24$ is the Leech lattice. Both lattices are their own duals.\end{proof}
+
+\subsection{The heat trace}
+For $d\in\{8,24\}$ let $\Lam_d$ be $E_8$ or the Leech lattice, and $T_d=\R^d/\Lam_d$. Let $Z_O(t)=\sum_{i\ge0}e^{-t\lam_i(O)}$.
+
+\begin{thm}[heat trace]\label{t:heat} Let $O$ be a compact flat orbifold of dimension $d\in\{8,24\}$ with $V(O)=1$. Then $Z_O(t)\ge Z_{T_d}(t)$ for every $t>0$. Equality for one $t$ holds only if $O$ is isometric to $T_d$.\end{thm}
+\begin{proof} The input is the universal optimality of $\Lam_d$ \cite[Thm.\ 1.4]{UO}: if $p$ is a completely monotonic function of the squared distance and $C\subset\R^d$ a periodic configuration of density $1$, then its energy
+\[ E_p(C)=\frac1N\sum_{i,k=1}^N\ \sum_{v\in\Lam,\ v+v_i-v_k\ne0}p(|v+v_i-v_k|),\qquad C=\bigcup_{i=1}^N(v_i+\Lam),\]
+is at least $E_p(\Lam_d)$; and if $E_p(C)=E_p(\Lam_d)<\infty$ for one such $p$ that is not constant, then $C$ is isometric to $\Lam_d$.
+
+Let $O=\R^d/\Gam$ with translation lattice $\Lam$, and $N=|\Gam/\Lam|$, so $\Lam$ has covolume $N$. For $x$ outside a null set (the fixed point sets) the orbit $C_x=\Gam x$ is a periodic configuration with $N$ points per cell of $\Lam$, so it has density $1$. Every point of $C_x$ sees the same distances, since $|\gam x-gx|=|g^{-1}\gam x-x|$. So $E_p(C_x)=\sum_{\gam\ne1}p(|\gam x-x|)$. By \eqref{trace} for the heat kernel, with $p_t(r)=e^{-r^2/4t}$,
+\begin{equation}\label{ztrace} Z_O(t)=(4\pi t)^{-d/2}\Bigl[1+\int_{\mathcal D}E_{p_t}(C_x)\,dx\Bigr]\ge(4\pi t)^{-d/2}\bigl[1+E_{p_t}(\Lam_d)\bigr]=Z_{T_d}(t).\end{equation}
+
+\emph{Equality.} If equality holds for one $t$, then $C_x$ is isometric to $\Lam_d$ for almost every $x$. So $C_x=x+L_x$ with a lattice $L_x$. It contains $\Lam$ with index $N$, so $L_x\subset\frac1N\Lam$. Let $\gam\in\Gam$, $\gam x=Ax+b$. Then $(A-1)x+b\in\frac1N\Lam$ for almost every $x$. The right side is countable. A non-constant affine map takes each value on a null set only, so $A=1$. So $\Gam=\Lam$ is a lattice, and it is isometric to $\Lam_d$.\end{proof}
+
+\begin{cor}\label{c:mult} Let $V(O)=1$. For $s>d/2$, $\sum_{i\ge1}\lam_i(O)^{-s}\ge\sum_{i\ge1}\lam_i(T_d)^{-s}$, with equality only if $O$ is isometric to $T_d$.\end{cor}
+\begin{proof} Integrate $(Z_O-Z_{T_d})t^{s-1}\ge0$ over $t$.\end{proof}
+The comparison for $t\to\infty$ gives $\lam_1(O)\le\lam_1(T_d)$ again.
+
+\subsection{Dimension 7}
+\begin{thm}\label{t:flat7} Every compact flat orbifold of dimension $7$ has $m\le8.5825$. For flat tori $m\le2\pi\cdot2^{3/7}=8.4565\ldots$, with equality for the torus with dual lattice $E_7$.\end{thm}
+\begin{proof} Let $t=2\pi|x|^2$ and let $L_k$ be the Laguerre polynomials with parameter $\frac52$. For rational numbers $c_0,\dots,c_{27}$ put
+\[ f(x)=e^{-t/2}\sum_kc_kL_k(t),\qquad\hat f(x)=e^{-t/2}\sum_k(-1)^kc_kL_k(t) .\]
+These two functions are a Fourier pair on $\R^7$, because $L_k(2\pi|x|^2)e^{-\pi|x|^2}$ is an eigenfunction of the Fourier transform with eigenvalue $(-1)^k$. For the numbers $c_k$ in \prog{flat7\_function.txt} one has $f<0$ for $t\ge t_r=\frac{1164827043}{98044913}$ and $\hat f>0$ everywhere. This is a statement on the roots of two polynomials of degree $27$ with rational coefficients. It is proved in exact arithmetic, with Sturm's theorem in \prog{flat7.py} and independently in Lean. With $2\pi r^2=t_r$ Corollary \ref{c:ce} gives $m\le8.58246$. For tori use \eqref{torus} and Blichfeldt's theorem \cite{Bl} that Hermite's constant in dimension $7$ is $2^{6/7}$. The dual lattice $E_7$ has minimum $2$ and covolume $\sqrt2$, so $m=2\pi\sqrt2\cdot2^{-1/14}=2\pi\cdot2^{3/7}$.\end{proof}
+The bound of Cohn and Elkies \cite[Table 3]{CE} is practically the same: they give the centre density $0.06933$, and our function gives $0.06931\ldots$ The computed value of the linear program is $8.5823$ \cite[Table 1.1]{CdLS}, so we do not expect that another function $f$ gives much less.
+
+\subsection{Two remarks on curved spaces}
+\begin{rem}[near flat orbifolds]\label{r:joyce} Joyce's compact manifolds with holonomy $G_2$ \cite{J1,J2} and $Spin(7)$ \cite{J3} are resolutions of flat orbifolds $T^7/\Gam$ and $T^8/\Gam$. The metrics converge to the flat orbifold, and $m$ converges too: the volume by Colding \cite{Col}, the eigenvalues by Cheeger and Colding \cite{CC3}. A flat orbifold with a non-trivial rotation part is not the $E_8$ torus. So by Theorem \ref{t:824} the $Spin(7)$-manifolds of such a family have $m<2\pi\sqrt2$ near the limit. This holds only for the families from $T^8/\Gam$ and only close to the limit. For $G_2$ see Theorem \ref{t:g2}, which gives more.\end{rem}
+\begin{rem}[why the trace inequality stops at flat spaces]\label{r:stop} On a curved space \eqref{trace} is false for suitable $f$. On the unit sphere $S^3$ the operator $\sqrt{\Delta+1}$ has the eigenvalues $k=1,2,\dots$ with multiplicity $k^2$, and Poisson summation gives, with $\hat f(x)=\phi(|x|)$ and $V=2\pi^2$,
+\[ \sum_{k\ge1}k^2f(k/2\pi)=V\Bigl[\phi(0)+2\sum_{l\ge1}\bigl(\phi(2\pi l)+2\pi l\,\phi'(2\pi l)\bigr)\Bigr].\]
+Let $\phi\ge0$ be a narrow bump with its peak just below $2\pi$. Then $\phi(0)=0$, $\phi'(2\pi)$ is negative and large, and the right side is negative, although $V\hat f(0)=0$. The reason is that the geodesics of length $2\pi$ focus. For $\Delta$ itself the inequality is false on $S^2$, $S^3$ and $S^7$ (Section \ref{ss:lean}). For the heat kernel, $\hat f$ a centred Gaussian, the inequality does hold for $\Ric\ge0$ \cite{CY}, but this $f$ has no sign change and gives no bound for $\lam_1$.\end{rem}
+
+\section{The bound with a hypersurface}\label{s:hyp}
+\begin{lem}[Lipschitz functions]\label{l:lip} Let $M$ be a closed connected Riemannian manifold, without any condition on the curvature. Let $f:M\to\R$ be $1$-Lipschitz and suppose that the push-forward $f_*\vol$ has a density $\mu\le a$. Then $\lam_1\le\pi^2a^2/V^2$.\end{lem}
+\begin{proof} Put $\xi(t)=\frac1a\int_{-\infty}^t\mu$. This is $1$-Lipschitz and maps $f(M)$ onto $[0,V/a]$. For continuous $g$
+\[ \int_Mg(\xi\circ f)\,d\vol=\int g(\xi(t))\mu(t)\,dt=a\int_0^{V/a}g(s)\,ds .\]
+Take $u=\cos(\frac{\pi a}V\,\xi\circ f)$. Then $\int_Mu=0$, $\int_Mu^2=\frac V2$, and since $\xi\circ f$ is $1$-Lipschitz, $\int_M|\nabla u|^2\le(\frac{\pi a}V)^2\int_M\sin^2(\frac{\pi a}V\,\xi\circ f)=(\frac{\pi a}V)^2\frac V2$.\end{proof}
+
+\begin{thm}[minimal hypersurfaces]\label{t:hyp} Let $M$ be closed with $\Ric\ge0$ and $\Sigma\subset M$ a non-empty closed embedded smooth minimal hypersurface; it may be disconnected or one-sided.
+\begin{enumerate}\itemsep0pt
+\item[(a)] $m(M)\le2\pi|\Sigma|/V^{(n-1)/n}$.
+\item[(b)] If $\Sigma=\del\Om$ for a compact domain $\Om\subset M$ with smooth boundary, so that $\Om$ lies on exactly one side of each component of $\Sigma$, then $m(M)\le\pi|\Sigma|/V^{(n-1)/n}$.
+\end{enumerate}\end{thm}
+\begin{proof} Every point $x\notin\Sigma$ is joined to $\Sigma$ by a shortest geodesic, which starts at right angles to $\Sigma$. Use normal coordinates: $\nu$ in the unit normal bundle $N\Sigma$, a double cover of $\Sigma$ of area $2|\Sigma|$, and the distance $t$. Let $J(\nu,t)$ be the Jacobian, $J(\nu,0)=1$. Up to the first focal point $h=J'/J$ satisfies $h'\le-\frac{h^2}{n-1}-\Ric(\dot\gam,\dot\gam)\le0$ (for $n=1$ without the first term) and $h(0)=0$, because $\Sigma$ is minimal. So $J\le1$ (Heintze and Karcher \cite{HK}).
+
+(a) Let $f=d_\Sigma$. For $B\subset(0,\infty)$, $\vol\{f\in B\}\le\int_{N\Sigma}\int_BJ\,dt\,d\nu\le2|\Sigma||B|$. So the density is $\le2|\Sigma|$. Use Lemma \ref{l:lip} with $a=2|\Sigma|$.
+
+(b) Let $f=d_\Sigma$ on $\Om$ and $f=-d_\Sigma$ outside. This is $1$-Lipschitz: a curve from $x\in\Om$ to $y\notin\Om$ meets $\Sigma$. A shortest geodesic from $\Sigma$ to $x\in\Om$ does not meet $\Sigma$ again, so it starts into $\Om$. For $t>0$ only the inner normals contribute, for $t<0$ only the outer ones. So the density is $\le|\Sigma|$. Use the lemma with $a=|\Sigma|$.\end{proof}
+
+\emph{Equality on flat tori.} Let $T=\R^n/\Lam$, $\xi$ a shortest vector of $\Lam^*$. The map $x\mapsto\xi\cdot x$ from $T$ to $\R/\Z$ has connected totally geodesic fibres $\Sigma$, and $V=|\Sigma|/|\xi|$. So $2\pi|\Sigma|/V=2\pi|\xi|=\sqrt{\lam_1}$, and (a) is an equality. Two parallel fibres bound a compact domain, and (b) is an equality. (One fibre alone does not: its complement lies on both sides.) For the $E_7$ torus the test function is $\cos(2\pi\xi\cdot x)$. 
+
+\emph{Equality on products with a long circle.} For $M=N\times S^1(L)$, $\Ric_N\ge0$, and $\Sigma=N\times\{\mathrm{pt}\}$, (a) gives $\lam_1\le4\pi^2/L^2$. This is an equality if $4\pi^2/L^2\le\lam_1(N)$. The same holds in (b) with two copies of $N$.
+
+\emph{Round spheres.} On $S^7$ $\Ric=6$, and the inequality for $h$ in the proof becomes $h'\le-\frac{h^2}6-6$. So $J\le\cos^6t$ and $V\le2|\Sigma|\int_0^{\pi/2}\cos^6t\,dt=|\Sigma|\,|S^7|/|S^6|$. So every closed minimal hypersurface has at least the area of the equator, which bounds. Then (b) gives $5.2611$, against $m(S^7)=4.3499$.
+
+\begin{cor}\label{c:poincare} Every non-empty closed embedded minimal surface in the unit sphere $S^3$ that is invariant under left multiplication by the binary icosahedral group $2I$ has area at least $2\pi\sqrt{168}=81.43\ldots$\end{cor}
+\begin{proof} The quotient $P=S^3/2I$ has $V=2\pi^2/120$ and $\lam_1=168=12\cdot14$, since the first invariant polynomial of $2I$ has degree $12$. $H^1(P;\Z_2)=0$, so the complement of every closed embedded surface $\Sigma\subset P$ has a colouring with two colours that changes across each component, and $\Sigma$ bounds a compact domain as in (b). By (b) $|\Sigma|\ge V\sqrt{168}/\pi$, and the surface in $S^3$ has $120$ times this area.\end{proof}
+
+\section{Improvements of the first bound}\label{s:hard}
+\subsection{Functions of the distance to one point}
+\begin{thm}\label{t:centre} Let $n\ge2$. For every $\eta>0$ there is a smooth closed $n$-manifold $M$ with sectional curvature $\ge0$ and a point $p\in M$ such that every non-constant function $f(d_p)\in H^1(M)$ with mean $0$ has $\int|\nabla f(d_p)|^2\ge(1-\eta)\,j^2(\om/V)^{2/n}\int f(d_p)^2$.\end{thm}
+So test functions of the distance to an arbitrary point give no better constant than $\ms_n$. The theorem does not exclude that a better choice of the point does.
+\begin{proof} Let $C_\eps\subset\R^n\times\R$ be a smooth convex body, invariant under $O(n)$ and $z\mapsto-z$, whose boundary contains the discs $\{|x|\le1-2\eps,\ z=\pm\eps\}$ and which lies in $\{|x|\le1+\eps,\ |z|\le\eps\}$. The map $-1$ acts freely on $\del C_\eps$. The quotient $M_\eps=\del C_\eps/\pm1$ has sectional curvature $\ge0$ (Gauss). Let $p$ be the class of $(0,\eps)$.
+
+$O(n)$ acts on $M_\eps$. The orbit space is an interval $[0,L_\eps]$, half of a meridian from $p$ to the rim. The projection to it is $1$-Lipschitz and the meridian realises the distance, so it is $d_p$. So the functions of $d_p$ are the $O(n)$-invariant functions. They are preserved by $\Delta$, and the smallest Rayleigh quotient among them is the first positive eigenvalue $\Lam_\eps$ of
+\[ -(Af')'=\Lam Af\ \text{ on }[0,L_\eps],\qquad f'=0\text{ at the ends},\]
+where $A(s)$ is the area of the orbit at distance $s$. Here $A(s)=n\om s^{n-1}$ for $s\le\rho:=1-2\eps$. The rest $I$ of the interval has length at most $4\eps$, and there $A$ lies between two positive constants.
+
+Let $f$ be the eigenfunction with $\int f^2A=1$, $\int fA=0$. By the proof of Theorem \ref{t:one}, whose test function is a function of $d_p$, $\Lam_\eps\le j^2(\om/V_\eps)^{2/n}\le C$. On $[\frac12,L_\eps]$ $A$ is bounded below, so $f$ is bounded there and $I$ carries the mass $\int_If^2A\le C\eps$. So $\int_0^\rho f^2A\ge1-C\eps$ and $|\int_0^\rho fA|\le C\eps$. The restriction of $f$ to $[0,\rho]$ is a test function for the radial Neumann problem of the Euclidean ball of radius $\rho$, whose first positive eigenvalue is $j^2/\rho^2$. So $\Lam_\eps\ge(1-C\eps)j^2/\rho^2$. Since $V_\eps\to\om$ for $\eps\to0$, $\Lam_\eps V_\eps^{2/n}\to j^2\om^{2/n}$.\end{proof}
+The limit of $M_\eps$ is the flat unit ball with each boundary point glued to its antipode. Its value of $m$ is $5.409\ldots$ for $n=7$.
+
+\begin{rem}[the two bounds together]\label{r:both} Let $n\ge3$. On $M_\eps$ the function $|x_1|$ is well defined and $1$-Lipschitz. On the flat disc its push-forward has the density $2\om_{n-1}(\rho^2-c^2)^{(n-1)/2}\le2\om_{n-1}$, and the rim adds at most $C\eps$. So Lemma \ref{l:lip} gives $m(M_\eps)\le2\pi\om_{n-1}\om_n^{-(n-1)/n}+C\eps$. For $n=7$ this is $8.5791+C\eps$, below $\ms_7$. So the spaces that are extremal for one centre are not extremal for hypersurfaces. The round sphere behaves in the opposite way with respect to part (a) of Theorem \ref{t:hyp}, which gives only $10.53$ there. We do not know whether the smaller one of the two bounds is always below $\ms_7$ by a fixed amount.\end{rem}
+
+\subsection{Strict inequality without a number}
+\begin{thm}\label{t:strict} For every $n\ge2$ there is $\delta_n>0$ such that every closed $n$-manifold with $\Ric\ge0$ has $m(M)\le\ms_n-\delta_n$.\end{thm}
+\begin{proof} Suppose not. Then there are $M_i$ with $V=\om$ and $\lam_1(M_i)\to j^2$. In this scale $R=1$ and $k=j$.
+
+\emph{Step 1: all profiles become Euclidean.} Fix $p\in M_i$ and $u=\psi(d_p)$ as in the proof of Theorem \ref{t:one}. Let $I=\int u\le a\om$ and let $\lam_1(M_i)\ge(1-\eta)j^2$. From \eqref{energy} and $\lam_1\int(u-\bar u)^2\le\int|\nabla u|^2$ we get
+\[ (1-\eta)\Bigl(\int u^2-\frac{I^2}\om\Bigr)\le\int u^2-aI,\qquad\text{so}\qquad I\Bigl(a-\frac I\om\Bigr)\le\eta\int u^2\le\eta(1+a)I ,\]
+because $0\le u\le1+a$. As $I>0$, this gives $a\om-I\le(1+a)\om\eta$, that is
+\[ n\om\int_0^1\psi(r)\,(1-\tht_p(r))\,r^{n-1}dr\le(1+a)\om\eta .\]
+Since $1-\tht_p$ does not decrease, $\tht_p(r)\to1$ for every $r<1$ as $i\to\infty$, uniformly in $p$. So $\vol B_r(p)\to\om r^n$ for every $r\le1$, uniformly in $p$. For large $i$ the diameter of $M_i$ is less than $\frac32$: if $d(p,q)\ge\frac32$, the balls $B_1(p)$ and $B_{1/2}(q)$ are disjoint, and their volumes have a sum close to $(1+2^{-n})\om>\om$.
+
+\emph{Step 2: the limit.} By Gromov's compactness theorem a subsequence converges to a compact non-collapsed limit space $X$. By Colding's volume convergence \cite{Col,CC1} its Hausdorff measure satisfies $\mathcal H^n(X)=\om$ and $\mathcal H^n(B_r(x))=\om r^n$ for all $x\in X$ and $r\le1$. $X$ is a non-collapsed RCD$(0,n)$ space. If a ball of radius $r$ in such a space has the volume of the Euclidean ball, then the ball of half the radius is isometric to a Euclidean ball \cite[Cor.\ 1.7]{DPG}. So $X$ is locally isometric to $\R^n$, and $X=\R^n/\Gam$ is a closed flat manifold.
+
+\emph{Step 3: a tiling by balls.} The covering $\R^n\to X$ maps $B_1(\tilde x)$ onto $B_1(x)$, and both have the volume $\om$. So it is injective there up to a null set, and the balls $\gam B_1(\tilde x)$, $\gam\in\Gam$, are disjoint. Since $\mathcal H^n(X)=\om$, they fill $\R^n$ up to a null set. So the Dirichlet domain of $\tilde x$ is a round ball. For $n\ge2$ this is impossible, because it is a polytope.\end{proof}
+
+\begin{cor}[Wu's question without a number]\label{c:wu0} For every $n\ge2$ there is $c_n<1$ such that $V\le c_n\,\om D^n$ for every closed $n$-manifold with $\Ric\ge0$ and diameter $D$.\end{cor}
+\begin{proof} Otherwise there are $M_i$ with $D=1$ and $V_i\to\om$. By Bishop and Gromov $\vol B_r(p)\ge V_ir^n$ for all $p$ and $r\le1$. Steps 2 and 3 apply.\end{proof}
+Wu \cite{Wu} asked in 1995 whether the bound $V\le\om D^n$ is optimal for closed manifolds with $\Ric\ge0$, and wrote that this is not known. For manifolds with $0\le\Ric\le\Lambda$ he proved that there is a smaller bound, without a value \cite[Thm.\ 1]{Wu}. Corollary \ref{c:wu0} rests on theorems that appeared after that paper. An explicit $c_n$ for $\Ric\ge0$ was not found in our searches; for $n=7$ it would give an explicit $\delta_7$ (Proposition \ref{p:R} and the remark after it). For Ricci-flat metrics in dimension $7$ we have one (Corollary \ref{c:wu}).
+
+\subsection{Three points in dimension 3}\label{ss:three}
+Three-point bounds improve the bounds for kissing numbers \cite{BV} and for sphere packings \cite{CdLS}. We write down the rules of this kind that hold on curved spaces and show that they do not exclude the bound $\ms_3$.
+
+\emph{Rules.} Let $M$ be closed, $\Ric\ge0$, $V=\om$. Choose $x,p,q\in M$ independently with the normalised volume, and put
+\[ s=d(x,p),\quad t=d(x,q),\quad r=d(p,q),\quad c=\ip{\nabla d_p}{\nabla d_q}(x),\]
+so $c$ is the cosine of the angle at $x$ between the shortest geodesics to $p$ and $q$. The joint law $\mathcal P$ of $(s,t,r,c)$ satisfies the following.
+\begin{enumerate}\itemsep1pt
+\item[(R1)] The law of $(s,t,r)$ is symmetric, and $|s-t|\le r\le s+t$, $|c|\le1$.
+\item[(R2)] For every $x$ the law of $s$ has the density $nr^{n-1}\tht_x(r)$ with $\tht_x$ not increasing, $\tht_x(0^+)=1$.
+\item[(R3)] For fixed $p,q$ and every $C^1$ function $\Psi(s,t)\ge0$
+\[ \int_M\Bigl[\del_s\Psi+c\,\del_t\Psi+\frac{n-1}s\Psi\Bigr]dx\ge0,\quad\text{and the same with $s$ and $t$ exchanged.}\]
+\item[(R4)] For every $x$ and every bounded continuous positive semidefinite kernel $f$ on $T_xM\times T_xM$ one has $\int\!\!\int f(\exp_x^{-1}p,\exp_x^{-1}q)\,dp\,dq\ge0$.
+\item[(R5)] Let $a_1,\dots,a_l\ge0$ be Lipschitz functions on $[0,\infty)$. There is a measure $\mu$ on $[0,\infty)$ with values in the positive semidefinite $l\times l$ matrices, supported in $\{0\}\cup[\lam_1,\infty)$, with
+\[ \mu_{ik}(\{0\})=\mathbf E\bigl[a_i(s)a_k(t)\bigr],\quad \int d\mu_{ik}=\mathbf E\bigl[a_ia_k(s)\bigr],\quad\int\lam\,d\mu_{ik}=\mathbf E\bigl[a_i'a_k'(s)\bigr],\]
+\[ \int e^{-\tau\lam}d\mu_{ik}(\lam)\ \ge\ \om\,\mathbf E\bigl[a_i(s)a_k(t)E_\tau(r)\bigr]\ \text{ for all }\tau>0,\qquad E_\tau(r)=(4\pi\tau)^{-n/2}e^{-r^2/4\tau}.\]
+\end{enumerate}
+\begin{proof} (R1) is clear. (R2) is \eqref{polar}. (R3): $\Delta d_p\le(n-1)/d_p$ holds in the sense of distributions (here $\Delta=\tr\nabla^2$, $n\ge2$). So $\int\ip{\nabla\Psi}{\nabla d_p}=-\int\Psi\,\Delta d_p\ge-\int\Psi(n-1)/d_p$. (R4): the left side is $\int\!\!\int f\,d\nu\,d\nu$ for the push-forward $\nu$ of the volume under $\exp_x^{-1}$. (R5): put $a_i^x(y)=a_i(d(x,y))$ and let $\mu_{ik}(B)$ be the mean over $x$ of $\frac1\om\ip{a_i^x}{1_B(\Delta)a_k^x}$. The three identities are clear. The inequality is the bound of Cheeger and Yau \cite{CY}: the heat kernel satisfies $p_\tau(y,z)\ge E_\tau(d(y,z))$, and $a_i\ge0$.\end{proof}
+
+(R4) is the curved form of the positivity condition in three-point bounds for packings, with difference vectors replaced by $\exp_x^{-1}$. (R5) uses the third side $r$ of the triangle, which rules with one point do not see.
+
+\emph{The rules for a law.} (R2), (R3) and (R4) speak of fixed points of $M$. For a law of $(s,t,r,c)$ that is not given by a manifold we read (R2) for the law of $s$, (R3) in the mean for given $r$, and (R4) for the kernels $f$ that are invariant under rotations, which are functions of $(s,t,c)$. For the law $\mathcal P$ of a manifold these follow from the rules above.
+
+\emph{The law.} Let $n=3$. For $(s,t,r)\in[0,1]^3$ with $|s-t|\le r\le s+t$ and $\sig=s+t+r$ put
+\begin{equation}\label{K} K(s,t,r)=\begin{cases}\dfrac1{6\,str},&\sig<2,\\[2mm]\dfrac{e^{\sig-2}}{3\,str},&\sig>2,\end{cases}\qquad\text{and $K=0$ for all other $(s,t,r)\in[0,1]^3$.}\end{equation}
+Let $P$ have the density $27s^2t^2r^2K(s,t,r)$ on $[0,1]^3$. For $\sig<2$ this is the law of the Euclidean triangle $(0,p,q)$ with $p,q$ independent and uniform in the unit ball. 
+
+Let $\beta_1<\beta_2<\dots$ be the positive solutions of $\tan\beta=\beta$, so $\beta_1=j=4.4934\ldots$, and $F_k(r)=\sin(\beta_kr)/\beta_kr$, $F_0=1$, $\beta_0=0$. These are the radial Neumann eigenfunctions of the unit ball, with eigenvalues $\beta_k^2$. They are a complete orthogonal system in $L^2([0,1],3r^2dr)$. Put $N_k=\int_0^1F_k^2\,3r^2dr$.
+
+\begin{prop}\label{p:law}\begin{enumerate}\itemsep1pt
+\item[(a)] \emph{Marginals.} $\int_0^1K(s,t,r)\,3r^2dr=1$ for all $s,t\in(0,1)$. So under $P$ any two of the three distances are independent, each with density $3s^2$ on $[0,1]$.
+\item[(b)] \emph{Product formula.} For every $k$
+\[ \int_0^1F_k(r)K(s,t,r)\,3r^2dr=F_k(s)F_k(t),\qquad\text{so}\quad K=\sum_{k\ge0}\frac{F_k(s)F_k(t)F_k(r)}{N_k} .\]
+The series converges in $L^2$ in each variable.
+\end{enumerate}\end{prop}
+\begin{proof} Let $s+t\le1$. Then $\sig\le2$ for all $r\le s+t$. For a function $\phi$ put $U(r)=r\phi(r)$. Then
+\begin{equation}\label{dal} st\int_0^1\phi K\,3r^2dr=\frac12\int_{|s-t|}^{s+t}U(r)\,dr .\end{equation}
+Let $s+t>1$ and $x=2-s-t$. Then $|s-t|\le x<1$ and
+\begin{equation}\label{dal2} st\int_0^1\phi K\,3r^2dr=\frac12\int_{|s-t|}^{x}U(r)\,dr+\int_x^1U(r)\,e^{r-x}dr .\end{equation}
+(a) $\phi=1$, $U=r$. \eqref{dal} is $\frac14((s+t)^2-(s-t)^2)=st$. In \eqref{dal2} the first term is $\frac14(x^2-(s-t)^2)=(1-s)(1-t)$ and the second is $[(r-1)e^{r-x}]_x^1=1-x=s+t-1$. The sum is $st$.
+
+(b) $\phi=F_k$, $U=\sin(\beta r)/\beta$ with $\beta=\beta_k$. \eqref{dal} is $\frac1{2\beta^2}(\cos\beta(s-t)-\cos\beta(s+t))=\sin\beta s\,\sin\beta t/\beta^2=st\,F_k(s)F_k(t)$. In \eqref{dal2} an antiderivative of $e^r\sin\beta r$ is $e^r(\sin\beta r-\beta\cos\beta r)/(1+\beta^2)$, and it vanishes at $r=1$. So \eqref{dal2} is
+\[ \frac{\cos\beta(s-t)-\cos\beta x}{2\beta^2}-\frac{\sin\beta x-\beta\cos\beta x}{\beta(1+\beta^2)}=\frac{\cos\beta(s-t)}{2\beta^2}-\frac{(1-\beta^2)\cos\beta x+2\beta\sin\beta x}{2\beta^2(1+\beta^2)} .\]
+Since $\tan\beta=\beta$, $\cos2\beta=\frac{1-\beta^2}{1+\beta^2}$ and $\sin2\beta=\frac{2\beta}{1+\beta^2}$. So the last fraction is $\cos\beta(2-x)/2\beta^2=\cos\beta(s+t)/2\beta^2$, and the result is again $st\,F_k(s)F_k(t)$. The series is the expansion of $K(s,t,\cdot)$, which is bounded for fixed $s,t>0$ apart from the factor $1/r$, in the complete system.\end{proof}
+
+\emph{The angle.} Complete $P$ by a law of $c$. For $\sig<2$ let $c=c_E:=(s^2+t^2-r^2)/2st$, the law of cosines. For $\sig>2$ let $c$ be uniform on $[-1,c_*]$, independent of $r$ given $(s,t)$, where
+\[ c_*=\frac{s^2+t^2-(2-s-t)^2}{2st} .\]
+The mean of $c$ given $(s,t,r)$ is $\bar c=c_E$ for $\sig<2$ and $\bar c=\frac{c_*-1}2=-\frac{(1-s)(1-t)}{st}$ for $\sig>2$.
+
+\begin{thm}\label{t:law} Let $n=3$. The law $P$ satisfies (R1)--(R5) with $V=\om$ and $\lam_1$ replaced by $j^2$, the value in the bound of Theorem \ref{t:one}. In detail:
+\begin{enumerate}\itemsep1pt
+\item[(i)] It is symmetric and supported on triangles, and at every vertex $\tht=1$ on $[0,1)$ and $0$ after, the profile that is extremal in Theorem \ref{t:one}.
+\item[(ii)] (R3) holds, with the value $\int\Psi(1,t)\,\rho(1,t)\,dt\ge0$ on the left, where $\rho$ is the density of $(s,t)$ for given $r$.
+\item[(iii)] Seen from a vertex, the two other points are two independent uniform points of the unit ball in $\R^3$. So (R4) holds.
+\item[(iv)] (R5) holds with a measure supported in $\{0\}\cup\{\beta_1^2,\beta_2^2,\dots\}\subset\{0\}\cup[j^2,\infty)$.
+\item[(v)] Let $g_1,g_2$ be locally absolutely continuous on $(0,1)$ with $\int_0^1g_i^{\prime2}\,3s^2ds<\infty$. Then $\int|\nabla(g_1+g_2)|^2\ge j^2\Var(g_1+g_2)$ for the function $g_1(d_p)+g_2(d_q)$, computed in $P$ for given $r$.
+\end{enumerate}\end{thm}
+\begin{proof} (i) is clear from \eqref{K} and Proposition \ref{p:law} (a).
+
+(ii) For fixed $r$ the density of $(s,t)$ is proportional to $\rho=str\,h$ with $h=\frac12$ for $\sig<2$, $h=e^{\sig-2}$ for $\sig>2$. Put $\rho'=\bar c\rho$. The left side of (R3) is $\int(\rho\,\del_s\Psi+\rho'\del_t\Psi+\frac2s\rho\Psi)\,ds\,dt$. For $\sig<2$: $\rho=\frac12str$, $\rho'=\frac r4(s^2+t^2-r^2)$, so $\del_s\rho+\del_t\rho'=tr=\frac2s\rho$. For $\sig>2$: $\rho'=-r(1-s)(1-t)e^{\sig-2}$, so $\del_s\rho+\del_t\rho'=tr(1+s)e^{\sig-2}+tr(1-s)e^{\sig-2}=\frac2s\rho$. So after partial integration only boundary terms remain. On the line $s+t=2-r$ the flux is $\rho+\rho'$ from both sides: from below $\frac r4((s+t)^2-r^2)=r(1-r)$, from above $r(st-(1-s)(1-t))=r(s+t-1)=r(1-r)$. They cancel. On the edges $t=s+r$ and $s=t+r$ of the region one has $\sig\le2$ and $\bar c=1$, on $s+t=r$ one has $\bar c=-1$, and the flux $\pm(\rho-\rho')$ or $\rho+\rho'$ is $0$. On $t=1$ one has $\sig\ge2$ and $\rho'=0$. At $s=1$ the flux is $\rho(1,t)\ge0$. The case with $s$ and $t$ exchanged follows by symmetry.
+
+(iii) By Proposition \ref{p:law} (a) $s$ and $t$ are independent with density $3s^2$. We show that $c$ is uniform on $[-1,1]$ for given $(s,t)$. For given $(s,t)$ the density of $r$ for $\sig<2$ is $r/2st$, and $dc_E=-r\,dr/st$, so $c$ has the density $\frac12$ on the range of $c_E$. This range is $[-1,1]$ if $s+t\le1$, and $[c_*,1]$ if $s+t>1$. In the second case the part $\sig>2$ has the mass $\frac{s+t-1}{st}$ by the proof of Proposition \ref{p:law} (a), and $\frac{1+c_*}2=\frac{(s+t)^2-(2-s-t)^2}{4st}=\frac{s+t-1}{st}$. So $c$ has the density $\frac12$ on $[-1,c_*]$ too. (For $s+t>1$ one has $c_*>-1$, and $c_*\le1$ since $|s-t|\le2-s-t$.) With $B$ the unit ball, the integral in (R4), averaged over rotations of $f$, is $\int_B\!\int_Bf\ge0$.
+
+(iv) Put $\hat a_{ik}=\int_0^1a_iF_k\,3r^2dr$ and $\mu_{il}=\sum_{k\ge0}\delta_{\beta_k^2}\,\hat a_{ik}\hat a_{lk}/N_k$. It is positive semidefinite. The three identities in (R5) are $\hat a_{i0}\hat a_{l0}=\mathbf E[a_i(s)a_l(t)]$, Parseval's formula, and partial integration with $F_k'(1)=0$. Let $h_\tau=\sum_ke^{-\tau\beta_k^2}F_k/N_k$; then $h_\tau/\om$ is the heat kernel of the unit ball with Neumann condition, from the centre. By the product formula $\mathbf E[a_i(s)a_l(t)F_k(r)]=\hat a_{ik}\hat a_{lk}$. So
+\[ \int e^{-\tau\lam}d\mu_{il}=\mathbf E\bigl[a_i(s)a_l(t)h_\tau(r)\bigr]\ge\om\,\mathbf E\bigl[a_i(s)a_l(t)E_\tau(r)\bigr] .\]
+The inequality needs $a_i\ge0$, $K\ge0$ and $h_\tau\ge\om E_\tau$ on $[0,1]$. For the last one let $\eps>0$ and let $v_\eps$ be the solution of the heat equation in the ball with Neumann condition and initial value $E_\eps$. Then $w=v_\eps(\tau)-E_{\tau+\eps}$ solves the heat equation with initial value $0$, and $\del_rw=-\del_rE_{\tau+\eps}\ge0$ on the boundary. So $w\ge0$ by the maximum principle. For $\eps\to0$, $v_\eps(\tau)\to h_\tau/\om$.
+
+(v) Let $g_1=\sum_kx_kF_k/\sqrt{N_k}$, $g_2=\sum_ky_kF_k/\sqrt{N_k}$, first finite sums. Let $\mathbf E_r$ be the mean for given $r$. By the product formula $\mathbf E_r[F_k(s)F_l(t)]=\delta_{kl}N_kF_k(r)$, so $\Var(g_1+g_2)=\sum_{k\ge1}(x_k^2+y_k^2+2F_k(r)x_ky_k)$. By (ii) with $s$ and $t$ exchanged and $\Psi=F_k'(t)g(s)$, which vanishes at $t=1$ (there (ii) is an identity, so the sign of $\Psi$ does not matter), $\mathbf E_r[F_k'(t)g'(s)c]=-\mathbf E_r[(F_k''+\frac2tF_k')(t)g(s)]=\beta_k^2\mathbf E_r[F_k(t)g(s)]$. So the energy is $\sum_{k\ge1}\beta_k^2(x_k^2+y_k^2+2F_k(r)x_ky_k)$. Since $|F_k(r)|\le1$, each bracket is $\ge0$, and $\beta_k^2\ge j^2$. The general case follows by approximation.\end{proof}
+
+A proof of $m\le\ms_3-\delta$ for closed $3$-manifolds with $\Ric\ge0$ cannot use only the rules (R1)--(R5) in this form, test functions $g_1(d_p)+g_2(d_q)$ and the heat kernel inequality (R5). For arbitrary functions $g(d_p,d_q)$ of two distances the inequality $\int|\nabla g|^2\ge j^2\Var g$ in $P$ was only computed (finite elements, \prog{two\_centres.py} and \prog{two\_centres\_check.py}). The two lowest non-zero eigenvalues tend to $j^2$, where $F_1(d_p)$ and $F_1(d_q)$ are exact eigenfunctions. For $n=3$ the third one has converged; it was at least $1.67\,j^2$ at the eight values of $r$ that were tried (\prog{three\_eigenvalues.py}). For $n=7$ it was above $j^2$ on every grid, but has not converged: for $r=0.1$ it falls from $2.20\,j^2$ to $1.52\,j^2$ as the grid is refined.
+
+$P$ is not the law of a manifold, by Theorem \ref{t:strict}. That proof uses more: if every point has the extremal profile, all balls of radius $\frac12$ are flat, and then the global structure of the cut locus gives a contradiction. The first part is information on second derivatives of the distance, and we have no version of it with explicit constants.
+
+\emph{Dimension $7$: computation only.} The analogous kernel is $K_7=\sum_{k\ge0}F_k(s)F_k(t)F_k(r)/N_k$, with the radial Neumann eigenfunctions $F_k$ of the unit ball in $\R^7$. It is symmetric, and marginals, the product formula, (R3) and (v) hold by the same proofs \emph{if} $K_7\ge0$, if it vanishes off the triangles, and with the $\bar c$ that belongs to it. These two properties, and the existence of a law of the angle with the right marginal, were seen in computations with up to $3200$ modes (\prog{two\_centres.py}, \prog{three\_points.py}, \prog{three\_flat.py}, \prog{three\_angle.py}). They are not proved.
+
+\section{Ricci-flat manifolds of dimension 7}\label{s:ricci}
+In this section $n=7$ and $V=\om=\om_7=16\pi^3/105$, so $R=1$, $k=j=6.98793200\ldots$ and $\ms=\ms_7$. $F$ is the function \eqref{F} on $[0,1]$, $a=-F(1)=0.0411049\ldots$, and
+\[ G(s)=\int_0^sFr^6dr=-\frac{s^6F'(s)}{j^2}\ge0,\qquad G(1)=0 .\]
+Let $\nu_p=-d\tht_p$, a probability measure on $(0,D]$ with $\tht_p(r)=\nu_p((r,\infty))$. Then \eqref{polar} becomes $\int_Mh(d_p)=7\om\int\bigl(\int_0^shr^6dr\bigr)d\nu_p(s)$. In particular $\int s^7d\nu_p=1$. Let
+\begin{equation}\label{X} X_p=\frac{\vol(M\setminus B_1(p))}V=\int(s^7-1)_+\,d\nu_p=\int(1-s^7)_+\,d\nu_p\ \in[0,1]\end{equation}
+be the part of the volume outside the ball that would contain all of it in flat space.
+
+\begin{thm}\label{t:rf} Every closed Ricci-flat $7$-manifold has $\lam_1\le(1-6\cdot10^{-8})\,j^2(\om/V)^{2/7}$. So
+\[ m(M)\le8.72345852,\qquad\text{while}\quad\ms_7=8.72345878\ldots\]\end{thm}
+The rest of the section proves this. The plan: a deficit of volume near one point improves Theorem \ref{t:one} by an explicit amount (\ref{ss:def}, \ref{ss:R}). If the curvature is large somewhere, the elliptic equation for the curvature of a Ricci-flat metric forces such a deficit at the point of largest curvature (\ref{ss:alg}--\ref{ss:A}). If it is small everywhere, the manifold is close to flat and the packing argument of Blichfeldt gives a deficit (\ref{ss:B}).
+
+\subsection{The deficit formula}\label{ss:def}
+Put $E(s)=-\int_s^1(F+a)r^6dr$ for $s\le1$ and $E=0$ for $s\ge1$.
+\begin{lem}\label{l:def} Let $M$ be closed, $\Ric\ge0$, $V=\om$. For every $p$, with $\nu=\nu_p$, $X=X_p$, $e=\int|E|\,d\nu$,
+\[ \lam_1\le j^2\Bigl(1-\frac BW\Bigr),\qquad B=\int_{[0,1]}(F+a)G\,d\nu+7e\Bigl(\frac a7-e\Bigr),\qquad0<W\le a^2\Bigl(\frac12+\frac X7\Bigr).\]
+All terms of $B$ are $\ge0$.\end{lem}
+\begin{proof} Extend $F$ by $-a$ to $s\ge1$, and let $\bar G(s)=\int_0^sFr^6dr$ for all $s$, so $\bar G=G$ on $[0,1]$ and $\bar G=-a(s^7-1)/7$ beyond. By partial integration $\int_0^s(j^2F^2-F'^2)r^6dr=j^2F(s)G(s)$ for $s\le1$. For $s\ge1$ both $\int_0^s(j^2F^2-F'^2)r^6dr$ and $j^2F(s)\bar G(s)$ are $j^2a^2(s^7-1)/7$. Test with $u=F(d_p)$. Then
+\begin{gather*} \int_M(u-\bar u)^2=7\om W,\qquad W=\int\Bigl(\int_0^sF^2r^6dr\Bigr)d\nu-7\Bigl(\int\bar G\,d\nu\Bigr)^2,\\
+j^2\int_M(u-\bar u)^2-\int_M|\nabla u|^2=7\om j^2B,\end{gather*}
+with $B=\int F\bar G\,d\nu-7(\int\bar G\,d\nu)^2$. So $\lam_1\le j^2(1-B/W)$. Now $\bar G=E-a(s^7-1)/7$ for all $s$, and $\int(s^7-1)d\nu=0$. So $\int\bar G\,d\nu=\int E\,d\nu=-e$ and $\int F\bar G\,d\nu=\int(F+a)\bar G\,d\nu+ae$, where $F+a=0$ beyond $1$. This is the formula for $B$. Since $0\le F+a$, $-E=|E|$; since $E=G-a(1-s^7)/7$ with $G\ge0$,
+\begin{equation}\label{Eb} |E(s)|\le\tfrac a7(1-s^7)\quad(s\le1),\end{equation}
+so $e\le a/7$.
+
+For $W$: multiply the equation of $F$ by $r^7F'$. This gives $\frac d{dr}\bigl[\frac{r^7}2(F'^2+j^2F^2)\bigr]=\frac72r^6(F'^2+j^2F^2)-6r^6F'^2$. Integrate over $[0,1]$ and use $\int_0^1F'^2r^6=j^2\int_0^1F^2r^6$. The result is $\int_0^1F^2r^6dr=\frac12F(1)^2=\frac{a^2}2$. So $\int_0^sF^2r^6dr\le\frac{a^2}2+\frac{a^2}7(s^7-1)_+$, and \eqref{X} gives the bound for $W$.\end{proof}
+
+\subsection{Proposition R}\label{ss:R}
+The next inequality is needed in one variable only.
+\begin{lem}\label{l:one} Let $0\le\kap\le\frac12$. Then $(F+a)G+\kap a|E|\ge\frac{\kap a^2}7(1-s^7)^3$ on $[0,1]$.\end{lem}
+\begin{proof} Since $(F+a)G\ge0$, it is enough to take $\kap=\frac12$. Use the variable $x=1-s^7\in[0,1]$ and the functions $y=(F+a)/a\ge0$ and $Y(x)=\int_0^xy\,dx'$. Then $|E|=\frac a7Y$ and $G=\frac a7(x-Y)\ge0$, and the claim for $\kap=\frac12$ is
+\begin{equation}\label{claim} 2y(x-Y)+Y\ge x^3 .\end{equation}
+$y$ increases with $x$, because $F$ falls. From $F'=-j^2s^{-6}G$ one gets
+\begin{equation}\label{yode} \frac{dy}{dx}=\kap_0(1-x)^{-12/7}(x-Y),\qquad\kap_0=\frac{j^2}{49}\in(0.9965,1).\end{equation}
+\emph{Where $y\ge\frac12$:} the left side of \eqref{claim} is at least $x-Y+Y=x\ge x^3$.
+
+\emph{Where $y\le\frac12$.} This is an interval $[0,x_1]$. There $Y\le xy$, so $\frac{dy}{dx}\ge\kap_0(1+\frac{12}7x)\,x\,(1-y)$. Integrate: $y\ge1-e^{-z}$ with $z=\kap_0(\frac{x^2}2+\frac{4x^3}7)$. From $y\le\frac12$ we get $z\le\log2$, and so $x\le0.85$. Moreover $y\ge y_0:=z-\frac{z^2}2\ge0.65z\ge0.32x^2$, and so $Y\ge Y_0:=0.1x^3$. The left side of \eqref{claim} increases in $Y$ because $2y\le1$, and in $y$ because $x\ge Y$. So it is at least $2y_0(x-Y_0)+Y_0$. Since $1-2y_0=(1-z)^2$, it remains to show that
+\[ \frac{2y_0}{x^2}-1+0.1(1-z)^2=\kap_0-1+\tfrac{8\kap_0}7x-\kap_0^2x^2\bigl(\tfrac12+\tfrac{4x}7\bigr)^2+0.1(1-z)^2\ge0 .\]
+For $x\le0.1$ this is at least $-0.0035-0.0032+0.098>0$. For $0.1\le x\le0.85$ the third term is at most $0.85\cdot0.972\,x\le0.827x$ and the second at least $1.138x$, so the sum is at least $-0.0035+0.031>0$.\end{proof}
+\begin{rem} There is a second, independent proof with interval arithmetic. \eqref{claim} is equivalent to $G(F+\frac a2)+\frac{a^2}{14}u(1-u)(2-u)\ge0$ with $u=s^7$, which is clear where $F\ge-\frac a2$; near $s=1$ the left side is $a^2t^3(\frac7{12}(j^2-42)+O(t))$ with $t=1-s$, and it is enclosed by a Taylor polynomial of degree $40$ with interval arithmetic (\prog{lemma\_6\_3\_intervals.py}).\end{rem}
+
+\begin{prop}[Proposition R]\label{p:R} Let $M^7$ be closed with $\Ric\ge0$ and $V=\om$. Suppose that some point has $X_p\ge\kap$ with $0<\kap\le\frac12$. Then
+\[ \lam_1\le j^2(1-\eta),\qquad\eta=\min\Bigl(\frac{\kap^3}{7+2\kap},\ \frac1{72(D_0^7-1)}\Bigr),\qquad D_0=1.657857 .\]\end{prop}
+For example $\kap=0.1$ gives $m\le8.72286$. The second number in the minimum is $4.155\ldots\cdot10^{-4}$.
+\begin{proof} If $\lam_1<0.99j^2$, nothing is to be shown. Otherwise Cheng's inequality $\lam_1\le(2j_{5/2,1}/D)^2$ \cite{Che}, where $j_{5/2,1}$ is the first positive zero of $J_{5/2}$, gives $D\le2j_{5/2,1}/(j\sqrt{0.99})<D_0$. Use Lemma \ref{l:def}. By \eqref{Eb} $e\le\frac a7X$, and also $e\le\frac a7\nu([0,1])$. Moreover $X\le(D_0^7-1)\,\nu((1,\infty))$. So
+\[ \frac a7-e\ge\frac{a\kap'}7,\qquad\kap'=\max\Bigl(1-X,\frac X{D_0^7-1}\Bigr),\qquad\text{and}\qquad B\ge\int_{[0,1]}\bigl[(F+a)G+\kap'a|E|\bigr]d\nu .\]
+If $X\le\frac12$, then $\kap'\ge\frac12$. By Lemma \ref{l:one} and Jensen's inequality for $t\mapsto t^3$, $B\ge\frac{a^2}{14}\int(1-s^7)_+^3d\nu\ge\frac{a^2}{14}X^3$. So $B/W\ge X^3/(7+2X)$, which increases in $X$. If $X\ge\frac12$, then $\kap'\ge\kap_1:=1/(2(D_0^7-1))$, and $\kap_1<\frac12$. In the same way $B\ge\frac{\kap_1a^2}7X^3\ge\frac{\kap_1a^2}{56}$, and $W\le a^2(\frac12+\frac17)$. So $B/W\ge\kap_1/36$.\end{proof}
+\begin{rem} So an explicit $c<1$ with $V\le c\,\om D^7$ for all closed $M^7$ with $\Ric\ge0$ would give an explicit bound below $\ms_7$, and conversely: if $X_p\ge\kap$ for some $p$, then $V\le(1-\kap)\om D^7$ by the proof of Corollary \ref{c:wu}; and if $V\le c\,\om D^7$ with $2^{-7}\le c<1$, then $X_p\ge\kap=y/(1+y)$ for some $p$, with $y=(c^{-1/7}-1)^7$. (If $X_p<\kap$ for all $p$, take $p,q$ at distance $D$. The ball $B_{D-1}(q)$ lies outside $B_1(p)$, so its volume is less than $\kap\om$. As $\vol B_1(q)>(1-\kap)\om\ge\kap\om$, $D<2$, and by Bishop and Gromov $(D-1)^7(1-\kap)<\kap$. So $D<c^{-1/7}$, a contradiction.) This is Wu's question again.\end{rem}
+
+If $X_p\le0.01$, then $1-X_p\ge0.99$ and $W\le\frac{a^2}2(1+\frac{0.02}7)$. So Lemma \ref{l:def} gives
+\begin{equation}\label{H} \lam_1\le j^2\Bigl(1-\int_{[0,1]}H\,d\nu_p\Bigr),\qquad H=\frac{2\,[(F+a)G+0.99\,a|E|]}{a^2(1+0.02/7)} .\end{equation}
+\begin{lem}\label{l:H} $H(0)=1.98/7.02=0.28205\ldots$, $H\ge H(0)$ on $[0,0.799]$, $H$ falls on $[0.79,1]$, and $H\ge0$.\end{lem}
+\begin{proof} With $|E|=\frac a7(1-s^7)-G$ the bracket in \eqref{H} is $\Phi=G(F+0.01a)+\frac{0.99a^2}7(1-s^7)$. This gives $H(0)$. The first claim is $\frac G{s^7}(F+0.01a)\ge\frac{0.99a^2}7$. Here $G/s^7$ is $\frac17$ of the mean of $F$ over the ball of radius $s$; it falls, and so does $F$. At $s=0.799$ both factors are positive and the inequality holds with the difference $2.80\cdot10^{-6}$ (the right side is $2.39\cdot10^{-4}$). So it holds for all smaller $s$. For the second claim, $\Phi'=s^6(F+a)(F-0.99a)+GF'$. This is negative where $F<0.99a$, and $F(0.79)-0.99a=-0.0201\ldots$\end{proof}
+The two evaluations were done with interval arithmetic (\prog{ricci\_flat\_intervals.py}).
+
+\subsection{Curvature of a Ricci-flat metric}\label{ss:alg}
+From now on $\Ric=0$ and $\Delta=\tr\nabla^2$. Let $R_{ijkl}$ be the curvature with $R_{ikjl}\delta_{ij}=\Ric_{kl}$ (positive on spheres) and $|\Rm|^2=\sum R_{ijkl}^2$. For a unit vector $v$ let $R_v=R(\cdot,v)v$, $(R_v)_{ab}=R_{iajb}v_iv_j$. It is symmetric, trace-free, and acts on $v^\perp=\R^6$.
+\begin{lem}\label{l:alg}\begin{enumerate}\itemsep1pt
+\item[(a)] The mean of $|R_v|^2$ over the unit sphere is $|\Rm|^2/42$, and $|R_v|^2\le|\Rm|^2/5$ for each $v$.
+\item[(b)] $|\nabla_vR_v|^2\le\frac3{20}|\nabla\Rm|^2$.
+\item[(c)] All sectional curvatures satisfy $|\sec|\le|\Rm|/\sqrt6$.
+\item[(d)] $-\ip{\Delta\Rm}{\Rm}\le g_0|\Rm|^3$ with $g_0=\frac32\cdot\frac{19}{\sqrt{420}}+\frac32\sqrt{\frac53}=3.32714\ldots$
+\end{enumerate}\end{lem}
+\begin{proof} (a) The mean of $v_iv_jv_kv_l$ is $\frac1{63}(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk})$. The first term gives $|\Ric|^2=0$, the second $|\Rm|^2$, the third $R_{iajb}R_{jaib}=\frac12|\Rm|^2$ by the first Bianchi identity. The sum is $\frac1{63}\cdot\frac32|\Rm|^2$. For the second claim split the components of $\Rm$ according to the number of indices $v$. Those with two indices $v$ give $4|R_v|^2$. Those without $v$ form an algebraic curvature tensor $T$ on $\R^6$ with Ricci tensor $-R_v$, which is trace-free, so $|T|^2\ge\frac4{6-2}|R_v|^2$. Together $|\Rm|^2\ge5|R_v|^2$.
+
+(b) By the two Bianchi identities and $\Ric=0$ all traces of $\nabla\Rm$ vanish, and $Z=\nabla\Rm$ lies in the space $\mathcal V$ of tensors $Z_{m;iajb}$ with the symmetries of $\nabla\Rm$ and vanishing traces. It is the irreducible representation of $SO(7)$ with highest weight $(3,2,0)$, and by Weyl's formula its dimension is $693$. Let $Z_v=\nabla_vR_v$, $(Z_v)_{ab}=Z_{m;iajb}v_mv_iv_j$. The mean of $|Z_v|^2$ over $v$ is an invariant quadratic form on $\mathcal V$, so it is $c_1|Z|^2$. To find $c_1$ take the complex tensor $Z=\alpha\otimes\tau\otimes\tau$, $\tau=\alpha\otimes\beta-\beta\otimes\alpha$, $\alpha=e_1+ie_2$, $\beta=e_3+ie_4$, which lies in $\mathcal V\otimes\C$, and the hermitian norm. $|Z|^2=2\cdot8\cdot8=128$. With $A=v_1^2+v_2^2$ and $A'=v_3^2+v_4^2$ one has $|Z_v|^2=A\cdot(2(A+A'))^2$. The mean of $A^3+2A^2A'+AA'^2$ over $S^6$ is $\frac{48+32+16}{7\cdot9\cdot11}$. So $c_1=\frac{4\cdot96}{693\cdot128}=\frac1{231}$. Now fix $v$. The map $Z\mapsto Z_v$ from $\mathcal V$ to the trace-free symmetric tensors on $v^\perp$ commutes with $SO(6)$, and the target is irreducible of dimension $20$. By Schur's lemma $|Z_v|^2\le c_2|Z|^2$ with the best constant $c_2$ determined by $20c_2=\sum_i|(Z_i)_v|^2$ for an orthonormal basis $Z_i$ of $\mathcal V$. This sum does not depend on $v$, so it is equal to its mean $693/231=3$. So $c_2=\frac3{20}$.
+
+(c) The largest eigenvalue of a trace-free symmetric $6\times6$ matrix is at most $\sqrt{5/6}$ times its norm. By (a) $|\sec|\le\sqrt{\frac56}\cdot\frac{|\Rm|}{\sqrt5}$.
+
+(d) By the second Bianchi identity and $\nabla^mR_{mjkl}=0$, $\ip{\Delta\Rm}\Rm=-2R_{ijkl}[\nabla_m,\nabla_i]R_{jmkl}$. Commuting gives
+\[ R_{ijkl}[\nabla_m,\nabla_i]R_{jmkl}=R_{ijkl}R_{mijp}R_{pmkl}+2R_{ijkl}R_{mikp}R_{jmpl}+(\text{a term with }\Ric)=\tfrac12\alpha_1+2\alpha_2 ,\]
+where $\alpha_1=R_{ijkl}R_{klmp}R_{mpij}$ and $\alpha_2=\tr\mathcal M^3$ for the operator $(\mathcal Mh)_{ab}=R_{acbd}h_{cd}$ on two-tensors. (For the first term use the first Bianchi identity in the form $R_{mijp}-R_{mjip}=-R_{mpij}$.) Let $\Rh$ be the curvature operator on $\Lambda^2$, $(\Rh h)_{ab}=\frac12R_{abcd}h_{cd}$. Then $\alpha_1=8\tr\Rh^3$. By the first Bianchi identity $\mathcal M=\Rh$ on $\Lambda^2$. On symmetric tensors $\mathcal M$ kills the metric and defines $\Rr$ on the space $S^2_0$ of trace-free ones. So
+\begin{equation}\label{cubic} -\ip{\Delta\Rm}\Rm=\alpha_1+4\alpha_2=12\tr\Rh^3+4\tr\Rr^3 .\end{equation}
+Both operators are trace-free, $|\Rh|^2=\frac14|\Rm|^2$, $|\mathcal M|^2=|\Rm|^2$, so $|\Rr|^2=\frac34|\Rm|^2$. For a trace-free symmetric matrix $A$ of size $N$, $\tr A^3\le\frac{N-2}{\sqrt{N(N-1)}}|A|^3$. For $\Rh$, $N=21$, this is $\tr\Rh^3\le\frac{19}{\sqrt{420}}\cdot\frac18|\Rm|^3$. For $\Rr$ use $\tr\Rr^3\le\lam_{\max}|\Rr|^2$. If $h\in S^2_0$, $|h|=1$, then $\ip{\Rr h}h=\frac12\ip\Rm{A_h}$ with $(A_h)_{ipkq}=h_{ik}h_{pq}-h_{iq}h_{pk}$. As $\Rm$ is a Weyl tensor, only the Weyl part of $A_h$ counts. Its norm is given by $|A_h|^2-\frac45|\Ric(A_h)|^2+\frac1{15}\mathrm{scal}(A_h)^2$ with $|A_h|^2=2-2\tr h^4$, $\Ric(A_h)=-h^2$, $\mathrm{scal}(A_h)=-1$. This is $\frac{31}{15}-\frac{14}5\tr h^4\le\frac53$, because $\tr h^4\ge\frac17$. So $\lam_{\max}\le\frac12\sqrt{\frac53}|\Rm|$. Together $g_0=\frac{12}8\cdot\frac{19}{\sqrt{420}}+4\cdot\frac12\sqrt{\frac53}\cdot\frac34$.\end{proof}
+At the bolt of the Eguchi--Hanson metric times $\R^3$ the quotient in (d) is $\sqrt{3/2}$. So $g_0$ could at best be lowered to $1.2247$.
+
+\subsection{A gradient bound at the point of largest curvature}\label{ss:grad}
+Let $K=\max|\Rm|>0$, attained at $p_0$. Let
+\[ g(t)=\frac1{7\om}\int_{t<c(v)}|\nabla\Rm|^2(\exp_{p_0}tv)\,\frac{J(v,t)}{t^6}\,dv .\]
+\begin{lem}\label{l:grad} For every $t>0$, $\int_0^t(t^3-u^3)\sqrt{g(u)}\,du\le\frac34t^4\sqrt{g_0K^3}$.\end{lem}
+\begin{proof} The function $w=K^2-|\Rm|^2$ is $\ge0$, vanishes at $p_0$, and by Lemma \ref{l:alg} (d) $\Delta w=-2|\nabla\Rm|^2-2\ip{\Delta\Rm}\Rm\le2g_0K^3-2|\nabla\Rm|^2$. For $s>0$ let $G_s=\frac15(d^{-5}-s^{-5})_+$ with $d=d_{p_0}$. Since $\Delta d\le6/d$ in the sense of distributions, also across the cut locus, and since $d^{-5}$ falls in $d$, $\Delta G_s\ge-7\om\,\delta_{p_0}$. So $\int G_s\Delta w=\int w\,\Delta G_s\ge-7\om\,w(p_0)=0$, and
+\[ \int_MG_s|\nabla\Rm|^2\le g_0K^3\int_MG_s\le g_0K^3\cdot7\om\int_0^s\frac{u-u^6s^{-5}}5du=g_0K^3\frac{\om s^2}2 .\]
+In polar coordinates this is $\int_0^s\frac{u-u^6s^{-5}}5\,g(u)\,du\le\frac{g_0K^3s^2}{14}$. For $0<u<t$
+\begin{equation}\label{kern} t^3-u^3=\int_u^t\frac{u-u^6s^{-5}}5\Bigl(\frac{6t^3}{s^2}+6s\Bigr)ds+3t^2\,\frac{u-u^6t^{-5}}5 .\end{equation}
+So $\int_0^t(t^3-u^3)g\,du\le\frac{g_0K^3}{14}\bigl[\int_0^t(6t^3+6s^3)ds+3t^4\bigr]=\frac34g_0K^3t^4$. Since $\int_0^t(t^3-u^3)du=\frac34t^4$, the claim follows from the Cauchy--Schwarz inequality.\end{proof}
+
+\subsection{The volume deficit at this point}\label{ss:defect}
+Let $\zeta\in(0,1)$. For $D,\rho>0$ with $D<\frac{5\zeta}{42}$ put
+\[ A=\frac13\sqrt{\frac1{42}-\frac D{5\zeta}},\qquad B'=\frac14\sqrt{\frac3{20}}\sqrt{\frac{g_0}{1-\zeta}},\qquad C=\sqrt{\frac{-\log(1-\zeta)\,D}{1-\zeta}},\]
+\begin{equation}\label{Phi} \Phi(D,\rho)=(1-\zeta)\int_0^\rho\tau\Bigl(1-\frac\tau\rho\Bigr)\Bigl(A\tau-B'\tau^2-\frac C{\tau(1-\tau/\rho)}\Bigr)_+^2d\tau .\end{equation}
+\begin{lem}\label{l:defect} Let $D=1-\tht_{p_0}(r)$. If $D<\frac{5\zeta}{42}$, then $D\ge\Phi(D,r\sqrt K)$.\end{lem}
+\begin{proof} Along $\gam_v(t)=\exp_{p_0}(tv)$, before the cut point, let $\frac1t+S(t)$ be the shape operator of the distance sphere. The Riccati equation is
+\begin{equation}\label{ricc} (t^2S)'=-t^2(S^2+R_{\dot\gam}),\qquad t^2S\to0\ \ (t\to0).\end{equation}
+As $\tr R_{\dot\gam}=0$, $(t^2\tr S)'=-t^2|S|^2$, and $(\log Jt^{-6})'=\tr S$. So $\tr S\le0$ and
+\begin{equation}\label{logJ} -\log\frac{J(v,r)}{r^6}=\int_0^rt\Bigl(1-\frac tr\Bigr)|S|^2dt .\end{equation}
+Put $T(t)=t^{-2}\int_0^tu^2R_{\dot\gam}(u)du$. By \eqref{ricc} $S=-T-N$ with $N=t^{-2}\int_0^tu^2S^2du\ge0$ and $|N|\le\tr N=|\tr S|$. So $|S|\ge|T|-|\tr S|$. With parallel transport along $\gam_v$ and Lemma \ref{l:alg} (b)
+\[ \Bigl|T(t)-\frac t3R_v(p_0)\Bigr|\le\frac1{3t^2}\int_0^t(t^3-u^3)\sqrt{\tfrac3{20}}\,|\nabla\Rm|(\gam_v(u))\,du .\]
+
+Let $x_v=J(v,r)r^{-6}$ if $r<c(v)$, and $x_v=0$ otherwise. Then $D$ is the mean of $1-x_v$ over the unit sphere. Let $\mathcal G$ be the set of directions with $x_v\ge1-\zeta$. The other directions have the measure $\le D/\zeta$ (total measure $1$). For $v\in\mathcal G$ we have $J/t^6\ge1-\zeta$ for all $t\le r$. Let $\nm\cdot$ be the $L^2$ norm over $\mathcal G$. We bound three terms.
+
+\emph{First.} By Lemma \ref{l:alg} (a) $\nm{R_v(p_0)}^2\ge\frac{K^2}{42}-\frac D\zeta\cdot\frac{K^2}5=(3AK)^2$.
+
+\emph{Second.} $\nm{\nabla\Rm(\gam_v(u))}^2\le g(u)/(1-\zeta)$. By Minkowski's inequality and Lemma \ref{l:grad} the error in $T$ has a norm $\le\frac1{3t^2}\sqrt{\frac3{20}}\cdot\frac34t^4\sqrt{\frac{g_0K^3}{1-\zeta}}=B'K^{3/2}t^2$.
+
+\emph{Third.} For $u\le t<r$, $u^2\le\frac t{1-t/r}\,u(1-\frac ur)$. So by \eqref{logJ} $|\tr S(t)|=t^{-2}\int_0^tu^2|S|^2du\le\frac{-\log x_v}{t(1-t/r)}$. On $\mathcal G$, $-\log x\le-\log(1-\zeta)$ and $-\log x\le\frac{1-x}x\le\frac{1-x}{1-\zeta}$. So $\nm{\log x_v}\le C$.
+
+Together $\nm{S(t)}\ge AKt-B'K^{3/2}t^2-\frac C{t(1-t/r)}$. Finally $1-x\ge x(-\log x)\ge(1-\zeta)(-\log x)$ on $\mathcal G$, so \eqref{logJ} gives $D\ge(1-\zeta)\int_0^rt(1-\frac tr)\nm S^2dt$. Substitute $\tau=t\sqrt K$, $\rho=r\sqrt K$.\end{proof}
+
+$\Phi$ falls in $D$ and increases in $\rho$. So if $\Phi(d,\rho_0)>d$ for some $d<\frac{5\zeta}{42}$, then $D>d$ whenever $r\sqrt K\ge\rho_0$: otherwise $D\ge\Phi(D,r\sqrt K)\ge\Phi(d,\rho_0)>d$.
+\begin{lem}\label{l:num} For $\zeta=5\cdot10^{-4}$,
+\begin{align*} \Phi(2.2\cdot10^{-7},\,0.795\sqrt{0.7})&>2.2\cdot10^{-7},\\ \Phi(1.956\cdot10^{-7},\,0.6\sqrt{0.7})&>1.956\cdot10^{-7},\\ \Phi(2.94\cdot10^{-7},\,10^4)&>2.94\cdot10^{-7}.\end{align*}\end{lem}
+\begin{proof} Lower sums with interval arithmetic, \prog{ricci\_flat\_intervals.py}. The values are $2.2021\cdot10^{-7}$, $1.9589\cdot10^{-7}$, $2.9492\cdot10^{-7}$.\end{proof}
+
+\subsection{Large curvature}\label{ss:A}
+Let $K\ge0.7$. By the last lemma $1-\tht_{p_0}(0.795)\ge2.2\cdot10^{-7}$, that is $\nu_{p_0}([0,0.795])\ge2.2\cdot10^{-7}$. If $X_{p_0}\le0.01$, then \eqref{H} and Lemma \ref{l:H} give $\lam_1\le j^2(1-\eta)$ with
+\[ \eta\ge H(0)\cdot2.2\cdot10^{-7}\ge6.2\cdot10^{-8} .\]
+If $X_{p_0}\ge0.01$, Proposition \ref{p:R} gives $\eta\ge10^{-6}/7.02\ge1.42\cdot10^{-7}$.
+
+\subsection{Small curvature}\label{ss:B}
+Let $K\le0.7$. This includes flat manifolds. Put $\Lam=0.7/\sqrt6=0.28577\ldots$ By Lemma \ref{l:alg} (c) $|\sec|\le\Lam$. By Rauch there are no conjugate points at distances below $\pi/\sqrt\Lam=5.87\ldots$ Let $p\in M$ and $\rho=\inj(p)$.
+
+\emph{Volumes.} Along geodesics from any point $J(v,t)t^{-6}\ge J_0$ for $t\le1.3$, also after the cut point, with $J_0=0.99832\ldots$ For $|R_{\dot\gam}|\le0.7/\sqrt5$, so \eqref{ricc} gives $|S|\le c't$ with $c'=0.1084$ as long as $t\le1.3$: if it holds up to $t$, then $|S(t)|\le t(\frac{0.7}{3\sqrt5}+\frac{c'^2\,1.69}5)<0.10833\,t$. Now use \eqref{logJ}: $\int_0^rt(1-\frac tr)c'^2t^2dt=\frac{c'^2r^4}{20}$, so one can take $J_0=\exp(-c'^2\,1.3^4/20)$. In particular $B_{\min(\rho,1.3)}(p)$ has volume at least $J_0\,\om\min(\rho,1.3)^7$, so $\rho\le1.01$.
+
+\emph{Step 1: $\rho\le\rho_1$ with $\rho_1=0.942447\ldots$} Let $b\le1.3$, $x\in M$, and let $w_1,\dots,w_N\in T_xM$ be the vectors with $|w_i|<b$ and $\exp_xw_i=p$. We claim that $w_i\ne w_k$ have distance at least $2\rho$ in the metric $h$ of constant curvature $-\Lam$ on $T_xM$ (with the same geodesics through $0$). Suppose not. On $|w|<5.87$ the map $\exp_x$ is a local diffeomorphism, and $\exp_x^*g\le h$ because $\sec\ge-\Lam$ (Rauch). The $h$-segment from $w_i$ to $w_k$ stays in the ball $|w|<b$. So its image is a loop at $p$ of length less than $2\rho$. It stays in $B_\rho(p)$. Contract it radially to $p$ in $B_\rho(p)$. This does not lengthen curves, because $\sec\le\Lam$ and $\rho<\pi/2\sqrt\Lam=2.93\ldots$, so Jacobi fields that vanish at $p$ grow up to this distance. Lift the loops to $T_xM$, starting at $w_i$. The lifts have length less than $2\rho\le2.02$ and stay in $|w|\le3.4$, so they exist. Their end points lie over $p$ and depend continuously on the parameter, so they do not move. At the end of the contraction the lift is constant. So $w_k=w_i$, a contradiction.
+
+On $|w|\le b$, $h\le\sig^2$ times the Euclidean metric with $\sig=\sinh(\sqrt\Lam b)/\sqrt\Lam b$. So the Euclidean distances satisfy $|w_i-w_k|\ge2\rho/\sig$. Let $q=b/\sqrt2$ and suppose that $q\le\rho/\sig$. Then $|w_i-w_k|\ge2q$, and by Blichfeldt's argument
+\[ 2N(N-1)q^2\le\sum_{i<k}|w_i-w_k|^2\le N\sum_i|w_i|^2,\qquad\text{so}\qquad\sum_i\Bigl(1-\frac{|w_i|^2}{b^2}\Bigr)\le N-(N-1)=1 .\]
+Integrate this over $x\in M$. The pairs $(x,w)$ with $\exp_xw=p$ correspond to the vectors $w'\in T_pM$ with $x=\exp_pw'$ and $|w'|=|w|$. So
+\[ \om\ge\int_{|w'|<b}\Bigl(1-\frac{|w'|^2}{b^2}\Bigr)\frac{J}{|w'|^6}\,dw'\ge J_0\cdot\frac29\,\om\,b^7 .\]
+So $b\le b_0:=(\frac9{2J_0})^{1/7}=1.23999\ldots$ Let $\rho_1:=\sig b_0/\sqrt2=0.942447\ldots$, with $\sig$ taken at $b_0$. If $\rho>\rho_1$, then by continuity there is a $b>b_0$ with $b\le1.3$ and $q=b/\sqrt2\le\rho/\sig$, a contradiction. So $\rho\le\rho_1$.
+
+\emph{Step 2: a cap is missing.} The cut point of $p$ at distance $\rho=\inj(p)$ is not conjugate. By Klingenberg's lemma there is a geodesic loop at $p$ of length $2\rho$; let $v$ be its initial direction. So $\exp_p(2\rho v)=p$. Let $w$ be a unit vector and $s\le1$. If $sw$ is closer to $2\rho v$ than to $0$ in the metric $h$ on $T_pM$, then there is a path from $p$ to $\exp_p(sw)$ of length less than $s$, because $\exp_p^*g\le h$. So $s>c(w)$. In hyperbolic geometry this is the case if $\cos\angle(v,w)>\tanh(\sqrt\Lam\rho)/\tanh(\sqrt\Lam s)$. These $w$ form a cap, which only shrinks if $\rho$ is replaced by $\rho_1$. Its normalised area is
+\[ \mathrm{cap}(s)=\frac12-\frac{15}{16}\Bigl(x-\frac{2x^3}3+\frac{x^5}5\Bigr),\qquad x=\frac{\tanh(\sqrt\Lam\rho_1)}{\tanh(\sqrt\Lam s)} .\]
+So $\nu_p([0,s])=1-\tht_p(s)\ge\mathrm{cap}(s)$ for $\rho_1\le s\le1$.
+
+\emph{Step 3.} If $X_p\ge0.01$, use Proposition \ref{p:R} as before. Otherwise use \eqref{H}. By Lemma \ref{l:H} $H$ falls on $[\rho_1,1]$ to $H(1)=0$, and $H\ge H(\rho_1)$ on $[0,\rho_1]$, because $H(\rho_1)=0.011\ldots<H(0)$. So
+\begin{equation}\label{capint} \int_{[0,1]}H\,d\nu_p\ge\int_{\rho_1}^1(-H'(s))\,\nu_p([0,s])\,ds\ge\int_{\rho_1}^1(-H'(s))\,\mathrm{cap}(s)\,ds\ge8.8\cdot10^{-8} .\end{equation}
+The last step is a lower sum in interval arithmetic (\prog{ricci\_flat\_intervals.py}, $8.8137\cdot10^{-8}$).
+
+\subsection{Conclusion and corollaries}
+In all cases $\lam_1\le(1-6\cdot10^{-8})j^2$ in the scale $V=\om$. Since $\ms_7\sqrt{1-6\cdot10^{-8}}=8.7234585188\ldots$, Theorem \ref{t:rf} is proved. \qed
+
+\begin{cor}[Wu's question for Ricci-flat metrics]\label{c:wu} Every closed Ricci-flat $7$-manifold has $V\le(1-1.9\cdot10^{-7})\,\om D^7$.\end{cor}
+\begin{proof} Let $V=\om$. There is a point with $X_p\ge1.9\cdot10^{-7}$. Indeed $X_p=\int_0^17s^6\,\nu_p([0,s])\,ds\ge(1-r^7)\,\nu_p([0,r])$. If $K\ge0.7$ take $p=p_0$, $r=0.6$ and Lemma \ref{l:num}: $(1-0.6^7)\cdot1.956\cdot10^{-7}\ge1.9012\cdot10^{-7}$. If $K\le0.7$, every $p$ has $X_p\ge\int_{\rho_1}^17s^6\,\mathrm{cap}(s)ds\ge1.35\cdot10^{-5}$ (same program). By Bishop and Gromov $(1-X_p)V=\vol B_1(p)\ge V\cdot D^{-7}$, and $D^{-7}=V/(\om D^7)$.\end{proof}
+
+\begin{cor}[an explicit constant in Anderson's gap theorem]\label{c:gap} \emph{(a)} A complete non-compact Ricci-flat $7$-manifold whose asymptotic volume ratio $\lim_{r\to\infty}\vol B_r/\om r^7$ is larger than $1-2.9\cdot10^{-7}$ is flat. \emph{(b)} Every singular point of a non-collapsed limit of Ricci-flat $7$-manifolds has density $\dens\le1-2.9\cdot10^{-7}$.\end{cor}
+\begin{proof} (a) Suppose that $N$ is not flat, with ratio $\Theta$. For large $R$ choose $y_R$ in the closed ball $B_R(x_0)$ that maximises $|\Rm|(y)\,(R-d(y,x_0))^2$. The maximum tends to infinity with $R$. Rescale so that $|\Rm|(y_R)=1$. On balls round $y_R$ whose radii tend to infinity $|\Rm|\le1+o(1)$, and all volume ratios are at least $\Theta$. So a subsequence converges smoothly to a complete Ricci-flat manifold $N'$ with $\max|\Rm|=1$, attained at the base point $p_0$, and all volume ratios of $N'$ are at least $\Theta$. For $r\to\infty$ $\tht_{p_0}(r)$ falls to the asymptotic volume ratio, so $\tht_{p_0}(r)\ge\Theta$ for all $r$. Sections \ref{ss:grad} and \ref{ss:defect} hold on $N'$, since $G_s$ has compact support. With $r=10^4$, Lemma \ref{l:num} gives $1-\Theta\ge2.94\cdot10^{-7}$.
+
+(b) Let $M_i\to X$, $x_i\to x$, and suppose $\dens_x>1-2.9\cdot10^{-7}$. Choose $r$ small and then $r'$ much smaller. By volume convergence the balls $B_r(y)$ with $y\in B_{r'}(x_i)$ have volume ratio at least some $\Theta'>1-2.9\cdot10^{-7}$ for large $i$, and so have all smaller balls round $y$. Since $x$ is singular, the curvature is not bounded near $x_i$. The choice of points in (a), inside $B_{r'}(x_i)$, gives a non-flat limit $N'$ with volume ratios $\ge\Theta'$, against the proof of (a).\end{proof}
+Anderson's theorem \cite{An} gives such a constant in every dimension, without a value. In dimension $4$ the best constant is known: a complete Ricci-flat $4$-manifold with asymptotic volume ratio larger than $\frac12$ is flat \cite[Cor.\ 3.8]{HM}. For $n\ge5$ the best constant is an open question \cite[Question 3.6]{HM}, and we found no explicit value in our searches.
+
+\section{Holonomy $G_2$}\label{s:g2}
+A closed manifold with holonomy $G_2$ is Ricci-flat (see \cite{FH}), so Theorem \ref{t:rf} applies. For sequences that become singular Corollary \ref{c:dens} gives more.
+
+Let $\Theta_{NK}$ be the supremum of $\vol(Z)/\vol(S^6)$ over all closed smooth strictly nearly K\"ahler $6$-manifolds $Z$, scaled to $\Ric=5$, that are not of constant curvature.
+
+\begin{thm}[limits of $G_2$-manifolds]\label{t:g2} Let $M_i$ be closed $7$-manifolds with holonomy $G_2$ and $V=1$, and let $m(M_i)\to m_\infty>0$. After passing to a subsequence $M_i$ converges to a compact space $X$ with $m(X)=m_\infty$, and one of the following holds.
+\begin{enumerate}\itemsep1pt
+\item[(i)] $X$ is a smooth manifold with holonomy $G_2$, diffeomorphic to $M_i$ for large $i$.
+\item[(ii)] $X$ is singular, and $m_\infty\le\ms_7\,\dens^{1/7}$ with $\dens\le\max(\frac{16}{27},\Theta_{NK})$ and also $\dens\le1-2.9\cdot10^{-7}$. In detail, let $x\in X$ be singular. By repeated passage to tangent cones one reaches a cone $\R^k\times C(Z^{6-k})$ with $Z$ smooth and $C(Z)$ not isometric to a Euclidean space. The density $\dens_x$ is at most the density of this cone at its vertex, and
+\begin{center}\small\begin{tabular}{llll}\hline
+$k$ & link $Z$ & density of the cone & bound for $m_\infty$\\\hline
+$3$ & $S^3/\Gam$, $\Gam\subset SU(2)$ (ADE) & $1/|\Gam|\le\frac12$ & $7.9011$\\
+$1$ & Sasaki--Einstein, $C(Z)$ Calabi--Yau & $\le\frac{16}{27}$ & $8.0952$\\
+$0$ & nearly K\"ahler & $\le\Theta_{NK}$ & $\ms_7\,\Theta_{NK}^{1/7}$\\\hline
+\end{tabular}\end{center}
+\end{enumerate}
+If $X$ is flat outside its singular set, $m_\infty\le7.9011$.\end{thm}
+If the diameters of $M_i$ are not bounded, the values $m(M_i)$ have $0$ as a limit point, by the first line of the proof. So the hypothesis $m_\infty>0$ excludes this case.
+\begin{proof} \emph{Convergence.} Cheng's inequality $\lam_1\le(2j_{5/2,1}/D)^2$ bounds the diameters, because $m_\infty>0$. So a subsequence converges to a compact non-collapsed limit $X$. Volumes converge \cite{Col} and eigenvalues converge \cite{CC3}, so $m(X)=m_\infty$.
+
+\emph{The smooth case.} If $X$ has no singular point, the convergence is smooth and $M_i$ is diffeomorphic to $X$ for large $i$ (\cite{An} for balls of almost Euclidean volume; every regular point has such balls by \cite{Col}, \cite[Sect.\ 7]{CC1}, see \cite[Thm.\ 2.11]{CN}). The parallel $3$-forms converge, so $X$ is a torsion-free $G_2$-manifold. $\pi_1(X)=\pi_1(M_i)$ is finite, and by Joyce \cite[Prop.\ 1.1.1]{J2} a closed torsion-free $G_2$-manifold with finite fundamental group has holonomy equal to $G_2$.
+
+\emph{The singular case.} Let $x\in X$ be singular. By Corollary \ref{c:dens} $m(X)\le\ms_7\dens_x^{1/7}$, and by Corollary \ref{c:gap} (b) $\dens_x\le1-2.9\cdot10^{-7}$. Let $Y$ be a tangent cone at $x$, with vertex $o$. If $Y$ has a singular point $y\ne o$, then $\dens_x\le\dens_y$ (Bishop--Gromov from $y$, since the volume ratio of $Y$ at infinity is $\dens_x$), and every tangent cone at $y$ splits off a line. All these cones are limits of rescaled $M_i$. Repeat this with $y$. The tangent cone at a point of $\R^k\times C(Z)$ outside $\R^k\times\{\text{vertex}\}$ is a product $\R^{k+1}\times S$, and it is a metric cone \cite[Prop.\ 2.8]{DPG}, so it is $\R^{k+1}\times C(Z')$. By Cheeger and Naber \cite{CN} the singular set of such a limit has codimension at least $4$, so the process ends with a cone $\R^k\times C(Z^{6-k})$, $k\le3$, singular only along $\R^k\times\{\text{vertex}\}$. Outside this set the convergence is smooth, as above. So $Z$ is a closed Einstein manifold and the cone carries a parallel $3$-form of $G_2$ type. Let $\times$ be its cross product, and let $e_1,\dots,e_k$ be the parallel fields along $\R^k$.
+
+$k=3$: $C(Z^3)$ is a Ricci-flat cone of dimension $4$, so it is flat and $Z=S^3/\Gam$ with $\Gam\ne1$. If $e_1\times e_2\ne\pm e_3$, there would be a parallel field with a component along $C(Z^3)$, and it would be flat $\R^4$. So the holonomy preserves $e_1,e_2,e_3$ and the $3$-form, hence $\Gam\subset SU(2)$, and $\dens=1/|\Gam|$.
+
+$k=2$: $e_1\times e_2$ is a third parallel unit field $U$, tangent to $C(Z^4)$. The function $f=\ip U{r\del_r}$ has $\nabla f=U$ and $\nabla^2f=0$. Its restriction to $Z^4$ satisfies $\nabla^2f=-fg$, so $Z^4$ is the round sphere by Obata \cite{Ob}. Then $C(Z^4)$ is flat and there is no singularity. This case does not occur.
+
+$k=1$: contraction of the $3$-form with $e_1$ gives a parallel K\"ahler form on $C(Z^5)$, and the rest of the $3$-form a parallel complex volume form. So $C(Z^5)$ is a Calabi--Yau cone. With its vertex it is a normal affine variety of dimension $3$ with an isolated singularity \cite[Sect.\ 2.1]{CSz}, \cite[Sect.\ 3]{vC}, and the singularity is rational \cite[Prop.\ 3.2]{vC}. The parallel volume form trivialises the canonical bundle, so the singularity is Gorenstein, and a rational Gorenstein singularity is canonical, hence klt. Its normalised volume is $27\,\dens$, because the Ricci-flat cone metric minimises the normalised volume \cite[Thms.\ 1.3, 5.5, Cor.\ 5.7]{LX2}. Liu and Xu \cite{LX} proved that it is at most $16$ at every singular point of dimension $3$. If the variety were smooth at the vertex, the value would be $27$ and the cone flat. So $\dens\le\frac{16}{27}$.
+
+$k=0$: the link of a $G_2$-cone is nearly K\"ahler with $\Ric=5$ \cite{Ba}. It is not of constant curvature: otherwise $Z=S^6/\Gam$ with $\Gam\subset SO(7)$ acting freely, but every element of $SO(7)$ has the eigenvalue $1$, so $\Gam=1$ and the cone is Euclidean. So by definition $\dens\le\Theta_{NK}$.
+
+\emph{Flat limits.} If $X$ is flat outside its singular set, so are its tangent cones, by Corollary \ref{c:gap} (b) and the smooth convergence. So all cones in the process are flat outside their singular set, and the last one is $\R^k\times\R^{7-k}/\Gam$ with $|\Gam|\ge2$, so $\dens\le\frac12$.\end{proof}
+
+\begin{cor}\label{c:e7not} The torus with dual lattice $E_7$ is not a limit of closed manifolds with holonomy $G_2$. If the supremum of $m$ over holonomy $G_2$ is larger than $\ms_7\max(\frac{16}{27},\Theta_{NK})^{1/7}$, then it is attained by a smooth $G_2$-manifold.\end{cor}
+\begin{proof} A smooth limit has finite fundamental group.\end{proof}
+
+\emph{The known nearly K\"ahler links.} For the homogeneous ones the density is $\frac{15}{32}$ for $SU(3)/T^2$, $\frac58$ for $\C P^3$, and $\frac{10\pi}{27\sqrt3}=0.67177\ldots$ for $S^3\times S^3$. The bounds are $7.8286$, $8.1570$, $8.2416$. Foscolo and Haskins \cite{FH} found two that are not homogeneous; from the numerical volumes in their Table 2 one gets the densities $0.5929$ and $0.5752$ and the bounds $8.0958$ and $8.0608$. If there are no others, then every singular limit has $m\le8.2416$. We do not know whether there are others. We found no example of a compact space with holonomy $G_2$ and isolated conical singularities; according to \cite{SS} none has been shown to exist.
+
+\begin{prop}\label{p:nk} Let $Z^6$ be closed and Einstein with $\Ric=5$, not of constant curvature. Then $\vol(Z)\le(1-1.1\cdot10^{-7})\vol(S^6)$. In particular $\Theta_{NK}\le1-1.1\cdot10^{-7}$.\end{prop}
+\begin{proof} The cone $C=C(Z)$ is Ricci-flat of dimension $7$. Let $\rho$ be the distance to the vertex. Then $|\Rm|=\kap(z)\rho^{-2}$. Let $K=\max\kap>0$, attained at $p=(1,z_0)$.
+
+\emph{1.} $|\nabla\Rm|^2\ge8|\Rm|^2/\rho^2$. The derivative along $\del_\rho$ is $-\frac2\rho\Rm$ and gives $4|\Rm|^2/\rho^2$. $\Rm$ vanishes if one entry is $\del_\rho$. So for $X\perp\del_\rho$, $(\nabla_X\Rm)(\del_\rho,\cdot,\cdot,\cdot)=-\frac1\rho\Rm(X,\cdot,\cdot,\cdot)$, and each of the four entries gives $|\Rm|^2/\rho^2$.
+
+\emph{2.} Let $w=K^2\rho^{-4}-|\Rm|^2\ge0$. In dimension $7$ $\Delta\rho^{-4}=-4\rho^{-6}$. At $p$, $w=0$ is a minimum, so by Lemma \ref{l:alg} (d) $0\le\Delta w\le-4K^2-16K^2+2g_0K^3$. So $K\ge10/g_0=3.0055\ldots$
+
+\emph{3.} For $s<1$ the ball $B_s(p)$ does not contain the vertex, and $\rho\ge1-s$ on it. As in Lemma \ref{l:grad},
+\[ 0\le\int G_s\,\Delta w\le\int G_s\bigl(-4K^2\rho^{-6}+2g_0K^3\rho^{-6}-2|\nabla\Rm|^2\bigr),\]
+so $\int G_s|\nabla\Rm|^2\le(g_0K^3-2K^2)(1-s)^{-6}\int G_s$. So Lemma \ref{l:grad} holds for $t<1$ with $g_0K^3$ replaced by $(g_0K^3-2K^2)(1-t)^{-6}$.
+
+\emph{4.} Lemma \ref{l:defect} holds for $r<1$ with $B'$ in \eqref{Phi} replaced by $\frac14\sqrt{\frac3{20}}\sqrt{\frac{g_0-2/K}{1-\zeta}}\,(1-\tau/\sqrt K)^{-3}$. Take $r=0.8/\sqrt K$, $\zeta=5\cdot10^{-4}$. Interval arithmetic on a finite cover of $K\in[10/g_0,\infty)$ gives $1-\tht_p(r)>1.1\cdot10^{-7}$ (\prog{nearly\_kaehler\_intervals.py}).
+
+\emph{5.} $Z$ is not round, so its diameter is less than $\pi$ (Cheng \cite{Che}). So no minimal geodesic from $p$ passes through the vertex, and the inequality of Bishop and Gromov holds from $p$. The volume ratio of $C$ at infinity is $\vol(Z)/\vol(S^6)$. So it is at most $\tht_p(r)$.\end{proof}
+
+\begin{prop}[lower bound]\label{p:low} There are closed $7$-manifolds with holonomy $G_2$ whose values of $m$ come arbitrarily close to $2\pi\cdot3^{-1/14}=5.80897\ldots$ So
+\[ 5.8089\le\sup_{\Hol(M)=G_2}m(M)\le8.72345852 .\]\end{prop}
+\begin{proof} Let $\Gam$ be Joyce's group of order $8$ \cite{J1} on $\R^7/\Z^7$, generated by
+\begin{align*}
+\alpha(x)&=(-x_1,-x_2,-x_3,-x_4,x_5,x_6,x_7),\\
+\beta(x)&=(-x_1,\tfrac12-x_2,x_3,x_4,-x_5,-x_6,x_7),\\
+\gam(x)&=(\tfrac12-x_1,x_2,\tfrac12-x_3,x_4,-x_5,x_6,-x_7).\end{align*}
+Every flat metric $\sum a_i^2dx_i^2$ is invariant, and so is the $3$-form of $G_2$ in the coordinates $a_ix_i$. Take $(a_i^2)=(4,4,\frac43,1,1,1,1)$. Then $V=\frac18\sqrt{64/3}=1/\sqrt3$. The function $e^{2\pi ik\cdot x}$ has the eigenvalue $4\pi^2q(k)$ with $q=\frac{k_1^2}4+\frac{k_2^2}4+\frac{3k_3^2}4+k_4^2+\dots+k_7^2$. The non-zero $k$ with $q(k)<1$ are, up to signs, $(k_1,k_2,k_3)=(1,0,0),(0,1,0),(1,1,0),(0,0,1)$, with $k_4=\dots=k_7=0$. On functions of $x_1,x_2,x_3$
+\[ \alpha\beta:(x_1,x_2,x_3)\mapsto(x_1,x_2-\tfrac12,-x_3),\qquad\alpha\gam:(x_1,x_2,x_3)\mapsto(x_1-\tfrac12,-x_2,x_3-\tfrac12).\]
+$\alpha\beta$ multiplies the modes with $k_3=0$ by $(-1)^{k_2}$ and kills $(0,1,0)$ and $(1,1,0)$. $\alpha\gam$ multiplies the modes with $k_2=0$ by $(-1)^{k_1+k_3}$ and kills $(1,0,0)$ and $(0,0,1)$. The function $\cos2\pi x_7$ is invariant. So $\lam_1=4\pi^2$ and $m=2\pi\cdot3^{-1/14}$. Joyce resolved this orbifold by metrics with holonomy $G_2$ that converge to it \cite{J1,J2}, and $m$ converges (Remark \ref{r:joyce}).\end{proof}
+No other diagonal metric gives more for this group, and only the multiples of this one give as much (Section \ref{ss:lean}).
+
+\section{Examples, and what is known in each class}\label{s:ex}
+\subsection{Examples in dimension 7}
+All these spaces have $\Ric\ge0$. The value of $m$ is exact unless said otherwise; $D_4$ and $E_7$ name the dual lattices of the tori.
+\begin{center}\small\begin{tabular}{L{8.6cm}lL{3.9cm}}\hline
+space & $m$ & remark\\\hline
+flat torus $E_7$ & $8.4565$ & best flat torus \cite{Bl}\\
+$(S^3\times S^3\times\R)/\Gam$, $\Gam$ generated by $Q_8\times Q_8$ and $(w,w,2\pi/\sqrt{216})$, $w$ of order $3$ in $2T$ & $7.9427$ & best curved space found\\
+$S^3/2I\times$ flat torus $D_4$ & $7.3111$ & $\lam_1=168$\\
+$SO(5)/SO(3)$, irreducible $SO(3)$ (Berger) & $6.9219$ & best simply connected space found; $\lam_1$ in \cite{LRT}\\
+$S^7/(\Z_5\rtimes\Z_8)$, round & $6.1389$ & best round space form found\\
+$\R P^7$, round & $5.9564$ & \\
+flat orbifold of Proposition \ref{p:low} & $5.8089\ldots$ & limit of $G_2$-manifolds\\
+$S^7$, round & $4.3499$ & \\\hline
+bound of Theorem \ref{t:one} & $8.7235$ & \\\hline
+\end{tabular}\end{center}
+``Best found'' means: among the spaces we tried. In $\Z_5\rtimes\Z_8$ a generator of $\Z_8$ acts on $\Z_5$ by $a\mapsto2a$.
+
+\emph{Products.} If $M=N_1\times N_2$ with dimensions $n_1+n_2=7$, then $\lam_1$ is the smaller one of the two first eigenvalues, so $m(M)^7\le m(N_1)^{n_1}m(N_2)^{n_2}\le(\ms_{n_1})^{n_1}(\ms_{n_2})^{n_2}$. The largest value belongs to $1+6$. So every product has $m\le8.0498$.
+
+\emph{Dimension 3.} Here a curved space is better than every flat torus. The quotient $S^3/2I$ has $\lam_1=168$, $V=2\pi^2/120$ and $m=7.1018$. The best flat torus (dual lattice of type $A_3$) has $7.0526$. The bound is $\ms_3=7.2433$. So it is not true in every dimension that the densest lattice gives the best space with $\Ric\ge0$.
+
+\subsection{Table of windows}\label{ss:table}
+For each class the supremum of $m$ lies in the interval given.
+\begin{center}\small\begin{tabular}{L{3.8cm}L{1.6cm}L{3.5cm}L{5.0cm}}\hline
+class & at least & at most & source\\\hline
+$\Ric\ge0$, $n=7$ & $8.4565$ & $<8.7235$, no number & $E_7$ torus; Theorems \ref{t:one}, \ref{t:strict}\\
+Ricci-flat, $n=7$ & $8.4565$ & $8.72345852$ & $E_7$ torus; Theorem \ref{t:rf}\\
+holonomy $G_2$ & $5.8089$ & $8.72345852$ & Proposition \ref{p:low}; Theorem \ref{t:rf}\\
+singular limits of holonomy $G_2$ & $5.8089$ & $\ms_7\max(\frac{16}{27},\Theta_{NK})^{1/7}$ & Theorem \ref{t:g2}; ADE: $7.9011$\\
+flat orbifolds, $n=7$ & $8.4565$ & $8.5825$ & Theorem \ref{t:flat7}\\
+flat tori, $n=7$ & $8.4565$ & $8.4565$ & \cite{Bl}\\
+flat orbifolds, $n=8$ & $2\pi\sqrt2$ & $2\pi\sqrt2=8.8857\ldots$ & Theorem \ref{t:824}, with \cite{V}\\
+flat orbifolds, $n=24$ & $4\pi$ & $4\pi=12.5663\ldots$ & Theorem \ref{t:824}, with \cite{CKMRV}\\
+$\Ric\ge0$, $n=3$ & $7.1018$ & $<7.2434$, no number & $S^3/2I$; Theorems \ref{t:one}, \ref{t:strict}\\\hline
+\end{tabular}\end{center}
+
+\section{What it means for M-theory}\label{s:phys}
+\emph{Assumptions.} The vacuum is a product $\R^{3,1}\times M^7$ without warping and without flux. $M$ is closed with $\Ric\ge0$, or a singular space of a type in Section \ref{ss:sing}. A vacuum with four supercharges has $M$ of holonomy $G_2$, with ADE singularities for the gauge fields and singular points for chiral matter \cite{AcW}. For the singular set we assume that the metric really has one of the forms in Section \ref{ss:sing}.
+
+\emph{What the number bounds.} Let $m_1=\sqrt{\lam_1}$ be the mass of the lightest massive graviton (in units $\hbar=c=1$). Then
+\[ m_1\le8.7235\;V^{-1/7},\qquad\text{and with an $SU(5)$ singularity}\quad m_1\le6.9317\;V^{-1/7} .\]
+This is no lower bound for $m_1$ and no bound for $V$.
+
+\emph{Size of the number.} Let $G_N$ be Newton's constant, $\alpha$ the unified coupling, $M_{GUT}$ the unification mass, and $L$ the number in \cite{FW} that depends on the three-dimensional locus of the $SU(5)$ singularity. Equations (4.4) and (4.13) of \cite{FW} give $V=\alpha^3L^3/(32\pi^2G_NM_{GUT}^9)$. So
+\[ m_1\le6.932\,\Bigl(\frac{32\pi^2G_NM_{GUT}^9}{\alpha^3L^3}\Bigr)^{1/7} .\]
+For $\alpha=\frac1{25}$, $M_{GUT}=2\cdot10^{16}$ GeV, $L=8$ and $G_N^{-1/2}=1.22089\cdot10^{19}$ GeV the right side is about $8.2\cdot10^{16}$ GeV, four times $M_{GUT}$. The values of $\alpha$ and $M_{GUT}$ are extrapolated from low energies.
+
+\section{Open questions}\label{s:open}
+\begin{enumerate}\itemsep2pt
+\item \emph{An explicit bound below $\ms_n$ for $\Ric\ge0$.} Each of the following would give one for $n=7$. (a) An explicit $c<1$ with $V\le c\,\om D^7$, Wu's question. (b) A constant $C<\ms_7/\pi=2.7767\ldots$ such that every $M$ has a separating closed minimal hypersurface with $|\Sigma|\le C\,V^{6/7}$, by Theorem \ref{t:hyp} (b). The $E_7$ torus shows that $C\ge2.6918$ is necessary. No such constant is known to us.
+\item Is the $E_7$ torus the best closed $7$-manifold with $\Ric\ge0$? Among Ricci-flat ones?
+\item A useful upper bound for smooth manifolds with holonomy $G_2$. We know no value of $\lam_1$ for a $G_2$-metric away from the orbifold limits.
+\item A realistic bound for $\Theta_{NK}$. The largest known density is $0.6718$, and Proposition \ref{p:nk} gives only $1-1.1\cdot10^{-7}$.
+\item The law of three points in dimension $7$: is $K_7\ge0$, and does it vanish off the triangles? For $n=3$: does $\int|\nabla g|^2\ge j^2\Var g$ hold for all functions $g(d_p,d_q)$?
+\item Flat orbifolds in dimension $7$ below $8.5823$. Functions of one distance do not seem to be enough for this. Is $8.4565$ the right value?
+\end{enumerate}
+
+\section{What is quoted}\label{s:quoted}
+\subsection{Hypotheses of the theorems in Lean}
+These theorems are quoted in the text and are hypotheses in Lean.
+\begin{itemize}\itemsep1pt
+\item Colding \cite{Col}, Cheeger and Colding \cite[Thm.\ 5.9]{CC1}: convergence of volumes, also for pointed limits: Corollary \ref{c:dens} (a), Remark \ref{r:joyce}, Theorem \ref{t:strict}, Corollaries \ref{c:wu0}, \ref{c:gap} (b), Theorem \ref{t:g2}, Proposition \ref{p:low}.
+\item Cheeger and Colding \cite{CC3}: convergence of eigenvalues: Remark \ref{r:joyce}, Theorem \ref{t:g2}, Proposition \ref{p:low}.
+\item De Philippis and Gigli \cite[Cor.\ 1.7]{DPG}: on non-collapsed RCD$(0,n)$ spaces $\vol B_r\le\om r^n$: Corollary \ref{c:dens} (b), (c); the case of equality, see also \cite[Thm.\ 1.1]{DPG1} and \cite[Thm.\ 1.10]{ABS}: Theorem \ref{t:strict}, Corollary \ref{c:wu0}. Sturm \cite[Thm.\ 2.3]{St}: the inequality of Bishop and Gromov on these spaces: Corollary \ref{c:dens} (b), (c).
+\item Bertrand, Ketterer, Mondello and Richard \cite[Thm.\ A]{BKMR}: Corollary \ref{c:dens} (c).
+\item Viazovska \cite{V}; Cohn, Kumar, Miller, Radchenko and Viazovska \cite{CKMRV}: the functions in dimensions $8$ and $24$: Theorem \ref{t:824}, Remark \ref{r:joyce}. Conway \cite{Con}, see \cite{CS}: the Leech lattice is the only even unimodular lattice of rank $24$ without roots: Theorem \ref{t:824}.
+\item \cite[Thm.\ 1.4]{UO}: universal optimality of $E_8$ and the Leech lattice, with uniqueness among periodic configurations: Theorem \ref{t:heat}, Corollary \ref{c:mult}.
+\item Blichfeldt \cite{Bl}: Hermite's constant in dimension $7$: Theorem \ref{t:flat7}, for tori.
+\item Anderson \cite{An}, with \cite{Col}, \cite[Sect.\ 7]{CC1} and \cite[Thm.\ 2.11]{CN}: smooth convergence of Einstein manifolds at regular points, also of rescaled limits: Corollary \ref{c:gap} (b), Theorem \ref{t:g2}.
+\item Cheeger and Naber \cite[Thm.\ 1.4]{CN}: codimension $4$; De Philippis and Gigli \cite[Prop.\ 2.8]{DPG}: tangent cones are metric cones: Theorem \ref{t:g2}.
+\item Collins and Sz\'ekelyhidi \cite{CSz}, van Coevering \cite{vC}: Calabi--Yau cones are affine varieties with rational singularities; Li and Xu \cite{LX2}, Liu and Xu \cite{LX}: normalised volumes: Theorem \ref{t:g2}, $k=1$.
+\item Joyce \cite{J1,J2,J3}: resolutions of $T^7/\Gam$ and $T^8/\Gam$: Remark \ref{r:joyce}, Proposition \ref{p:low}; \cite[Prop.\ 1.1.1]{J2}: holonomy $G_2$ and finite fundamental group: Theorem \ref{t:g2}, Corollary \ref{c:e7not}.
+\end{itemize}
+
+\subsection{Quoted in the text, proved in Lean}
+\begin{itemize}\itemsep1pt
+\item Bishop--Gromov volume comparison with its case of equality, and the Laplacian comparison $\Delta d\le(n-1)/d$; geodesic polar coordinates and the cut locus; Rauch's comparison theorem.
+\item Cheng \cite{Che}: $\lam_1\le(2j_{n/2-1,1}/D)^2$ for $\Ric\ge0$: Theorem \ref{t:g2}, Proposition \ref{p:R}.
+\item Gromov's compactness theorem: Theorems \ref{t:strict}, \ref{t:g2}. Closed manifolds of constant curvature $1$ are quotients of the sphere (Killing and Hopf): Theorem \ref{t:g2}.
+\item Bieberbach's theorem that the translations in a crystallographic group form a lattice of finite index: Theorems \ref{t:trace}, \ref{t:heat}.
+\item $E_8$ is the only even unimodular lattice of rank $8$: Theorem \ref{t:824}. Gauss: the densest lattice packing in dimension $3$ is that of $A_3$: Section \ref{s:ex}.
+\item Heintze and Karcher \cite{HK}: Theorem \ref{t:hyp}. Cheeger and Yau \cite{CY}: rule (R5).
+\item Manifolds with holonomy $G_2$ are Ricci-flat: Section \ref{s:g2}. B\"ar \cite{Ba}: links of $G_2$-cones are nearly K\"ahler: Theorem \ref{t:g2}.
+\item Lauret, Rossi Bertone and Tolcachier \cite{LRT}: $\lam_1$ of the Berger space: Section \ref{s:ex}.
+\end{itemize}
+
+\subsection{Needed for the proof in the text only}
+Closed flat manifolds are quotients $\R^n/\Gam$ (Killing and Hopf): Theorems \ref{t:one}, \ref{t:strict}. Weyl's dimension formula and Schur's lemma: Lemma \ref{l:alg}. Klingenberg's lemma on the nearest cut point: Section \ref{ss:B}. Obata \cite{Ob}: Theorem \ref{t:g2}, $k=2$. Cheng's theorem on the maximal diameter \cite{Che}: Proposition \ref{p:nk}.
+
+The values in \cite[Table 3]{CE} and \cite{CdLS} are used only for a remark.
+
+\section{Lean and programs}\label{s:prog}
+\subsection{Lean}\label{ss:lean}
+The Lean project is in the folder \prog{lean/hidden-dimensions} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}, and the general mathematics that it uses is in \prog{lean/geomlib}. It builds with Lean 4.37.1 and Mathlib v4.37.1, without axioms of its own. The third column names the quoted theorems that are hypotheses.
+{\small\begin{longtable}{L{3.5cm}L{7.4cm}L{3.9cm}}\hline
+in this paper & in Lean & hypotheses\\\hline\endhead
+\hline\endfoot
+Theorem \ref{t:one} & \lean{theorem_2_1} & none\\
+Corollary \ref{c:dens} (a) & \lean{corollary_2_2_a} & \cite{Col}\\
+Corollary \ref{c:dens} (b) & \lean{corollary_2_2_b} & \cite{St}, \cite{DPG}\\
+Corollary \ref{c:dens} (c) & \lean{corollary_2_2_c}, closed orbifolds, $n\ge2$ & \cite{BKMR}, \cite{St}, \cite{DPG}\\
+glued cone, Section \ref{ss:sing} & \lean{gluedCone_three}, \lean{isNoncollapsedLimit_gluedCone_three} & none\\
+\eqref{ade} and the table & \lean{formula_2_7}, \lean{massNumber_lt_of_mem_adeRows} & \cite{Col}\\
+\eqref{lev}; $\psi$ in \cite{CE} & \lean{formula_2_8}; \lean{fourier_cohnElkies} & none\\
+Theorem \ref{t:trace}, Corollary \ref{c:ce} & \lean{trace_inequality}, \lean{FlatOrbifold.massNumber_le} & none\\
+Theorem \ref{t:824}, $n=8$ & \lean{mass_le_eight}, \lean{mass_eq_eight_iff} & \cite{V}\\
+Theorem \ref{t:824}, $n=24$ & \lean{mass_le_twentyFour}, \lean{mass_eq_twentyFour_iff_isometry} & \cite{CKMRV}; \cite{Con} for equality\\
+Theorem \ref{t:heat}, Corollary \ref{c:mult} & \lean{heat_trace_eight}, \lean{heat_trace_twentyFour}, \lean{sum_rpow_le} & \cite{UO}\\
+Theorem \ref{t:flat7} & \lean{mass_le_seven}, \lean{mass_torus_le_seven} & none; \cite{Bl} for tori\\
+Remark \ref{r:joyce} & \lean{eventually_mass_lt_eight} & \cite{V}, \cite{Col}, \cite{CC3}\\
+Remark \ref{r:stop} & \lean{exists_sphere_sum_neg}, \lean{not_trace_inequality_sphere} & none\\
+Lemma \ref{l:lip}, Theorem \ref{t:hyp} & \lean{firstEigenvalue_le_of_map_le}, \lean{theorem_4_2_a}, \lean{theorem_4_2_b} & none\\
+Corollary \ref{c:poincare} & \lean{corollary_4_3} & none\\
+Theorem \ref{t:centre}, Remark \ref{r:both} & \lean{theorem_5_1}, \lean{remark_5_2_numbers}, \lean{massNumber_antipodalBall_seven} & none\\
+Theorem \ref{t:strict}, Corollary \ref{c:wu0} & \lean{theorem_5_3}, \lean{corollary_5_4} & \cite{Col}, \cite{DPG}\\
+rules (R1)--(R5) & \lean{satisfiesRules_of_closed}, \lean{rule_three_of_closed}, \lean{rule_four} & none\\
+Proposition \ref{p:law} & \lean{integral_kernel}, \lean{integral_F_mul_kernel} & none\\
+Theorem \ref{t:law} & \lean{satisfiesRules_law}, \lean{variance_le_energy_of_finiteEnergy}, \lean{rules_do_not_improve}, \lean{lawOf_ne_law} & none\\
+Theorem \ref{t:rf} & \lean{theorem_6_1}, \lean{number_6_1} & none\\
+Lemmas \ref{l:def}, \ref{l:one} & \lean{lemma_6_2}, \lean{lemma_6_3} & none\\
+Proposition \ref{p:R} & \lean{proposition_6_5} & none\\
+Lemmas \ref{l:H}, \ref{l:alg} & \lean{lemma_6_7}, \lean{lemma_6_8}, \lean{EguchiHanson.alpha_bolt} & none\\
+Lemmas \ref{l:grad}, \ref{l:defect}, \ref{l:num} & \lean{lemma_6_9}, \lean{lemma_6_10}, \lean{lemma_6_11_a}, \lean{lemma_6_11_b}, \lean{lemma_6_11_c} & none\\
+Sections \ref{ss:A}, \ref{ss:B} & \lean{large_curvature}, \lean{formula_6_11} & none\\
+Corollary \ref{c:wu} & \lean{corollary_6_12}, \lean{corollary_6_12_small} & none\\
+Corollary \ref{c:gap} & \lean{corollary_6_13_a}, \lean{corollary_6_13_b} & none for (a); \cite{Col}, \cite{An} for (b)\\
+Theorem \ref{t:g2} & \lean{theorem_7_1_complete}, \lean{massNumber_lt_of_flat} & \cite{Col}, \cite{CC3}, \cite{An}, \cite{CN}, \cite{DPG}, \cite{J2}, and for $k=1$ \cite{CSz,vC,LX2,LX}\\
+Corollary \ref{c:e7not} & \lean{corollary_7_2}, \lean{sSup_mem_g2MassNumbers_of_table} & \cite{An}, \cite{J2}; those of Theorem \ref{t:g2}\\
+known nearly K\"ahler links & \lean{le_thetaNK}, \lean{known_link_numbers}, \lean{IsSingularG2Limit.massNumber_lt_of_known} & none; for the last one those of Theorem \ref{t:g2} without \cite{J2}\\
+Proposition \ref{p:nk} & \lean{proposition_7_3}, \lean{thetaNK_le} & none\\
+Proposition \ref{p:low} & \lean{sSup_mass_g2}, \lean{exists_eq_mul_joyceMetric} & \cite{J1,J2}, \cite{Col}, \cite{CC3}\\
+examples, Section \ref{s:ex} & \texttt{mass\_torus\_E}$_7$, \lean{massNumber_twisted}, \lean{massNumber_poincareSphere_prod}, \lean{massNumber_berger}, \lean{massNumber_sphere_forty}, \lean{massNumber_projectiveSpace}, \lean{mass_joyce}, \lean{massNumber_sphere_seven}, \lean{massNumber_poincareSphere}, \lean{products_seven} & none\\
+Section \ref{ss:table} & \lean{windows_seven}, \lean{windows_ricciFlat_seven}, \lean{windows_flatOrbifold_seven}, \lean{windows_flatTorus_seven}, \lean{windows_flatOrbifold_eight}, \lean{windows_flatOrbifold_twentyFour}, \lean{windows_three} & those of the theorems named there\\
+Section \ref{s:phys} & \lean{graviton_le_of_isNoncollapsedLimit}, \lean{graviton_scale} & \cite{Col}; none\\
+\end{longtable}}
+
+\emph{Other proofs in Lean.} Theorem \ref{t:centre} is proved with thin ellipsoids. Lemma \ref{l:alg} (b), step 1 in Section \ref{ss:B}, the case $k=2$ of Theorem \ref{t:g2} and Proposition \ref{p:nk} have other proofs there.
+
+\emph{Not in Lean.} Corollary \ref{c:dens} (c) for stratified spaces that are not orbifolds; that Joyce's $Spin(7)$-manifolds are a case of Remark \ref{r:joyce}; in Section \ref{ss:three} the computed values for functions $g(d_p,d_q)$ and the computations for $n=7$; in Section \ref{s:g2} that $\frac{15}{32}$, $\frac58$, $0.5929$ and $0.5752$ are densities of nearly K\"ahler manifolds.
+
+\subsection{Programs}
+The programs are in the folder \prog{papers/hidden-dimensions/code} of the same repository. Each output stands next to its program with the ending \prog{.out}.
+{\small\begin{longtable}{L{5.4cm}L{9.4cm}}\hline
+program & used for\\\hline\endhead
+\hline\endfoot
+\prog{flat7\_search.py}, \prog{flat7.py} & Theorem \ref{t:flat7}: the search for the $c_k$; the signs of $f$ and $\hat f$ in rational arithmetic\\
+\prog{ricci\_flat\_intervals.py} & Lemma \ref{l:H} (two evaluations); Lemma \ref{l:num}; in Section \ref{ss:B} the numbers $J_0$, $b_0$, $\rho_1$ and \eqref{capint}; the number $1.35\cdot10^{-5}$ in Corollary \ref{c:wu}. Interval arithmetic, $40$ digits\\
+\prog{nearly\_kaehler\_intervals.py} & step 4 in Proposition \ref{p:nk}. Interval arithmetic, $25$ digits\\
+\prog{lemma\_6\_3\_intervals.py} & second proof of Lemma \ref{l:one}. Interval arithmetic\\
+\prog{two\_centres.py}, \prog{two\_centres\_check.py}, \prog{three\_eigenvalues.py} & functions $g(d_p,d_q)$ in Section \ref{ss:three}\\
+\prog{three\_points.py}, \prog{three\_flat.py}, \prog{three\_angle.py}, \prog{three\_heat.py}, \prog{three\_front.py}, \prog{three\_lp.py} & the law of three points for $n=7$ and $n=3$\\
+\prog{cone\_densities.py} & densities of the known nearly K\"ahler manifolds\\
+\end{longtable}}
+Interval arithmetic means: each operation returns an interval that contains the exact value (\prog{mpmath.iv}). Integrals are bounded from below by lower sums over boxes. The numerical steps of the proofs in Lean are done in rational arithmetic and do not use these programs.
+
+These programs check statements that are proved in the text or in Lean: \prog{printed\_constants.py}, \prog{one\_point.py}, \prog{one\_point\_checks.py}, \prog{one\_point\_grid.py}, \prog{sphere\_trace.py}, \prog{one\_centre.py}, \prog{one\_centre\_check.py}, \prog{curvature\_algebra.py}, \prog{cone\_examples.py}, \prog{kernel\_check.py}, \prog{ricci\_flat\_constants.py}, \prog{ricci\_flat\_final.py}, \prog{joyce\_orbifold.py}, \prog{ade.py}, \prog{mass\_size.py}, \prog{su2\_verify.py}, \prog{berger.py}, \prog{space\_forms.py}.
+
+\begin{thebibliography}{CKMRV}\itemsep1pt\small\raggedright
+% Bibliographic data of the classical papers compared with Crossref on 31 December 2026, except CS and Lev.
+\bibitem[ABS]{ABS} G. Antonelli, E. Bru\`e, D. Semola, \emph{Volume bounds for the quantitative singular strata of non collapsed RCD metric measure spaces}, \ax{1907.02735}.
+\bibitem[An]{An} M. T. Anderson, \emph{Convergence and rigidity of manifolds under Ricci curvature bounds}, Invent. Math. 102 (1990) 429--445.
+\bibitem[AcW]{AcW} B. Acharya, E. Witten, \emph{Chiral fermions from manifolds of $G_2$ holonomy}, \ax{hep-th/0109152}.
+\bibitem[AW]{AW} M. Atiyah, E. Witten, \emph{M-theory dynamics on a manifold of $G_2$ holonomy}, Adv. Theor. Math. Phys. 6 (2002) 1--106, \ax{hep-th/0107177}.
+\bibitem[B\"a]{Ba} C. B\"ar, \emph{Real Killing spinors and holonomy}, Comm. Math. Phys. 154 (1993) 509--521.
+\bibitem[BB]{BB} F. Bertucci, J. Bonifacio, \emph{Bootstrapping Euclidean lattices}, \ax{2606.13771}.
+\bibitem[BKMR]{BKMR} J. Bertrand, C. Ketterer, I. Mondello, T. Richard, \emph{Stratified spaces and synthetic Ricci curvature bounds}, \ax{1804.08870}.
+\bibitem[Bl]{Bl} H. F. Blichfeldt, \emph{The minimum values of positive quadratic forms in six, seven and eight variables}, Math. Z. 39 (1935) 1--15.
+\bibitem[Bu]{Bu} P. Buser, \emph{Beispiele f\"ur $\lambda_1$ auf kompakten Mannigfaltigkeiten}, Math. Z. 165 (1979) 107--133.
+\bibitem[BV]{BV} C. Bachoc, F. Vallentin, \emph{New upper bounds for kissing numbers from semidefinite programming}, J. Amer. Math. Soc. 21 (2008) 909--924, \ax{math/0608426}.
+\bibitem[CC1]{CC1} J. Cheeger, T. H. Colding, \emph{On the structure of spaces with Ricci curvature bounded below. I}, J. Differential Geom. 46 (1997) 406--480.
+\bibitem[CC3]{CC3} J. Cheeger, T. H. Colding, \emph{On the structure of spaces with Ricci curvature bounded below. III}, J. Differential Geom. 54 (2000) 37--74.
+\bibitem[CCV]{CCV} A. Cohen, H. Cohn, M. Viazovska, \emph{The stealthiest particle configurations in 8 and 24 dimensions}, \ax{2609.03121}.
+\bibitem[CD]{CD} B. Colbois, J. Dodziuk, \emph{Riemannian metrics with large $\lambda_1$}, Proc. Amer. Math. Soc. 122 (1994) 905--906.
+\bibitem[CdLS]{CdLS} H. Cohn, D. de Laat, A. Salmon, \emph{Three-point bounds for sphere packing}, \ax{2206.15373}.
+\bibitem[CE]{CE} H. Cohn, N. Elkies, \emph{New upper bounds on sphere packings I}, Ann. of Math. (2) 157 (2003) 689--714, \ax{math/0110009}.
+\bibitem[Ch]{Che} S. Y. Cheng, \emph{Eigenvalue comparison theorems and its geometric applications}, Math. Z. 143 (1975) 289--297.
+\bibitem[CKMRV]{CKMRV} H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska, \emph{The sphere packing problem in dimension 24}, Ann. of Math. (2) 185 (2017) 1017--1033, \ax{1603.06518}.
+\bibitem[CM]{CM} B. Colbois, D. Maerten, \emph{Eigenvalues estimate for the Neumann problem of a bounded domain}, J. Geom. Anal. 18 (2008) 1022--1032, \ax{0802.2774}.
+\bibitem[CN]{CN} J. Cheeger, A. Naber, \emph{Regularity of Einstein manifolds and the codimension 4 conjecture}, Ann. of Math. (2) 182 (2015) 1093--1165, \ax{1406.6534}.
+\bibitem[Co]{Col} T. H. Colding, \emph{Ricci curvature and volume convergence}, Ann. of Math. (2) 145 (1997) 477--501.
+\bibitem[Con]{Con} J. H. Conway, \emph{A characterisation of Leech's lattice}, Invent. Math. 7 (1969) 137--142.
+\bibitem[CS]{CS} J. H. Conway, N. J. A. Sloane, \emph{Sphere packings, lattices and groups}, Springer.
+\bibitem[CSz]{CSz} T. C. Collins, G. Sz\'ekelyhidi, \emph{K-semistability for irregular Sasakian manifolds}, J. Differential Geom. 109 (2018) 81--109, \ax{1204.2230}.
+\bibitem[CY]{CY} J. Cheeger, S.-T. Yau, \emph{A lower bound for the heat kernel}, Comm. Pure Appl. Math. 34 (1981) 465--480.
+\bibitem[D]{Don} H. Donnelly, \emph{Asymptotic expansions for the compact quotients of properly discontinuous group actions}, Illinois J. Math. 23 (1979) 485--496.
+\bibitem[DDMT]{DDMT} G. B. De Luca, N. De Ponti, A. Mondino, A. Tomasiello, \emph{Cheng's eigenvalue comparison on metric measure spaces and applications}, \ax{2507.23671}.
+\bibitem[DGGW]{DGGW} E. B. Dryden, C. S. Gordon, S. J. Greenwald, D. L. Webb, \emph{Asymptotic expansion of the heat kernel for orbifolds}, Michigan Math. J. 56 (2008) 205--238, \ax{0805.3148}.
+\bibitem[DPG1]{DPG1} G. De Philippis, N. Gigli, \emph{From volume cone to metric cone in the nonsmooth setting}, \ax{1512.03113}.
+\bibitem[DPG2]{DPG} G. De Philippis, N. Gigli, \emph{Non-collapsed spaces with Ricci curvature bounded from below}, \ax{1708.02060}.
+\bibitem[FH]{FH} L. Foscolo, M. Haskins, \emph{New $G_2$-holonomy cones and exotic nearly K\"ahler structures on $S^6$ and $S^3\times S^3$}, Ann. of Math. (2) 185 (2017) 59--130, \ax{1501.07838}.
+\bibitem[FW]{FW} T. Friedmann, E. Witten, \emph{Unification scale, proton decay, and manifolds of $G_2$ holonomy}, Adv. Theor. Math. Phys. 7 (2003) 577--617, \ax{hep-th/0211269}.
+\bibitem[HK]{HK} E. Heintze, H. Karcher, \emph{A general comparison theorem with applications to volume estimates for submanifolds}, Ann. Sci. \'Ecole Norm. Sup. (4) 11 (1978) 451--470.
+\bibitem[HM]{HM} S. Honda, A. Mondino, \emph{Gap phenomena under curvature restrictions}, \ax{2410.04985}.
+\bibitem[J1]{J1} D. D. Joyce, \emph{Compact Riemannian 7-manifolds with holonomy $G_2$. I}, J. Differential Geom. 43 (1996) 291--328.
+\bibitem[J2]{J2} D. D. Joyce, \emph{Compact Riemannian 7-manifolds with holonomy $G_2$. II}, J. Differential Geom. 43 (1996) 329--375.
+\bibitem[J3]{J3} D. D. Joyce, \emph{Compact 8-manifolds with holonomy $Spin(7)$}, Invent. Math. 123 (1996) 507--552.
+\bibitem[KOT]{KOT} C.-Y. Kao, B. Osting, J. C. Turner, \emph{Flat tori with large Laplacian eigenvalues in dimensions up to eight}, \ax{2202.08351}.
+\bibitem[Le]{Lev} V. I. Levenshtein, \emph{On bounds for packings in $n$-dimensional Euclidean space}, Soviet Math. Dokl. 20 (1979) 417--421.
+\bibitem[LRT]{LRT} E. A. Lauret, F. Rossi Bertone, A. Tolcachier, \emph{First Laplace eigenvalue of strongly isotropy irreducible spaces}, \ax{2511.14463}.
+\bibitem[LX1]{LX} Y. Liu, C. Xu, \emph{K-stability of cubic threefolds}, \ax{1706.01933}.
+\bibitem[LX2]{LX2} C. Li, C. Xu, \emph{Stability of valuations: higher rational rank}, \ax{1707.05561}.
+\bibitem[LY]{LY1} P. Li, S.-T. Yau, \emph{Estimates of eigenvalues of a compact Riemannian manifold}, Proc. Sympos. Pure Math. 36 (1980) 205--239.
+\bibitem[O]{Ob} M. Obata, \emph{Certain conditions for a Riemannian manifold to be isometric with a sphere}, J. Math. Soc. Japan 14 (1962) 333--340.
+\bibitem[SS]{SS} H. S\'a Earp, J. Stein, \emph{Isolated singularities in $G_2$-structures with torsion}, Geom. Dedicata 220 (2026), article 33, \ax{2506.15482}.
+\bibitem[St]{St} K.-T. Sturm, \emph{On the geometry of metric measure spaces. II}, Acta Math. 196 (2006) 133--177.
+\bibitem[UO]{UO} H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska, \emph{Universal optimality of the $E_8$ and Leech lattices and interpolation formulas}, Ann. of Math. (2) 196 (2022) 983--1082, \ax{1902.05438}.
+\bibitem[V]{V} M. S. Viazovska, \emph{The sphere packing problem in dimension 8}, Ann. of Math. (2) 185 (2017) 991--1015, \ax{1603.04246}.
+\bibitem[vC]{vC} C. van Coevering, \emph{Ricci-flat K\"ahler metrics on crepant resolutions of K\"ahler cones}, Math. Ann. 347 (2010) 581--611, \ax{0806.3728}.
+\bibitem[Ve]{Ve} S. Verma, \emph{An upper bound for the first nonzero Neumann eigenvalue}, J. Geom. Phys. 157 (2020), 103838, \ax{1912.12641}.
+\bibitem[W]{Wu} J.-Y. Wu, \emph{Ricci curvature, diameter and optimal volume bound}, J. Math. Soc. Japan 47 (1995) 537--550.
+\end{thebibliography}
+\end{document}

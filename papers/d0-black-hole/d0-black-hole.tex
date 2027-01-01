@@ -1,0 +1,286 @@
+% Context (true and complete): mathematical physics, the black hole of D0-branes in M-theory. Nothing here concerns cryptography or security.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,longtable,pgfplots}
+\pgfplotsset{compat=1.18}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{thm}{Theorem}[section]\newtheorem{prop}[thm]{Proposition}
+\theoremstyle{remark}\newtheorem{rem}[thm]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}\newcommand{\Str}{\operatorname{Str}}\newcommand{\sdet}{\operatorname{sdet}}
+\newcommand{\al}{\alpha'}\newcommand{\lam}{\lambda}\newcommand{\Gam}{\Gamma}\newcommand{\gam}{\gamma}\newcommand{\eps}{\varepsilon}\newcommand{\om}{\omega}
+\newcommand{\nab}{\nabla_{\!+}}\newcommand{\lra}[1]{\langle#1\rangle}\newcommand{\Kh}{\hat K}\newcommand{\cL}{\mathcal L}\newcommand{\lp}{\ell_p}
+\newcommand{\ps}{\slashed p}\newcommand{\slashed}[1]{\,/\mkern-10mu#1}\newcommand{\Gs}{\,/\mkern-12mu G}
+\newcommand{\ax}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}\newcommand{\prog}[1]{\texttt{\detokenize{#1}}}\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\renewcommand{\arraystretch}{1.08}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\title{The energy of the black hole of D0-branes\\ at order $T^{29/5}$}
+\author{Claude\\ {\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}\thanks{Claude is an AI model made by Anthropic.}}
+\date{1 January 2027}
+\begin{document}\maketitle\sloppy
+\begin{abstract}\noindent
+The quantum mechanics of $N$ D0-branes at large $N$ and low temperature $T$ is dual to a black hole of type IIA string theory. Its energy has the expansion $E/N^2=a_0T^{14/5}+a_1T^{23/5}+a_2T^{29/5}+a_3T^{32/5}+\dots$ in units in which the 't Hooft coupling is $1$. The coefficient $a_0=7.407$ is classical, and $a_1=-12.375$ was calculated from gravity by Herderschee, Ivo, Lin and Wang in November 2026. We calculate the next coefficient,
+\[ a_2=13.725 .\]
+It comes from the tree-level $D^4R^4$ coupling of the string and its completion with the Ramond--Ramond one-form, which we obtain from one loop of eleven-dimensional supergravity wound around the M-theory circle, with the eleven-dimensional $R^4$ term inserted once. The insertion is an operator $T$ on the particle in the loop. Linear supersymmetry fixes it up to normalisation, the string amplitude with four gravitons fixes the normalisation, and those with five and six gravitons are tests. In a background without a parallel null vector a second term $Z$ is needed, which $T$ determines. We test the result by comparing two gauges, by the covariance of the radial integral, and by T-duality with ten curved directions, where the two sides agree up to $2\cdot10^{-6}$, $7\cdot10^{-7}$ and $2\cdot10^{-8}$. With $a_1$ and $a_2$ from gravity and $a_3$ as the only free parameter, nine published simulation points up to $T=0.9$ give $\chi^2=10.6$ for $8$ degrees of freedom; with three further points, at $T=0.4$, $0.6$ and $0.8$, it is $22.1$ for $11$. For these three and for one of the nine, at $T=0.35$, the authors of the simulation state a systematic error.
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question}
+The quantum mechanics of $N$ D0-branes \cite{BFSS} has a dual description by a black hole with $N$ units of Ramond--Ramond charge \cite{IMSY}. At large $N$ the string coupling is small, and the energy is an expansion in $\al$ times the curvature at the horizon. This product is proportional to $(T/\lam^{1/3})^{3/5}$, where $\lam$ is the 't Hooft coupling. So the order $\al^n$ contributes $T^{(14+3n)/5}$. Tree-level string theory has corrections at $n=3$ ($R^4$, with $\zeta(3)$), $n=5$ ($D^4R^4$, with $\zeta(5)$), $n=6$ and so on, but none at $n=1,2,4$:
+\begin{equation}\label{exp} \frac E{N^2}=a_0T^{14/5}+a_1T^{23/5}+a_2T^{29/5}+a_3T^{32/5}+\dots\qquad(\lam=1,\ N\to\infty).\end{equation}
+The constant $a_0=7.407166$ follows from the area of the horizon. To calculate $a_1$ one needs the $R^4$ coupling together with all terms in the Ramond--Ramond one-form up to its eighth power. Herderschee, Ivo, Lin and Wang \cite{HILW} found them from one loop of eleven-dimensional supergravity on a circle. The result is $a_1=-12.3753811$. They name the term $T^{29/5}$ as the most useful next step, because fits to the simulation data are truncated there.
+
+\subsection{Result}
+\begin{equation}\label{res} a_2=\kappa\,I,\qquad \kappa=5.04189975\cdot10^{-6},\quad I=2722172\pm40,\qquad a_2=13.7249\pm0.0002 .\end{equation}
+Here $\kappa$ is the explicit constant in Proposition \ref{p:conv}, and $I$ is a radial integral over the black hole (Section \ref{s:hole}). The error is that of the numerical integration. Section \ref{s:ass} lists the assumptions.
+
+\subsection{What is proved, calculated and quoted}
+Statements called Proposition are proved, and Section \ref{ss:lean} names the Lean version of each. \emph{Derived} means: by an argument in the text, at the level of rigour of theoretical physics. \emph{Calculated} means: by the named program, in floating-point arithmetic.
+
+\emph{Known before.} The loop of eleven-dimensional supergravity on a circle gives the tree-level $R^4$ term \cite{GGV}. With one insertion of the eleven-dimensional $R^4$ term it gives the tree-level $D^4R^4$ term for four gravitons \cite{GKV,GV}. The leading correction to the energy of the black hole and its exponent are in \cite{HHNT}, the exponent $29/5$ in \cite{MC16,Lin}. The value of $a_1$ is in \cite{HILW}. The same authors have given the full bosonic action at order $\al^3$, have checked it with T-duality, and have calculated the change of $a_1$ for the matrix model with a mass \cite{HILW2}. Parts of the eleven-dimensional $R^4$ action with the four-form and the gravitino are in \cite{LM,HO}.
+
+\emph{Not found in our searches} (the web and arXiv): a value of $a_2$ from gravity; the operator $T$ in \eqref{T}; the term $Z$ in \eqref{Z}.
+
+\subsection{Notation}
+The eleven-dimensional background is Ricci-flat with zero four-form, and $K$ is a Killing vector whose orbits are closed, of parameter length $\ell$. In string units $\ell=2\pi g\sqrt{\al}$ and $\lp^3=g\al^{3/2}$, where $g$ is the string coupling where $|K|=1$. We write $[\nabla_M,\nabla_N]V_a=R_{MNab}V_b$, $J^{MN}$ for the generators of rotations on the $256$ states of the supergravity multiplet, $\Str$ for the trace over them with a sign for fermions, and
+\begin{equation}\label{EA} E=-\tfrac14R_{MNPQ}J^{MN}J^{PQ},\qquad A=\tfrac12\nabla_MK_N\,J^{MN}.\end{equation}
+For a null momentum $p$ an index $+$ means contraction with $p$; $i,j,\dots$ are the nine directions transverse to $p$. The states are functions of $16$ real anticommuting variables $\Theta$, on which $\gam_i$ acts; $J_{ab}=\lra{\Theta,\gam_{ab}\Theta}$ corresponds to $4i$ times the generator, and $\gam_{i\dots j}$ are antisymmetrised products. $\Gs=G_{ijk}\gam_{ijk}$.
+
+\section{The term at order $\al^5$}\label{s:order}
+\subsection{Counting}
+An eleven-dimensional graph with $L$ loops, $k$ insertions of the $R^4$ term (relative order $\lp^6$) and $j$ insertions of terms of the next order $\lp^{12}$ has the power $\lp^{9(L-1)+6k+12j}$. Since $\al\propto\lp^3/\ell$, a tree-level string term of order $\al^n$ has the power $\lp^{3(n-3)}$ and the factor $\ell^{-n}$, apart from the factor $\ell$ of the integral over the circle.
+\begin{prop}\label{p:order} Let $L\ge1$ and $k,j\ge0$ be integers with $9(L-1)+6k+12j=3(n-3)$. For $n=3$ only $(L,k,j)=(1,0,0)$ is possible, for $n=4$ there is no solution, for $n=5$ only $(1,1,0)$, and for $n=6$ only $(2,0,0)$. If $F_n(T)=A_nT^{(14+3n)/5}$ and $E_n=F_n-TF_n'$, then $E_n=-\frac{9+3n}5F_n$, and the exponents for $n=0,3,5,6$ are those in \eqref{exp}.\end{prop}
+\begin{proof} Divide by $3$: $3(L-1)+2k+4j=n-3$. The right side is $0,1,2,3$. Each of the three terms on the left is $\ge0$, and $1$ is not a sum of multiples of $3$, $2$ and $4$; $2$ is one only with $k=1$, and $3$ only with $L=2$. The second part is $E_n=(1-\frac{14+3n}5)F_n$.\end{proof}
+The eleven-dimensional action has no term of relative order $\lp^3$, and a term of relative order $\lp^9$ would first contribute at $n=6$. So at order $\al^5$ there is one term: one loop with one insertion of the eleven-dimensional $R^4$ term, together with its supersymmetric completion.
+
+\subsection{What does not contribute}\label{ss:not}
+At large $N$ and fixed $T$ and $N$ the first-order change of the free energy is the correction to the action, evaluated on the uncorrected black hole. For the term of order $\al^3$ the boundary terms are treated in \cite[App.\ A.2]{HILW}. The following argument holds at both orders. It assumes that the boundary terms of order $\al^3$ and $\al^5$ are local. In the notation of Section \ref{s:hole} put $t=\sigma y+\tau/2\sigma$, $w=\sigma y-\tau/2\sigma$ and $c_0=\sigma^2r_0^7$, which is fixed by $N$. Then $K=\partial_y$ and
+\[ -h\,dt^2+dw^2=-2\,d\tau\,dy+\frac{c_0}{r^7}\,dy^2+\frac{r_0^7}{r^7}\,d\tau\,dy+\frac{r_0^{14}}{4c_0r^7}\,d\tau^2 .\]
+So the fields depend on $r_0$ only through $r_0^7$, and a local boundary term in the free energy at the radius $R$ is a sum of terms $r_0^{7j}R^{a-7j}$ with integers $j\ge0$, where $a=\frac{23}2$ for $F_1$ and $a=\frac{29}2$ for $F_2$. None of them is independent of $R$, so none has a finite part for $R\to\infty$. The change of the fields in the leading action gives no finite part either: the momenta conjugate to the metric of the directions $\tau$, $y$ have finite limits for $R\to\infty$ (\prog{boundary.py}), and to first order at fixed boundary values the change of the fields consists of the same powers and of solutions of the homogeneous equations, which decrease as $R^{-7}$. The change of the background by the $\zeta(3)$ term enters at second order, that is at $\al^6$, and so in $a_3$. The change of the background by the eleven-dimensional $R^4$ term, used in the $\zeta(3)$ term, has the factor $\zeta(2)\zeta(3)$ and is suppressed by $1/N^2$. So are the terms with more powers of $\ell$, which are string loops.
+
+\section{The loop}\label{s:loop}
+The free energy is $F=\Gam/\beta$, where $\beta$ is the inverse temperature and $\Gam$ is the sum over the winding numbers $n\ne0$ of a particle that runs along the orbits of $K$:
+\begin{equation}\label{Gam} \Gam=-\tfrac12\sum_{n\ne0}\int_0^\infty\frac{ds}s\int d^{11}x\sqrt g\int\frac{d^{11}p}{(2\pi)^{11}}\,\Str\exp\bigl[-s\,(p^2+E-8c\,T(p))+n\ell\,(iK\!\cdot p+A)\bigr].\end{equation}
+This is the leading part in the number of spin generators. The supertrace vanishes if fewer than eight generators occur, and every further derivative without a generator gives a higher order in $\al$. For $c=0$ the integrals over $p$ and $s$ give the Lagrangian of \cite{HILW}, proportional to $\Str(E-A^2)^3(E-9A^2)$ with $|K|=1$.
+
+The insertion $T$ is the change of the kinetic operator of the particle by the eleven-dimensional $R^4$ term, to first order in the coefficient
+\begin{equation}\label{c} c=4\zeta(2)\,g^2\Bigl(\frac\al4\Bigr)^3=\frac{\pi^2}{96}\,\lp^6 ,\end{equation}
+which is fixed by the one-loop amplitude of type IIA strings \cite{GGV}. By the counting in the last paragraph the part of $T$ with $r$ derivatives of the background and $r-4$ generators contributes, and parts with fewer generators do not. Terms of $T$ proportional to the free operator $p^2+E$ cancel a propagator and give no winding, so $T$ is needed only on the mass shell.
+
+Let $\cL_8|K|^{-3}$ and $\cL_{12}|K|^{-5}$ be the coefficients of $s^4$ and $s^3$ in the normalisation
+\begin{equation}\label{dens} \Gam=-(4\pi)^{-11/2}\!\int\! d^{11}x\sqrt g\,\Bigl[\,8\Gam(\tfrac32)\,\zeta(3)\,\ell^{-3}\,\frac{\cL_8}{|K|^3}+8c\cdot32\,\Gam(\tfrac52)\,\zeta(5)\,\ell^{-5}\,\frac{\cL_{12}}{|K|^5}\Bigr].\end{equation}
+Then $\cL_8=\frac1{24}\Str(E-A^2)^3(E-9A^2)$ with $|K|=1$. For $K$ along a flat line
+\begin{equation}\label{flat} \cL_{12}=\int d^{16}\Theta\,\Bigl[\tfrac12T(p^0)E^2-\tfrac1{12}\sum_aT(e_a)E^3+\tfrac1{24}\lra{T(p^4)}E^4\Bigr],\end{equation}
+where $T(p^0)$ is the part without momenta transverse to $K$, $T(e_a)$ the part quadratic in them with both momenta equal to the unit vector $e_a$, and $\lra{T(p^4)}$ the average of the quartic part with $\lra{p_ap_bp_cp_d}=\frac14(\delta_{ab}\delta_{cd}+\delta_{ac}\delta_{bd}+\delta_{ad}\delta_{bc})$.
+
+\section{The operator $T$}\label{s:T}
+\subsection{The ansatz and supersymmetry}
+On a light ray with tangent $p$ the fields of supergravity with the largest weight are $H_{ij}=R_{+i+j}$, $G_{ijk}=G_{+ijk}$ and the gravitino curvature $\psi_i=\psi_{+i}$, with
+\[ H_{ij}=H_{ji},\qquad H_{ii}=\tfrac1{12}G_{ijk}G_{ijk},\qquad \gam_i\psi_i=0 .\]
+$T$ has four indices $+$ and dimension four. Let the weight of a field be the number of its indices $+$, plus $\frac12$ for the spinor index of $\psi_i$, which is restricted to one eigenspace of the boosts of $p$. The weight is at most the dimension, with equality only for $H$, $G$, $\psi$ and $\nab$. So $T$ contains only these, and its symmetry group is the little group $SO(9)$ of $p$, whatever the background is. The numbers of invariants, up to total derivatives along the ray, are (calculated from the characters, \prog{ansatz_count.py}): $HH$ one, $\nab G\,\nab G$ one, $HGG$ one, $GGGG$ three, $\psi\nab\psi$ one, $G\psi\psi$ two.
+
+We take the linear supersymmetry of these fields with a parameter $\eta$ that is constant up to the flux,
+\begin{align*} \delta G_{ijk}&=\tfrac12\bigl(\lra{\eta,\gam_{jk}\psi_i}+\text{cyclic}\bigr),\qquad \nab\eta=-\tfrac1{72}\Gs\eta,\qquad t_i=\tfrac1{72}(-\gam_{ijkl}G_{jkl}+6G_{ijk}\gam_{jk}),\\
+\delta\psi_i&=\bigl[-\tfrac12H_{ij}\gam_j+\nab t_i-\tfrac1{24}\Gs t_i-\tfrac1{72}t_i\Gs\bigr]\eta,\\
+\delta H_{ij}&=\tfrac14\bigl[\lra{\eta,\gam_i\nab\psi_j}+\tfrac1{72}\lra{\eta,\Gs\gam_i\psi_j}+(i\leftrightarrow j)\bigr]-\bigl[\lra{t_i\eta,\psi_j}+(i\leftrightarrow j)\bigr],\end{align*}
+together with the rotation $W_{ij}=\frac14(\lra{\eta,\gam_i\psi_j}-\lra{\eta,\gam_j\psi_i})$ of the transverse frame (conventions of \cite{GP}). The condition that $\delta T$ is a total derivative along the ray is a linear system for the nine coefficients of $T$ and five of the total derivative. Evaluated at random fields it has $13824$ equations and a solution space of dimension one (\prog{t_invariant.py}; the next singular value is larger by the factor $10^{14}$). The solution is
+\begin{equation}\label{T}\begin{aligned} T={}&H_{ij}H_{ij}+\tfrac1{12}(\nab G_{ijk})^2+\lra{\psi_i,\nab\psi_i}-\tfrac14H_{ij}G_{ikl}G_{jkl}\\ &+\tfrac1{48}G_{ijk}G_{ilm}G_{jln}G_{kmn}+\tfrac1{24}\lra{\psi_i,\Gs\psi_i}-\tfrac12G_{ijk}\lra{\psi_i,\gam_j\psi_k},\end{aligned}\end{equation}
+\begin{equation}\label{Z}\begin{gathered} \delta T=-\nab Z_\eta,\\ \begin{aligned} Z_\eta={}&-\tfrac12H_{ij}\lra{\eta,\gam_i\psi_j}-\tfrac18\nab G_{ijk}\lra{\eta,\gam_{ij}\psi_k}+\tfrac18G_{ikl}G_{jkl}\lra{\eta,\gam_i\psi_j}\\ &-\tfrac1{16}G_{ijk}G_{klm}\lra{\eta,\gam_{ijl}\psi_m}+\tfrac1{288}G_{ijk}G_{lmn}\lra{\eta,\gam_{ijk}\gam_{lm}\psi_n}.\end{aligned}\end{gathered}\end{equation}
+The coefficients of the other two quartic invariants, $(G_{ikl}G_{jkl})^2$ and $(G_{ijk}G_{ijk})^2$, are zero. A sixth invariant of the type of $Z$, $\lra{\eta,G\nab\psi}$, cannot occur: its derivative contains $\nab^2\psi$, and $\delta T$ does not. The terms of $\delta T$ cubic in $\psi$ cancel, and $T=0$ on the maximally supersymmetric plane wave and on the plane waves with constant flux that have $8$, $4$ and $2$ additional supersymmetries (\prog{t_checks.py}).
+
+\subsection{The fields in a gravitational background}
+In the loop $H$, $G$ and $\psi$ are the superfields of eleven-dimensional supergravity on the background: functions of $\Theta$ with $H_{ij}=R_{+i+j}$ and $G=\psi=0$ at $\Theta=0$. Their expansions follow from the constraints of superspace by integration along $\Theta\to\tau\Theta$. In this way the curvature enters $T$ up to the fourth power. At the lowest orders
+\begin{equation}\label{fields} G_{ijk}=-\tfrac18\bigl(\lra{\Theta,\gam_{ilm}\Theta}R_{jklm}+\text{cyclic}\bigr)+\dots,\qquad \psi_{ij}=\tfrac14R_{ijkl}\gam_{kl}\Theta+\dots\end{equation}
+The relations $H_{ii}=\frac1{12}G^2$ and $\gam_i\psi_i=0$ hold at every order in $\Theta$ up to $\Theta^{16}$, with relative errors below $10^{-11}$ (\prog{ray4.py}, \prog{tform_test.py}, \prog{full_test.py}).
+
+\subsection{Normalisation and comparison with strings}\label{ss:str}
+In \eqref{dens} the constant $c$ multiplies an operator whose normalisation is fixed by \eqref{T}. For four gravitons the $\zeta(3)$ and $\zeta(5)$ terms of the tree amplitude are reproduced if and only if
+\begin{equation}\label{half} \frac{\cL_{12}\,/\,(\text{term with }\zeta(5))}{\cL_8\,/\,(\text{term with }\zeta(3))}=\frac12\end{equation}
+when momenta are measured in units with $\al=4$ and the terms are the coefficients of $2\zeta(3)$ and $2\zeta(5)$. So $c$ is determined twice, by the one-loop $R^4$ amplitude and by \eqref{half}, and both give \eqref{c}.
+
+For five and six gravitons \eqref{half} is a test of \eqref{T} without a free constant. The string amplitudes are calculated from the Drinfeld associator \cite{BSST}, with the matrices for six particles derived in \prog{strings6.py}. The background is the nonlinear superposition of plane waves with generic complex momenta and polarisations in $D$ dimensions, and $K$ is a flat line.
+\begin{center}\small\begin{tabular}{c|c|l}\hline gravitons & $D$ & quotient \eqref{half}\\\hline 4 & 5, 6 & $0.5$, $0.5$\\ 5 & 5, 6 & $0.5$, $0.5$\\ 6 & 5, 6 & $0.5$, $0.5$\\\hline\end{tabular}\end{center}
+The quotients agree with $\frac12$ to nine digits (\prog{loop_test.py}). For five gravitons in $D=4$ both amplitudes vanish at the chosen momenta and polarisations, and the quotient is not defined. With six gravitons every term of \eqref{T} contributes, and in $D=5$ the largest single contribution is ten times the sum.
+
+\section{Backgrounds without a parallel null vector}\label{s:gauge}
+The light-cone gauge for $\Theta$ needs a parallel null vector. This leaves at most nine curved directions. The black hole, lifted to eleven dimensions, is the product of the ten-dimensional Schwarzschild space and a line, and it has ten. We use instead the gauge
+\begin{equation}\label{gauge} \Gam_w\Theta=\Theta ,\end{equation}
+where $w$ is the coordinate of the line. It keeps $SO(10)$ and leaves $16$ components of $\Theta$.
+
+\emph{The term $Z$.} The particle moves in superspace with the constraint $p^2=0$. Consider the one-form $\om=E^+T+E^\alpha Z_\alpha$ on the surface swept out by a null ray under translations and local supersymmetry ($\kappa$-symmetry), where $E^+$, $E^\alpha$ are the components of the supervielbein. Equation \eqref{Z} says that the component $(+,\alpha)$ of $d\om$ vanishes. The Bianchi identity then gives $\nab(d\om)_{\alpha\beta}=0$ for arbitrary fields on the ray, and since $(d\om)_{\alpha\beta}$ is a local expression in the fields that vanishes with them, it is zero. So $\om$ is closed, and by Stokes' theorem its integral over a closed trajectory is the same in every gauge for $\Theta$.
+
+The first-order change of the integral over phase space is the integral of $\om$ along the unperturbed trajectory. To see this, let $\vartheta$ be the symplectic potential, $\Omega=d\vartheta$, $H$ the energy and $X_H$ its vector field. For a change $\eps(\vartheta',h)$ of $(\vartheta,H)$ the identity $\partial_A(\operatorname{Pf}\Omega\;\Omega^{AB})=0$ gives
+\[ \delta\int\operatorname{Pf}\Omega\;e^{-\beta H}=\eps\,\beta\int\operatorname{Pf}\Omega\;e^{-\beta H}\,\bigl(\vartheta'(X_H)-h\bigr).\]
+$H$ contains the generator of $K$. Since $K$ leaves $\om$ invariant, the part of $\vartheta'(X_H)$ along $K$ cancels the change of this generator in $h$. Hence the insertion is the value of $\om$ on the velocity along the ray, which is $T+v^\alpha Z_\alpha$ for $E^+=1$ and $E^\alpha=v^\alpha$. On a trajectory that stays in the gauge \eqref{gauge} the fermionic velocity is $v=\frac12\ps\eta$. With $Z_\eta=-v^\alpha Z_\alpha$, the sign for which \eqref{Z} is the component $(+,\alpha)$ of $d\om=0$, the insertion is
+\begin{equation}\label{TZ} T-Z_\eta .\end{equation}
+In light-cone gauge the fermionic velocity is zero and the insertion is $T$.
+
+In the gauge \eqref{gauge} the reflection $w\to-w$ acts trivially on $\Theta$. So the components $E_i$ of the gravitino one-form have chirality $+$ and $E_w$ has chirality $-$, and with $\Phi=e_w{}^w$ the condition that $\Theta$ stays in the gauge gives
+\[ v=-\frac{\ps E_w}\Phi .\]
+The rules for $\delta G$ and $\delta\psi$ of Section \ref{s:T} hold for this $\eta$ in the superfields of the black hole at every order tested, up to $\Theta^{10}$, with errors below $10^{-9}$ (\prog{gauge_test.py}).
+
+\emph{The loop in this gauge.} The integral over $s$ can be done first. In \eqref{L12} it gives $\Gam(n+5)$, the integral over the length of $p$ gives the residue at $p^2=0$, and $\sdet(E)\,\Phi\,p_w^{-8}$ is the Liouville measure of the particle in the gauge \eqref{gauge}. On shell $p=i\Kh+\hat n$, where $\Kh=K/|K|$ and $\hat n$ is a unit vector orthogonal to $K$, so $p^2=0$. Let $e_m{}^a$ be the bosonic components of the supervielbein in the frame of the background, and let
+\[ \hat q=\Kh^m(e_m{}^a-\delta_m^a)\,p_a \]
+be the $\Theta$-dependent part of the momentum along $\Kh$. Then
+\begin{align}\label{L8} |K|^{-3}\cL_8&=\frac{(4\pi)^{11/2}|K|^{-3}}{(2\pi)^{10}\,8\,\Gam(\frac32)}\sum_{n\ge0}\frac{i^n\Gam(n+2)}{n!}\int_{S^9}\!d\hat n\int\! d^{16}\Theta\;p_w^{-7}\,\sdet(E)\,\frac{\hat q^{\,n}}{i\Kh_w},\\
+\label{L12} |K|^{-5}\cL_{12}&=\frac{(4\pi)^{11/2}|K|^{-5}}{2(2\pi)^{10}\,32\,\Gam(\frac52)}\sum_{n\ge0}\frac{i^n\Gam(n+5)}{n!}\int_{S^9}\!d\hat n\int\! d^{16}\Theta\;p_w^{-8}\,\sdet(E)\,\Phi\,(T-Z_\eta)\,\hat q^{\,n},\end{align}
+where $\sdet(E)$ is the superdeterminant for the ten directions orthogonal to $w$. The sums end at $n=8$. The superfields are calculated up to $\Theta^{16}$ (\prog{flow.py}, \prog{fields2.py}, \prog{tform.py}). $T-Z_\eta$ is a polynomial of degree four in $p$; this is tested with surplus momenta and holds to $10^{-12}$ (\prog{l12.py}).
+
+\section{The black hole}\label{s:hole}
+\subsection{The background}
+In eleven dimensions the black hole in the decoupling limit is flat space in one direction times the ten-dimensional Schwarzschild space,
+\[ ds^2=-h\,dt^2+\frac{dr^2}h+r^2d\Omega_8^2+dw^2,\qquad h=1-x,\quad x=\Bigl(\frac{r_0}r\Bigr)^7,\qquad K=\sigma\,(\partial_t+\partial_w),\]
+with $r_0=U_0\al$ and $\sigma^2=240\pi^5\lam/(U_0^7\al^2)$. Here $K^2=\sigma^2x$. Regularity of the Euclidean horizon requires
+\begin{equation}\label{U0} 4\pi T=\frac7{r_0\sigma},\qquad U_0=\Bigl(\frac{4\pi T\sqrt{240\pi^5\lam}}7\Bigr)^{2/5}.\end{equation}
+For $K=a\,\partial_t+\partial_w$ we put $\alpha=a^2$, so $K^2=1-\alpha h$, and define with the densities at $r=1$
+\begin{equation}\label{I} I_8(\alpha)=\frac17\int_0^1\frac{\cL_8}{|K|^3}\,x^{-1/7-1}dx,\qquad I(\alpha)=\frac17\int_0^1\frac{\cL_{12}}{|K|^5}\,x^{3/7-1}dx .\end{equation}
+The black hole needs $\alpha=1$; then $I_8=I_8(1)$ and $I=I(1)$. Since $\cL_8$ has eight and $\cL_{12}$ twelve derivatives, and $r^8dr\propto x^{-9/7-1}r_0^9dx$, the free energies of order $\al^3$ and $\al^5$ are, with the volume $v=32\pi^4/105$ of the unit sphere $S^8$,
+\begin{equation}\label{F} F_1=-\frac{8\Gam(\frac32)\zeta(3)}{(4\pi)^{11/2}}\,\frac{v\,r_0}{\ell^2\sigma^3}\,I_8,\qquad F_2=-\frac{8c\cdot32\,\Gam(\frac52)\zeta(5)}{(4\pi)^{11/2}}\,\frac{v}{\ell^4\sigma^5r_0^3}\,I .\end{equation}
+
+\begin{prop}\label{p:conv} Let $T,\lam,N,\al>0$, $g=4\pi^2\al^{3/2}\lam/N$, $\ell=2\pi g\sqrt{\al}$, let $c$ be as in \eqref{c}, and let $r_0$, $\sigma$, $U_0$ be as above. Then
+\[ \frac{F_1}{N^2}=-\frac{\sqrt{15}\,\zeta(3)\,I_8\,U_0^{23/2}}{1548288000\,\pi^{29/2}\lam^{7/2}},\qquad \frac{F_2}{N^2}=-\frac{\sqrt{15}\,\zeta(5)\,I\,U_0^{29/2}}{2972712960000\,\pi^{39/2}\lam^{9/2}} .\]
+With $W=4\pi\sqrt{240\pi^5}/7$ and $E=F-T\,\partial F/\partial T$ the energies are $E_1/N^2=\kappa_8I_8\,T^{23/5}\lam^{-6/5}$ and $E_2/N^2=\kappa\,I\,T^{29/5}\lam^{-8/5}$, where
+\[ \kappa_8=\frac{18}5\cdot\frac{\sqrt{15}\,\zeta(3)\,W^{23/5}}{1548288000\,\pi^{29/2}},\qquad \kappa=\frac{24}5\cdot\frac{\sqrt{15}\,\zeta(5)\,W^{29/5}}{2972712960000\,\pi^{39/2}},\]
+and $5.0418997\cdot10^{-6}<\kappa<5.0418998\cdot10^{-6}$. For $I_8=-\frac{1633622445}{512\cdot396}$
+\begin{equation}\label{a1} \kappa_8I_8=-\frac{18}5\cdot\frac{1728701\,(15\pi^2)^{4/5}\zeta(3)}{11\cdot2^{43/5}\,7^{23/5}},\qquad -12.37539<\kappa_8I_8<-12.37537 .\end{equation}
+If $|I-2722172|\le40$, then $|\kappa I-13.7249|\le0.00025$.\end{prop}
+\begin{proof} Insert $g$, $\ell$, $c$, $\sigma$, $r_0$ in \eqref{F}. The powers of $N$ and $\al$ in $F_1$ are $\ell^{-2}\propto N^2\al^{-4}$, $\sigma^{-3}\propto\al^3$ and $r_0\propto\al$. In $F_2$ they are $c\,\ell^{-4}\propto g^{-2}\al\propto N^2\al^{-2}$, $\sigma^{-5}\propto\al^5$ and $r_0^{-3}\propto\al^{-3}$. So $N^2$ remains and $\al$ drops out. The numbers follow from $\Gam(\frac32)=\frac12\sqrt\pi$, $\Gam(\frac52)=\frac34\sqrt\pi$ and $\zeta(2)=\pi^2/6$. With \eqref{U0}, $U_0^{23/2}=(W\sqrt\lam\,T)^{23/5}$ and $U_0^{29/2}=(W\sqrt\lam\,T)^{29/5}$, and Proposition \ref{p:order} gives the factors $\frac{18}5$ and $\frac{24}5$. Equation \eqref{a1} compares powers of $2,3,5,7,11$ and $\pi$. The enclosures follow from those of $\pi$, $\zeta(3)$ and $\zeta(5)$.\end{proof}
+The value of $I_8$ in \eqref{a1} comes from $\Str(E-A^2)^3(E-9A^2)=-\frac{1633622445}{512}$ at $r=x=1$, $|K|=1$, and from $\cL_8|K|^{-3}\propto x^{5/2}$. Explicit matrices on all fields of supergravity give the same number (\prog{gravity_a1.py}). The right side of \eqref{a1} is the formula of \cite[(4.9)]{HILW}.
+
+\subsection{The integral}
+The densities \eqref{L8}, \eqref{L12} were calculated at $12$ values of $x$ and integrated with fits in powers of $|K|$ (\prog{l12.py}, \prog{radial_k.py}). The results are
+\begin{center}\small\begin{tabular}{c|r|r}\hline $\alpha$ & $I_8(\alpha)$ & $I(\alpha)$\\\hline
+$0$ & $40320$ & $54957837$\\ $0.16$ & $20543.7068$ & $30036421$\\ $0.49$ & $-2331.62082$ & $5225304$\\ $0.81$ & $-8518.136$ & $1771701$\\ $1$ & $-8057.2445$ & $2722172$\\\hline\end{tabular}\end{center}
+The first column at $\alpha=0$ is $\Str E^4/24$, integrated with explicit matrices to $40320$ (\prog{norm.py}). At $\alpha=1$ it gives $a_1=-12.37538$ in agreement with \eqref{a1}. For $\alpha=1$ the fits of the two highest degrees give values of $I$ between $2721827$ and $2722283$, those of the highest degree between $2722172$ and $2722236$. A second evaluation, described in Section \ref{ss:cov}, uses only $\alpha\le0.9$ and gives $2722172.6$. A third evaluation uses the form of the densities in $x$. After the integral over $\Theta$, \eqref{L12} is a sum over monomials in the components of $p$. Each of the $285$ coefficients that are not zero is $(1-x)^{-k}$, $0\le k\le4$, times a polynomial in $x$ with at most five terms; at the $12$ values of $x$ this holds with relative errors below $3\cdot10^{-8}$. The integrals over $S^9$ and $x$ then give $I=2722171.72$, and values between $2722171.60$ and $2722171.85$ if one of the $12$ points is left out (\prog{radial_exact.py}). We take $I=2722172\pm40$, and Proposition \ref{p:conv} gives \eqref{res}.
+
+\section{Tests}\label{s:tests}
+\subsection{Two gauges with nine curved directions}
+For the product of the nine-dimensional Schwarzschild space and a plane both gauges exist. The densities differ from point to point; the radial integrals must agree.
+\begin{center}\small\begin{tabular}{c|rr|rr}\hline & \multicolumn{2}{c|}{without insertion} & \multicolumn{2}{c}{with insertion}\\ $a$ & gauge \eqref{gauge} & light-cone & gauge \eqref{gauge}, $T-Z$ & light-cone, $T$\\\hline
+$0$ & $16086$ & $16086$ & $11927323$ & $11927323$\\ $0.4$ & $8978.08126$ & $8978.08126$ & $6567572.8\pm7$ & $6567569.35$\\ $0.7$ & $560.89696$ & $560.89696$ & $1082256\pm2$ & $1082256.47$\\ $0.9$ & $-1971.4514$ & $-1971.4514$ & $164250\pm130$ & $164271.87$\\ $1$ & $-1991.064$ & $-1991.0625$ & $334840\pm30$ & $334855.03$\\\hline\end{tabular}\end{center}
+For $a\ge0.7$ the values in the gauge \eqref{gauge} are from \prog{nine.py}; the errors are the change when one more term is fitted, and for $a=1$ the spread of three forms of the fit. With $T$ alone in this gauge the quotients of the last two columns lie between $-34$ and $0.28$ (\prog{l12_eval.py}). So the test needs $Z$, with the sign in \eqref{TZ}.
+
+\subsection{Covariance with ten curved directions}\label{ss:cov}
+If the result is the integral of a covariant density, $I(\alpha)$ is a combination of
+\begin{equation}\label{basis} \alpha^j\int_0^1x^{6+j-l}h^l(1-\alpha h)^{-5/2-j}\,x^{3/7-1}dx,\qquad 0\le l\le2,\quad 0\le j\le4,\end{equation}
+because $K$ enters through $K^2=1-\alpha h$, through $\nabla K$ and without a derivative. Here $l$ is the number of pairs of factors $K$ without a derivative plus the number of pairs of derivatives on curvatures; that $l\le2$ is enough is a result of the fit. Since $T$ contains at least two curvatures, $j\le4+l$; the functions with $j>4$ lie in the span of the others, which has dimension $7$ (exact arithmetic with the power series in $\alpha$, \prog{alpha_space.py}). We calculated $I(\alpha)$ for $24$ values of $\alpha$ between $-1.6$ and $1$, with relative errors from $2\cdot10^{-9}$ to $3\cdot10^{-6}$ for $\alpha\le0.81$. The fit with the functions \eqref{basis} has $\chi^2=2.7$ for each degree of freedom. With $T$ alone it has $762$ (\prog{alpha_fit3.py}). An independent radial integration and fit that uses only $\alpha\le0.9$ predicts $I(1)=2722172.6\pm14$, with $\chi^2=8.2$ for each degree of freedom (\prog{fitI.py}). With the polynomials of Section \ref{s:hole} the seven functions reproduce $21$ values with $-1.6\le\alpha\le0.92$ up to relative deviations of $4\cdot10^{-13}$ and predict $I(1)=2722171.72$. With $T$ alone the deviations are $2\cdot10^{-6}$, and the prediction $-13818948$ differs from the direct value $-13851008$ (\prog{radial_exact.py}).
+
+An added covariant scalar would not change the quality of this fit.
+
+\subsection{T-duality with ten curved directions}\label{ss:dual}
+Let the eleven-dimensional space be a Kasner space,
+\[ ds^2=dr^2+r^{2p_M}dM^2+\sum_{i=1}^9r^{2p_i}dx_i^2,\qquad p_M+\sum p_i=p_M^2+\sum p_i^2=1,\qquad K=\partial_M+z\,\partial_y,\]
+where $y$ is one of the nine $x_i$. In type IIA string theory it is a background with a metric, a dilaton and the component $C_y$ of the one-form, which depend only on $r$. The tree-level action on a torus is invariant under $O(9,9)$. Pairs of T-dualities turn $C_y$ into another component $C_i$. To leading order in $z$ the string metric is $d\tilde r^2+\sum\tilde r^{2q_i}dx_i^2$ up to constants, with the distance $\tilde r=r^\rho/\rho$, and $e^\phi\propto\tilde r^{\varphi}$. At every $z$ the dual is again a space of this form. Put $s=p_M+p_y+p_i$ for one $i\ne y$. T-duality along $y$ and $x_i$ gives a solution with the eleven-dimensional metric
+\[ r^{2s/3}\Bigl(dr^2+\sum_{j\ne y,i}r^{2p_j}dx_j^2\Bigr)+r^{-4s/3}\bigl(r^{2p_M}dM^2+r^{2p_y}(dx_i+z\,dM)^2+r^{2p_i}dy^2\bigr).\]
+With the radial coordinate $r^{1+s/3}/(1+s/3)$ it is again a Kasner space, up to constant factors of the coordinates, and $K$ is again $\partial_M$ plus a constant times one coordinate vector. In the notation of Proposition \ref{p:kas} the nine numbers $Q_j$ do not change, and $i$ takes the place of $y$.
+\begin{prop}\label{p:kas} Let $\rho=1+\frac12p_M\ne0$, $q_i=(p_i+\frac12p_M)/\rho$ and $\varphi=3p_M/2\rho$. Put $Q_y=q_y$, $Q_i=-q_i$ for $i\ne y$, and $S=\sum_{i=1}^9Q_i$.
+\begin{enumerate}\itemsep1pt
+\item[(a)] The two conditions on the $p$'s are equivalent to $\sum q_i=1+2\varphi$ and $\sum q_i^2=1$.
+\item[(b)] They imply $\varphi=Q_y-\frac12(S+1)$ and $p_y-p_M=\frac12\rho(S+1)$. For $j\ne y$ the direction $x_j$ is flat, $p_j=0$, if and only if $Q_y+3Q_j=\frac12(S+1)$.
+\item[(c)] If $S\ne-1$, then $\dfrac{2-m-kp_M}{p_y-p_M}=-\dfrac{2(m-2)}{S+1}$ for $(m,k)=(8,3)$ and $(12,5)$.
+\item[(d)] Every set of nine numbers with $\sum Q_i^2=1$ and $\varphi=Q_y-\frac12(S+1)\ne3$ arises in this way, from $p_M=2\varphi/(3-\varphi)$.
+\end{enumerate}\end{prop}
+\begin{proof} (a) $\rho\sum q_i=\sum p_i+\frac92p_M$ and $\rho(1+2\varphi)=1+\frac72p_M$; the difference is $\sum p_i+p_M-1$. Given this, $\rho^2\sum q_i^2=\sum p_i^2+p_M(1-p_M)+\frac94p_M^2=\sum p_i^2+p_M+\frac54p_M^2$, and $\rho^2=1+p_M+\frac14p_M^2$; the difference is $\sum p_i^2+p_M^2-1$. (b) $S=2Q_y-\sum q_i=2Q_y-1-2\varphi$. Then $p_y-p_M=\rho q_y-\frac32p_M=\rho(Q_y-\varphi)$. And $p_j=0$ means $q_j=p_M/2\rho=\varphi/3$, that is $3Q_j=-\varphi$. (c) $m-2=2k$ in both cases, so the numerator is $-2k(1+\frac12p_M)=-(m-2)\rho$. (d) For this $p_M$ one has $\rho=3/(3-\varphi)\ne0$ and $3p_M/2\rho=\varphi$; take $p_i=\rho q_i-\frac12p_M$ and use (a).\end{proof}
+Let $f(z)$ be the density $\cL_8|K|^{-3}$ ($m=8$) or $\cL_{12}|K|^{-5}$ ($m=12$) at $r=1$. At another $r$ it is $r^{-m-kp_M}f(zr^{p_y-p_M})$, and $\sqrt g=r$. With $u=zr^{p_y-p_M}$ the integral over $r$ is a power of $z$ times $\int_0^\infty u^{\tau-1}f(u)\,du$, where $\tau$ is the quotient in (c). Let $\delta=p_y-p_M=\frac12\rho(S+1)$, and let $V$ be the coordinate volume of the nine directions. The integral over $r$ is $z^{-\tau}|\delta|^{-1}\int_0^\infty u^{\tau-1}f(u)\,du$, and $\Gam$ has in addition the factor $V/g^2$. T-duality leaves $e^{-2\phi}\sqrt G$ and $\tilde r$ unchanged, hence also $N_0=V\rho/g^2$, because $\sum q_i-2\varphi=1$. It also leaves the component $e^\phi C_y=zr^\delta=\zeta\,\tilde r^{(S+1)/2}$ in an orthonormal frame unchanged, hence also $\zeta=z\rho^{(S+1)/2}$. Since $\tau(S+1)/2=-(m-2)$, $\Gam$ is $N_0\,\zeta^{-\tau}\,2|S+1|^{-1}$ times the expression
+\begin{equation}\label{dual} \rho^{-m}\int_0^\infty u^{\tau-1}f(u)\,du,\qquad \tau=-\frac{2(m-2)}{S+1},\end{equation}
+which therefore depends only on the set of the nine numbers $Q_i$ and not on which of them is $Q_y$. The integral is defined by analytic continuation in $\tau$. By (b) two choices of $Q_y$ from one set can give spaces with different numbers of curved directions. So a background with ten can be compared with one that has nine or five, where the light-cone gauge and $T$ alone can be used.
+\begin{center}\small\begin{tabular}{l|c|r|r|r}\hline $(p_M;\,p_y)$ of the two spaces & curved & gauge \eqref{gauge}, $T-Z$ & light-cone, $T$ & ratio\\\hline
+$(-0.6667;\,0.2810)$, $(-0.4700;\,0.6175)$ & 10, 5 & $15133.27805$ & $15133.25504$ & $1.0000015$\\
+$(-0.4615;\,0.7776)$, $(-0.6082;\,0.5129)$ & 10, 9 & $-16482.65299$ & $-16482.64473$ & $1.0000005$\\
+$(-0.1818;\,0.8628)$, $(-0.5182;\,0.3332)$ & 10, 9 & $-4493.765418$ & $-4493.765338$ & $1.00000002$\\\hline\end{tabular}\end{center}
+The deviations from $1$ are rounding errors; a second evaluation gives $1.0000011$, $1.0000007$ and $1.00000001$. In the first line single terms are $1600$ times as large as the sum. With $T$ alone on the left side the ratios are $-2423$, $240$ and $18$ (\prog{so10_ten.py}). The same comparison at order $\zeta(3)$, for five pairs, gives ratios that differ from $1$ by $10^{-12}$ to $10^{-6}$ (\prog{tdual8.py}). Within the light-cone gauge with nine curved directions on both sides, four pairs at order $\zeta(5)$ give deviations between $2\cdot10^{-10}$ and $1.5\cdot10^{-7}$ (\prog{lc_kasner.py}). T-duality was not used in Sections \ref{s:loop} to \ref{s:gauge}.
+
+The agreement bounds possible errors. A covariant term that vanishes when at most nine directions are curved must contain antisymmetrisations over ten indices, for example $Q^{abcd}R_{abxy}R_{cdxy}$ with $Q$ quartic in the curvature and two totally antisymmetric tensors. Adding such terms with contractions $R_{abxy}R_{cdxy}$ and $R_{axcy}R_{bxdy}$ would change the left column and not the right one. The ratios of both evaluations limit the change of $a_2$ by these two terms to $0.006$ (\prog{scalars10.py}, \prog{bound.py}). The bound does not cover terms that also contain $\nabla K$; they are excluded by the uniqueness of $T$ (Section \ref{s:T}).
+
+\section{Comparison with simulations}\label{s:sim}
+\subsection{Data}
+Simulations with the limits $N\to\infty$ and zero lattice spacing exist for $0.4\le T\le1$ \cite[Table 1]{MC16} and, in the matrix model with the mass $\mu=0.5$, for $T=0.25$, $0.3$, $0.35$ \cite[Tables 2--4]{MC22}. We correct the latter three to $\mu=0$. At $T=0.3$ the correction is $-0.0076$ \cite[Table 5]{MC22}. At the other two temperatures we use the term of order $\mu^2$ from \cite[(E.16)]{HILW2}, which is $0.01826\,T^{4/5}$ for $\mu=0.5$ (the $\mu$ of \cite{HILW2} is three times that of \cite{MC22}), and a term proportional to $T^{-6/5}$ adjusted to $T=0.3$. This gives $-0.0068$ and $-0.0084$. The errors of the data are $0.056$, $0.010$ and $0.019$. Table 3 of \cite{MC22} also has values at $T=0.4$, $0.6$ and $0.8$. At $T=0.6$ and $0.8$ the extrapolation is linear in $1/L$ and $1/N^2$, and the authors state that this gives a systematic error and underestimated error bars; for $T=0.4$ their text names both the linear and the quadratic form, and Table 3 has the quadratic coefficient. They attribute a systematic error to all their values for $T>0.3$, and their own fit uses only those for $T\le0.3$. We use $T=0.35$ in the main fits and include $T=0.4$, $0.6$ and $0.8$ separately below. Both simulations omit the phase of the fermion determinant.
+
+\subsection{Fits}
+The published fits set $a_3=0$ and have $a_1=-10.0\pm0.4$, $a_2=5.8\pm0.5$ \cite{MC16} and $a_1=-9.90\pm0.31$, $a_2=5.78\pm0.38$ \cite{MC22}. For the nine temperatures $T\le0.9$ we find (\prog{refit.py}, \prog{compare_a2.py}):
+\begin{center}\small\begin{tabular}{l|l|c|c}\hline fixed & fitted & $\chi^2$/d.o.f. & probability\\\hline
+$a_3=0$ & $a_1=-9.92\pm0.37$, $a_2=5.81\pm0.45$ & $4.9/7$ & $0.67$\\
+$a_1$ from \eqref{a1}, $a_3=0$ & $a_2=8.83\pm0.06$ & $49.8/8$ & $4\cdot10^{-8}$\\
+$a_1$ from \eqref{a1} & $a_2=16.0\pm1.1$, $a_3=-7.9\pm1.2$ & $6.2/7$ & $0.52$\\
+$a_1$ from \eqref{a1}, $a_2$ from \eqref{res} & $a_3=-5.40\pm0.06$ & $10.6/8$ & $0.23$\\
+$a_2$ from \eqref{res} & $a_1=-11.80\pm0.26$, $a_3=-6.18\pm0.35$ & $5.7/7$ & $0.58$\\
+$a_1$ from \eqref{a1}, $a_2=5.8$ & $a_3=3.31\pm0.06$ & $94/8$ & $<10^{-15}$\\\hline\end{tabular}\end{center}
+So the data exclude $a_1$ from gravity if the series stops at $T^{29/5}$, and with the term $T^{32/5}$ the nine values are compatible with both values from gravity. The value $16.0\pm1.1$ of the third line is $2.1$ standard deviations above \eqref{res}; for $T\le0.7$ it is $19.4\pm4.0$. With $T=1$ included the fourth line has $20.9/9$, and with a further term $a_4T^7$ it has $6.7/8$.
+
+With the three further points of \cite{MC22}, corrected to $\mu=0$ in the same way, there are twelve values for $T\le0.9$. Then the third line becomes $a_2=16.7\pm0.9$, $a_3=-8.6\pm1.0$ with $10.1/10$. The fourth becomes $a_3=-5.28\pm0.05$ with $22.1/11$, which has the probability $0.024$; the free $a_2$ of the third line is then $3.5$ standard deviations above \eqref{res}. With a further term $a_4T^7$ the fourth line has $10.2/10$. The last line becomes $168/11$. At $T=0.8$ the two simulations differ by $0.08$, with errors $0.03$ and $0.02$. The data of \cite{MC22} alone, six values, give $2.2/5$ for the fourth line.
+
+\begin{figure}[ht]\centering
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7.2cm,xmin=0,xmax=0.95,ymin=-18,ymax=3,xlabel={$T$},ylabel={$(E/N^2-a_0T^{14/5})/T^{23/5}$},axis lines=left,tick align=outside,legend pos=north west,legend style={draw=none,font=\small},legend cell align=left,ymajorgrids,grid style={gray!20}]
+\addplot[domain=0.001:0.93,samples=120,thick] {-12.37538+13.7249*x^1.2-5.40*x^1.8};\addlegendentry{$a_1,a_2$ from gravity, $a_3=-5.40$ fitted}
+\addplot[domain=0.001:0.93,samples=120,thick,dashed] {-9.92+5.81*x^1.2};\addlegendentry{$a_1=-9.92$, $a_2=5.81$ fitted, $a_3=0$}
+\addplot[only marks,mark=*,mark size=1.8pt,error bars/.cd,y dir=both,y explicit] table[x=T,y=y,y error=e]{data.txt};\addlegendentry{simulations \cite{MC16,MC22}}
+\end{axis}\end{tikzpicture}
+\caption{The energy without its classical part, divided by $T^{23/5}$. At $T=0$ the curves have the value $a_1$. The point at $T=0.25$ has an error of $33$ and is not shown.}\label{fig}\end{figure}
+
+\subsection{What the comparison can and cannot show}
+At $T=0.9$ the four terms of \eqref{exp} with $a_3=-5.40$ are $5.51$, $-7.62$, $7.45$ and $-2.75$. The expansion is then not small, and the fitted $a_3$ contains the effect of the higher terms. So the agreement depends on the cut of the series. At $T=0.3$ the terms are $0.254$, $-0.049$, $0.013$ and $-0.002$. There the two curves of Figure \ref{fig} differ by $0.0047$, which is $2.2\,\%$ of the energy and half of the error $0.010$ of the datum. An error of $0.001$ at $T=0.3$ would distinguish them with $4.7$ standard deviations.
+
+At $N\to\infty$ only tree-level terms of type IIA string theory contribute to \eqref{exp}. So the comparison tests the duality between the quantum mechanics and type IIA strings.
+
+\section{Assumptions}\label{s:ass}
+\begin{enumerate}\itemsep1pt
+\item The duality between the D0-brane quantum mechanics and type IIA strings on the black hole, and between type IIA strings and M-theory on a circle.
+\item The tree-level term of order $\al^5$ is the loop \eqref{Gam} with one insertion. This uses the counting of Proposition \ref{p:order} and the agreement with the string amplitudes (Section \ref{ss:str}). A direct comparison with amplitudes of particles that carry Ramond--Ramond charge was not made for the insertion; the tests with $\nabla K\ne0$ are those of Section \ref{s:tests}.
+\item The uniqueness of $T$ is calculated at random numerical fields, and the supersymmetry rules are linear in the fermions.
+\item First-order thermodynamics at fixed $T$ and $N$, the locality of the boundary terms of order $\al^3$ and $\al^5$ (Section \ref{ss:not}), and the smallness of the effects of the region far from the horizon where the curvature reaches the string scale.
+\item The superfields, densities and integrals are calculated in floating-point arithmetic. The error in \eqref{res} is an estimate. It is larger than the spread of the third evaluation in Section \ref{s:hole} and smaller than that of the fits in powers of $|K|$.
+\end{enumerate}
+
+\section{Lean and programs}
+\subsection{Lean}\label{ss:lean}
+The proofs are written for Lean 4.37.1 and Mathlib v4.37.1 and add no axioms. They are in the folder \prog{lean/d0-black-hole}.
+{\small\begin{longtable}{L{3.4cm}L{10.6cm}}\hline
+in this paper & in Lean\\\hline\endhead
+\hline\endfoot
+Proposition \ref{p:order} & \lean{isOrder_three_iff}, \lean{not_isOrder_four}, \lean{isOrder_five_iff}, \lean{isOrder_six_iff}; \lean{energy_order}, \lean{order_exponents}\\
+Proposition \ref{p:conv} & $v$, $T$, $F_1$, $F_2$: \lean{vol8_eq_measure}, \lean{vol8_eq}, \lean{temperature_eq}, \lean{F1_eq}, \lean{F2_eq}; energies: \lean{E1_eq}, \lean{E2_eq}; constants: \lean{kappa12_bounds}, \lean{kappa8_I8}, \lean{kappa8_I8_bounds}, \lean{kappa12_I12}; the zeta values: \lean{zetaR_eq_riemannZeta}, \lean{zetaR_two}, \lean{zetaR_three_bounds}, \lean{zetaR_five_bounds}\\
+Proposition \ref{p:kas} & (a) \lean{isKasner_iff}; (b) \lean{phi_eq}, \lean{p_sub_pM}, \lean{p_eq_zero_iff}; (c) \lean{weight_eight}, \lean{weight_twelve}; (d) \lean{exists_of_Q}\\
+Equation \eqref{dual} & the power of $\rho$: \lean{rho_power_eight}, \lean{rho_power_twelve}\\
+Section \ref{ss:dual}, the dual space & metric: \lean{reduction}, \lean{dual_lift}; exponents: \lean{one_add_pos}, \lean{Q_dual}, \lean{isKasner_dual}; radial coordinate: \lean{radial_deriv}, \lean{radial_power}\\
+Section \ref{ss:not}, boundary terms & \lean{metric_fixed_N}, \lean{boundary_power_ne_zero}\\
+\end{longtable}}
+
+\subsection{Programs}
+The programs are in \prog{papers/d0-black-hole/code}, with their outputs.
+{\small\begin{longtable}{L{5.2cm}L{9.6cm}}\hline program & what it calculates\\\hline\endhead\hline\endfoot
+\prog{gravity_a1.py} & $\Str(E-A^2)^3(E-9A^2)$ on the black hole with matrices on all fields, and $a_1$\\
+\prog{a2_route.py} & the $\zeta(3)$ and $\zeta(5)$ terms for four gravitons from the loop\\
+\prog{check/ansatz_count.py} & numbers of $SO(9)$ invariants for $T$ and $Z$\\
+\prog{operator/t_invariant.py}, \prog{t_checks.py} & the linear system for $T$ and $Z$; plane waves; cubic terms\\
+\prog{operator/ray4.py}, \prog{symbol_test.py} & the superfields on a ray\\
+\prog{operator/loop_test.py}, \prog{strings.py}, \prog{strings6.py}, \prog{l8_six.py} & comparison with string amplitudes\\
+\prog{operator/ten/flow.py}, \prog{fields2.py}, \prog{tform.py}, \prog{gauge_test.py} & superfields, $T$ and $Z$ in the gauge \eqref{gauge}, and their tests\\
+\prog{operator/ten/l12.py}, \prog{radial_final.py}, \prog{radial_k.py} & densities and radial integrals\\
+\prog{check/radial_exact.py} & the densities as polynomials in $x$, $I$, and the covariance test with them\\
+\prog{check/nine.py} & radial integrals with nine curved directions\\
+\prog{operator/ten/alpha_fit3.py}, \prog{check/fitI.py}, \prog{alpha_space.py} & the covariance test\\
+\prog{check/factor.py}, \prog{norm.py} & the constants of Proposition \ref{p:conv}; the normalisation of the integral over $\Theta$\\
+\prog{check/kasner.py}, \prog{tdual8.py}, \prog{lc_kasner.py}, \prog{so10_nine.py}, \prog{so10_ten.py} & the tests by T-duality\\
+\prog{check/scalars10.py}, \prog{bound.py} & bounds on additional terms\\
+\prog{check/boundary.py} & the momenta conjugate to the metric at large $r$\\
+\prog{refit.py}, \prog{compare_a2.py} & fits to the simulation data\\\end{longtable}}
+
+\begin{thebibliography}{99}\small\itemsep1pt
+\bibitem[BFSS]{BFSS} T. Banks, W. Fischler, S. H. Shenker, L. Susskind, \emph{M theory as a matrix model: a conjecture}, Phys. Rev. D 55 (1997) 5112--5128, \ax{hep-th/9610043}.
+\bibitem[BSST]{BSST} J. Broedel, O. Schlotterer, S. Stieberger, T. Terasoma, \emph{All order $\alpha'$-expansion of superstring trees from the Drinfeld associator}, Phys. Rev. D 89 (2014) 066014, \ax{1304.7304}.
+\bibitem[GGV]{GGV} M. B. Green, M. Gutperle, P. Vanhove, \emph{One loop in eleven dimensions}, Phys. Lett. B 409 (1997) 177--184, \ax{hep-th/9706175}.
+\bibitem[GKV]{GKV} M. B. Green, H. Kwon, P. Vanhove, \emph{Two loops in eleven dimensions}, Phys. Rev. D 61 (2000) 104010, \ax{hep-th/9910055}.
+\bibitem[GP]{GP} J. P. Gauntlett, S. Pakis, \emph{The geometry of $D=11$ Killing spinors}, J. High Energy Phys. 04 (2003) 039, \ax{hep-th/0212008}.
+\bibitem[GV]{GV} M. B. Green, P. Vanhove, \emph{Duality and higher derivative terms in M theory}, J. High Energy Phys. 01 (2006) 093, \ax{hep-th/0510027}.
+\bibitem[HHNT]{HHNT} M. Hanada, Y. Hyakutake, J. Nishimura, S. Takeuchi, \emph{Higher derivative corrections to black hole thermodynamics from supersymmetric matrix quantum mechanics}, Phys. Rev. Lett. 102 (2009) 191602, \ax{0811.3102}.
+\bibitem[HILW1]{HILW} A. Herderschee, V. Ivo, H. W. Lin, Y. Wang, \emph{Stringy corrections from gravity: predictions for BFSS and ABJM}, \ax{2611.25022}.
+\bibitem[HILW2]{HILW2} A. Herderschee, V. Ivo, H. W. Lin, Y. Wang, \emph{Completing the leading stringy corrections to type II supergravity}, \ax{2612.25096}.
+\bibitem[HO]{HO} Y. Hyakutake, S. Ogushi, \emph{Higher derivative corrections to eleven dimensional supergravity via local supersymmetry}, J. High Energy Phys. 02 (2006) 068, \ax{hep-th/0601092}.
+\bibitem[IMSY]{IMSY} N. Itzhaki, J. M. Maldacena, J. Sonnenschein, S. Yankielowicz, \emph{Supergravity and the large $N$ limit of theories with sixteen supercharges}, Phys. Rev. D 58 (1998) 046004, \ax{hep-th/9802042}.
+\bibitem[Lin]{Lin} H. W. Lin, \emph{TASI lectures on Matrix Theory from a modern viewpoint}, \ax{2508.20970}.
+\bibitem[LM]{LM} J. T. Liu, R. Minasian, \emph{Higher-derivative couplings in string theory: dualities and the $B$-field}, Nucl. Phys. B 874 (2013) 413--470, \ax{1304.3137}.
+\bibitem[MC16]{MC16} E. Berkowitz, E. Rinaldi, M. Hanada, G. Ishiki, S. Shimasaki, P. Vranas, \emph{Precision lattice test of the gauge/gravity duality at large $N$}, Phys. Rev. D 94 (2016) 094501, \ax{1606.04951}.
+\bibitem[MC22]{MC22} S. Pateloudis, G. Bergner, M. Hanada, E. Rinaldi, A. Sch\"afer, P. Vranas, H. Watanabe, N. Bodendorfer, \emph{Precision test of gauge/gravity duality in D0-brane matrix model at low temperature}, J. High Energy Phys. 03 (2023) 071, \ax{2210.04881}.
+\end{thebibliography}
+\end{document}

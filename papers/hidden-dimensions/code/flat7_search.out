@@ -1,0 +1,2 @@
+degree 27 margin 1e-08 LP time 0 s, check 0 s  f<0 beyond t_r proved: True  fhat>0 proved: False   m <= 8.58243592835  centre density 0.0693114431
+degree 27 margin 1e-07 LP time 0 s, check 0 s  f<0 beyond t_r proved: True  fhat>0 proved: True   m <= 8.58245172324  centre density 0.069312336

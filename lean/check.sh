@@ -2,9 +2,10 @@
 # Builds the library geomlib and the Lean projects of the papers, and checks the axioms of every declaration:
 # only propext, Classical.choice and Quot.sound may occur.
 #
-#   lean/check.sh                 all but the two below; about 20 minutes on an Apple M1 Max once Mathlib is there
+#   lean/check.sh                 all but those below; about 20 minutes on an Apple M1 Max once Mathlib is there
 #   lean/check.sh counts-e8       the counts 16 and 139 (LeanCountsE8, with E8Hom): 40 minutes, up to 16 GB of memory
 #   lean/check.sh thimbles        the project of the thimbles paper
+#   lean/check.sh further         geomlib and the projects of hidden-dimensions, proton-decay and d0-black-hole
 #
 # Needs elan (https://github.com/leanprover/elan). Mathlib is fetched compiled, once, and shared by the projects.
 set -u
@@ -15,7 +16,8 @@ case "${1:-main}" in
   main) L="geomlib:Geomlib core:LeanCore bridge:LeanBridge walls:LeanWalls counts:LeanCounts d0d4:LeanD0D4" ;;
   counts-e8) L="counts:LeanCountsE8" ;;
   thimbles) L="thimbles:Thimbles thimbles:ThimblesModel thimbles:ThimblesProj thimbles:ThimblesRot thimbles:ThimblesProd thimbles:ThimblesSerre" ;;
-  *) sed -n '2,10p' "$0"; exit 2 ;;
+  further) L="geomlib:Geomlib hidden-dimensions:LeanHidden proton-decay:LeanProton d0-black-hole:LeanD0Hole" ;;
+  *) sed -n '2,11p' "$0"; exit 2 ;;
 esac
 fail=0
 for x in $L; do

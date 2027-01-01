@@ -1,0 +1,39 @@
+A. constants
+  n=2: j=3.831706 m*=6.7915 disc=7.0898 ratio disc/m*=1.0439 sphere=11.1367
+  n=3: j=4.493409 m*=7.2433 disc=7.5963 ratio disc/m*=1.0487 sphere=10.8103
+  n=5: j=5.763459 m*=8.0342 disc=8.2113 ratio disc/m*=1.0220 sphere=10.5996
+  n=6: j=6.380162 m*=8.3891 disc=8.4152 ratio disc/m*=1.0031 sphere=10.5535
+  n=7: j=6.987932 m*=8.7235 disc=8.5790 ratio disc/m*=0.9834 sphere=10.5222
+  n=8: j=7.588342 m*=9.0406 disc=8.7141 ratio disc/m*=0.9639 sphere=10.4995
+  n=10: j=8.771484 m*=9.6323 disc=8.9245 ratio disc/m*=0.9265 sphere=10.4689
+  dimensions 2..60 where the disc value is below m*: 7..60, count 54 (all from 7 on: True)
+  m*/2pi = 1.3884;  |S^6|/|S^7|^(6/7) = 1.6747
+  Levenshtein density bound n=7: 0.3671;  m = 4 pi (Delta/omega)^(1/7) at Delta = lev: 8.7235
+  density for m = 8.5828: 0.32758;  E7 torus m=8.4565 -> density 0.29529
+  corollary: pi*sqrt(168) = 40.7197;  per quotient sqrt(168) V/(2pi), V = 2pi^2/120: 0.3393
+B. Theorem 1, C-infinity rim, shooting
+  n=3 eps=0.2: Lambda_p V^(2/n) -> sqrt = 7.20824 (m* = 7.24334); V/omega = 0.7882; meridian length 0.9466
+  n=3 eps=0.05: Lambda_p V^(2/n) -> sqrt = 7.24320 (m* = 7.24334); V/omega = 0.9562; meridian length 0.9866
+  n=3 eps=0.01: Lambda_p V^(2/n) -> sqrt = 7.24334 (m* = 7.24334); V/omega = 0.9918; meridian length 0.9973
+  n=3 eps=0.002: Lambda_p V^(2/n) -> sqrt = 7.24334 (m* = 7.24334); V/omega = 0.9984; meridian length 0.9995
+  n=7 eps=0.2: Lambda_p V^(2/n) -> sqrt = 8.53958 (m* = 8.72346); V/omega = 0.4652; meridian length 0.9466
+  n=7 eps=0.05: Lambda_p V^(2/n) -> sqrt = 8.72243 (m* = 8.72346); V/omega = 0.8847; meridian length 0.9866
+  n=7 eps=0.01: Lambda_p V^(2/n) -> sqrt = 8.72346 (m* = 8.72346); V/omega = 0.9802; meridian length 0.9973
+  n=7 eps=0.002: Lambda_p V^(2/n) -> sqrt = 8.72346 (m* = 8.72346); V/omega = 0.9962; meridian length 0.9995
+C. binary icosahedral group: dim of invariants in Sym^k(C^2)
+  k: dim  -> {0: 1, 12: 1, 20: 1, 24: 1, 30: 1}
+  first k>0: 12, lambda_1(S^3/2I) = k(k+2) = 168
+D. Theorem 2 tests: ratio lambda_1 / (4 pi^2 |Sigma|^2 / V^2), must be <= 1
+  RP^2, Sigma = RP^1 (one-sided)                   ratio 0.6079
+  S^2, Sigma = equator                             ratio 0.2026
+  RP^3, Sigma = RP^2 (one-sided)                   ratio 0.5000
+  S^3, Sigma = equator                             ratio 0.1875
+  RP^4, Sigma = RP^3 (one-sided)                   ratio 0.4503
+  S^4, Sigma = equator                             ratio 0.1801
+  RP^7, Sigma = RP^6 (one-sided)                   ratio 0.3906
+  S^7, Sigma = equator                             ratio 0.1709
+  S^2 x S^1(L=1.000), Sigma = S^2 x pt             ratio 0.0507
+  S^2 x S^1(L=4.443), Sigma = S^2 x pt             ratio 1.0000
+  S^2 x S^1(L=6.000), Sigma = S^2 x pt             ratio 1.0000
+  S^2 x S^1(L=20.000), Sigma = S^2 x pt            ratio 1.0000
+  CP^2 (FS), minimal geodesic sphere r=pi/3        ratio 0.1801

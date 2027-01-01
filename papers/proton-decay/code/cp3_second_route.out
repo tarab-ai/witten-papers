@@ -1,0 +1,9 @@
+curvature of the connection equals the form used: max difference 2.8e-13
+sign +1: |d phi| = 1.2e-13, |d * phi| = 3.0e-13, metric positive: True
+sign -1: |d phi| = 5.0e-02, |d * phi| = 4.0e-02, metric positive: False
+metric from phi = (1/4)(1+rho^2)^(-1/2)|Dy|^2 + (1/2)(1+rho^2)^(1/2) h(S^4): max difference 4.4e-16
+v = volume of the zero section = 6.57973626739 (2 pi^2/3 = 6.57973626739)
+p = -finite part of int phi over the fibre = 2.7458122 (result.md: 2.7458)
+== large-field form from the volume: K = -(3/kappa^2) V_reg, V_reg = finite part of the volume of X
+  V_reg/r0^7: numerically -2.58096006, closed form -2.58096006349 ; -v p/7 = -2.58096006349
+  best x = 2.3333333, r0 = 2.5598, bound C >= 0.188138 (result.md: 0.1881 at r0 = 2.56)

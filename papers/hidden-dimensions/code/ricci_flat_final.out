@@ -1,0 +1,6 @@
+H(0) = 0.28205128  H>=H(0) on (0,.799]: True  H decreasing on [.79,1]: True
+proved constant c0/2=3.3272 : d*(.795 sqrt K1) = 2.2019e-7  eta_A = 6.21049e-8  m <= m* - 2.7088e-7 ; d*(infinity) = 2.94878e-7 ; kappa_A = (1-r^7)d* at r=.6: 1.9038e-7
+computed sup c0/2=sqrt(3/2) : d*(.795 sqrt K1) = 1.17144e-6  eta_A = 3.30406e-7  m <= m* - 1.4411e-6 ; d*(infinity) = 2.03206e-6 ; kappa_A = (1-r^7)d* at r=.6: 8.6732e-7
+Case B: Lambda, sqrt2 q, rho_1 = 0.285774 1.24 0.9424466  eta_B >= 8.75052e-8  kappa_B >= 1.34727e-5
+two caps disjoint not needed (one cap used). conj. radius pi/sqrt(Lam) = 5.8768
+eta_R (X0=.01) = 1.4245e-7  m* = 8.72345878052  m* sqrt(1-6e-8) = 8.72345851882

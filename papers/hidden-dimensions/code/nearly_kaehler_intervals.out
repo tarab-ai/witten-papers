@@ -1,0 +1,5 @@
+K >= 10/g0 = [3.00557599533084808972856798198, 3.00557599533084808972856818877]
+d = 1e-07  proved for all K >= 10/g0: True   radii used: ['0.8']
+d = 1.05e-07  proved for all K >= 10/g0: True   radii used: ['0.8']
+d = 1.1e-07  proved for all K >= 10/g0: True   radii used: ['0.8']
+d = 1.15e-07  proved for all K >= 10/g0: False  (fails near K = 3.0056)  radii used: []

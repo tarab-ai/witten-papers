@@ -1,0 +1,21 @@
+1. n = 3: closed form against the series (K = 3200, Fejer)
+   largest relative deviation (rho0 and rho1, 4 x 3 x 48 points, reflected and Euclidean parts): 9.6e-04
+   closed form, 50 x 200 x 200 points of T_d up to the edges: max |rho1/rho0| = 1.000000
+2. n = 7: Euclidean law where s + d > 1 but t < 2 - s - d
+   d=0.5 s=0.7 t=0.3: rel. dev. 3.0e-04
+   d=0.5 s=0.7 t=0.5: rel. dev. 1.4e-05
+   d=0.5 s=0.7 t=0.7: rel. dev. 6.2e-05
+   d=0.9 s=0.5 t=0.5: rel. dev. 8.1e-05
+   d=0.9 s=0.5 t=0.55: rel. dev. 1.5e-04
+   d=0.8 s=0.6 t=0.45: rel. dev. 8.6e-05
+3. n = 7: reflected region t > 2 - s - d, fine scan
+   d=0.1: points 1961, min rho0/max = 3.28e-02, max |rho1/rho0| = 0.9178
+   d=0.3: points 6786, min rho0/max = 1.24e-03, max |rho1/rho0| = 0.9370
+   d=0.6: points 13986, min rho0/max = 4.04e-05, max |rho1/rho0| = 0.8577
+   d=0.9: points 21214, min rho0/max = 2.86e-07, max |rho1/rho0| = 0.5809
+   d=1.0: points 23737, min rho0/max = 8.17e-11, max |rho1/rho0| = 0.9818
+4. 2-D eigenvectors
+   n=7 d=0.1 grid 200: eigenvalues/j^2 = [0.     0.997  1.     2.0929]; discrete Rayleigh quotients of F1(s)+F1(t), F1(s)-F1(t): [1.     0.9971]; overlap of lowest two with span(F1(s),F1(t)): [0. 1.]
+   n=7 d=0.1 grid 300: eigenvalues/j^2 = [-0.      0.9987  1.      1.7238]; discrete Rayleigh quotients of F1(s)+F1(t), F1(s)-F1(t): [1.     0.9988]; overlap of lowest two with span(F1(s),F1(t)): [0. 1.]
+   n=7 d=0.3 grid 200: eigenvalues/j^2 = [-0.      0.9994  1.      1.5527]; discrete Rayleigh quotients of F1(s)+F1(t), F1(s)-F1(t): [1.     0.9994]; overlap of lowest two with span(F1(s),F1(t)): [0. 1.]
+   n=7 d=1.0 grid 200: eigenvalues/j^2 = [-0.      0.9999  0.9999  2.2223]; discrete Rayleigh quotients of F1(s)+F1(t), F1(s)-F1(t): [0.9999 0.9999]; overlap of lowest two with span(F1(s),F1(t)): [0. 1.]

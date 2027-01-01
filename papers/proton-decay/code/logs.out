@@ -1,0 +1,28 @@
+1. two-loop vacuum integrals in D = 7: coefficient of ln(Lambda^2), times (4 pi)^7/pi
+   planar (3,3,1): 0.1 = 1/10;  non-planar (3,2,2): 0.0666666666667 = 1/15
+2. signs and factors, all relative to the tree  A = -4 g^2 K sum Tr(T1T2T3T4)/(st),  Tr T T = 1/2
+   forward limit: -4 g^2 K (-1/2 f23e f41e)/(s t) = 2 g^2 (s/t) Q1 Q2: negative for equal charges = repulsion, as in QED
+   check with SU(2): Tr(1234)+Tr(1432)-Tr(1324)-Tr(1423) = -0.500 (must be -1/2 for Q1 Q2 = 1)
+   two loops:       + 80 g^6 c7 K (cA SA + cB SB) ln(Lambda^2/p^2)          80 g^6 c7 = 16.0 pi^6
+   one graviton:    + kappa^2 K |Gamma| d12 d34 int d^4q/(2 pi)^4 1/(q^2-s) + .. = + kappa^2/(4 pi^2) |Gamma| K SA ln(Lambda^2/p^2)    kappa^2/(4 pi^2) = 32.0 pi^6
+   => graviton = +2.0 |Gamma| SA in units where two loops give cA SA + cB SB, cA = |Gamma|  (the note and eq. 6.8: -1)
+   eq. 6.8 in the same units: coefficient kappa^2/(32 pi^2) against g^6/(2^13 pi^6): 1.0 (size 1), sign opposite
+3. second determination of sign and factor: heterotic tree amplitude with currents of level 1
+   amplitude ~ Tr(1234) * 1.0/(x y) + Tr(12)Tr(34) * -1.0/x
+   => double trace = 1.0 * (g^2 alpha'/4) K d12 d34/(-s);  with g^2 = 4 kappa^2/alpha' (Polchinski II): + kappa^2 K d12 d34/(-s), as used in 2
+4. third determination: M-theory on K3 = heterotic string on T^3.  D^2(Tr F^2)^2 has no corrections beyond two loops (Berkovits-Green-Russo-Vanhove), cut off at l_het ~ l^3 V^(-1/2)
+   cA ln(1/(p l_het)) = cA ln(1/(p l)) + 2 cA ln(V^(1/4)/l);  M-theory: cA ln(1/(p l)) + c_grav ln(V^(1/4)/l)   =>  c_grav = 2 cA = 2 |Gamma|, same sign
+5. matrix element: type IIA disc amplitude, own integration (variable v, x = 1/(1+exp(v)), v = sinh-type map)
+   q = 1.00: constant 0.9999999993, c2 = 2.094375, c3 = 2.61862   c3 pi^2/zeta(3) = 21.50044
+   q = 0.50: constant 0.9999999999, c2 = 1.144158, c3 = 0.975451   c3 pi^2/zeta(3) = 8.009032
+   q = 0.25: constant 1.0, c2 = 0.7340287, c3 = 0.399491   c3 pi^2/zeta(3) = 3.280056
+   conversion: zeta(3) alpha'^3 -> -10 g^4 c7 cB ln(Lambda^2/p^2), e = 2 alpha' mu, ln(Lambda^2/p^2) = 2 ln(1/z): factor 8*10*2*g^4 c7/zeta(3) = 8.2105967, pi^2/zeta(3) = 8.2105967
+6. which colour structure reaches the four-field coupling of the 10: SO(10) double trace and single trace on antisymmetric 5x5 fields
+   double trace = 0.000000 T1 + 1.000000 T2, residual 2e-13
+   single trace = 1.000000 T1 + 0.000000 T2, residual 5e-13
+   so the double-trace terms, and with them the graviton, do not enter c1 of the 10; for one charged field (SU(2)) SB = -SA and they do enter
+7. coefficient b of z^6 ln(1/z)
+   q = 1.00   10: 2 x 2.2 -> 94.602     one field: note 2.4 -> 51.601;   corrected 2.4 + 2 + 2*2 = 8.4 -> 180.6
+   q = 0.50   10: 2 x 2.2 -> 35.24     one field: note 2.4 -> 19.222;   corrected 2.4 + 2 + 2*2 = 8.4 -> 67.276
+   q = 0.25   10: 2 x 2.2 -> 14.432     one field: note 2.4 -> 7.8721;   corrected 2.4 + 2 + 2*2 = 8.4 -> 27.552
+   b/a^2 at q = 1: 10 2.36, one field 5.30 (note 1.52)

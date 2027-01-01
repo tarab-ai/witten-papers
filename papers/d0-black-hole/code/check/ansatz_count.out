@@ -1,0 +1,17 @@
+dimensions at the identity: 84,44,128 -> [np.float64(1.0), np.float64(1.0), np.float64(1.0)] (norms, 1 = irreducible)
+H H                                                                         1.000000
+H (nabla G)                                                                 -0.000000
+nabla^2 H (linear)                                                          0.000000
+nablaG nablaG [and G nabla^2 G, equal up to a total derivative]             1.000000
+H G G                                                                       1.000000
+G G nabla G: all / total derivatives G G G                                  0.000000
+G G G                                                                       0.000000
+G G G G                                                                     3.000000
+psi nabla psi: all                                                          1.000000
+psi psi antisymmetric (total derivative of psi psi)                         0.000000
+G psi psi                                                                   2.000000
+Z: eta H psi                                                                1.000000
+Z: eta (nabla G) psi                                                        1.000000
+Z: eta G G psi [G G symmetric]                                              3.000000
+Z: eta (G.G) psi, eta nabla^2 psi, eta nabla psi G: eta psi                 0.000000
+Z: eta G nabla psi                                                          1.000000

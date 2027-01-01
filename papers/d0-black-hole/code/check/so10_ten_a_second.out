@@ -1,0 +1,13 @@
+A: p_M -0.666667 p_y 0.281023 p_i 0.128548 (x6) u 0.614357 (x1), flat -6e-17 ; sigma -7.0346
+   fields 6 s, first momentum 35 s, 17 momenta, condition 60
+   y=0.7727+0.2071i  |K|^5 f: T-Z (1866.105152+11360.938069j)  T (3501.186567+12692.564949j)  momentum fit 5e-15  18 s
+   y=0.5657+0.5657i  |K|^5 f: T-Z (667599.428828+81432.624468j)  T (652708.172258+35979.084804j)  momentum fit 9e-16  36 s
+   y=0.2071+0.7727i  |K|^5 f: T-Z (-1317652.524633-4581696.929842j)  T (-1260581.745289-4307969.891106j)  momentum fit 5e-16  54 s
+   y=-0.2071+0.7727i  |K|^5 f: T-Z (-11150772.497282+11564101.77308j)  T (-11279331.205183+10804595.332238j)  momentum fit 1e-15  72 s
+   y=-0.5657+0.5657i  |K|^5 f: T-Z (32415743.275658+5330095.195512j)  T (32595590.569132+6645536.717415j)  momentum fit 1e-15  90 s
+   y=-0.7727+0.2071i  |K|^5 f: T-Z (-20608291.544785-40840886.083942j)  T (-20700529.566301-42495002.929439j)  momentum fit 8e-16  107 s
+fields 6 s, insertion 362 s
+B: p_M -0.469987 p_y 0.617497 rest [-0.       -0.       -0.       -0.       -0.       -0.        0.29502
+  0.557471]  light-cone value rho^-12 Mellin = 15133.255039 (residual 2e-14)
+A, SO(10) gauge, T-Z(v) : rho^-12 Mellin = 15133.2721117   ratio to B = 1.0000011282   (fit residual 1e-12, largest term 2.4e+07)
+A, SO(10) gauge, T alone: rho^-12 Mellin = -36664255.5329   ratio to B = -2422.7606974374   (fit residual 1e-12, largest term 4.1e+07)

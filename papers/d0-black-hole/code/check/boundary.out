@@ -1,0 +1,7 @@
+det G + f = 0
+conserved matrix: [[7*m/2, 7*c], [7*m**2/(4*c), 7*m/2]]  trace 7*m  det 0
+Gamma_0/beta (boundary terms of Gibbons-Hawking type and -8/radius) = m  ; thermodynamics E-TS-mu N with TS=7m, E=9m/2, mu N=-7m/2: m
+p^tautau  at large r: c*(8*m*s**7 + 7)/2
+p^tauy  at large r: m*(4*m*s**7 + 9)/4
+p^yy  at large r: m**2*(m*s**7 + 7/8)/c
+p^sphere (trace part, per direction, times radius^2)  at large r: 7*m**2*s**7/8

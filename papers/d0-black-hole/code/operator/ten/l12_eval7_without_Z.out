@@ -1,0 +1,30 @@
+x=0.0022 K=(1.0, 1.0)  L8 1.3641975 (light-cone -0.0067843287)  L12 285474.39 (light-cone -7891.5807)
+x=0.0022 K=(0.9, 1.0)  L8 0.2031537 (light-cone 0.00010344694)  L12 6357.3342 (light-cone 10.353087)
+x=0.0022 K=(0.7, 1.0)  L8 0.042471652 (light-cone 2.4548494e-05)  L12 886.33345 (light-cone 0.96450437)
+x=0.0022 K=(0.4, 1.0)  L8 0.0067766981 (light-cone 1.1729965e-05)  L12 249.29837 (light-cone 0.28320745)
+x=0.0022 K=(0.0, 1.0)  L8 9.0529159e-06 (light-cone 9.0529157e-06)  L12 152.32558 (light-cone 0.18414802)
+x=0.0533 K=(1.0, 1.0)  L8 283.6692 (light-cone -19.544704)  L12 5909822.5 (light-cone -852141.53)
+x=0.0533 K=(0.9, 1.0)  L8 89.367763 (light-cone 10.577303)  L12 1619817.1 (light-cone -84052.387)
+x=0.0533 K=(0.7, 1.0)  L8 16.335266 (light-cone 6.3355873)  L12 240624.87 (light-cone 148654.54)
+x=0.0533 K=(0.4, 1.0)  L8 3.6761264 (light-cone 3.7994996)  L12 72154.791 (light-cone 74809.668)
+x=0.0533 K=(0.0, 1.0)  L8 3.1047313 (light-cone 3.1047313)  L12 57830.471 (light-cone 55257.468)
+x=0.2500 K=(1.0, 1.0)  L8 1487.9545 (light-cone -933.31055)  L12 -989661.54 (light-cone -5423419.6)
+x=0.2500 K=(0.9, 1.0)  L8 476.48387 (light-cone -268.53468)  L12 556036.18 (light-cone -13095518)
+x=0.2500 K=(0.7, 1.0)  L8 116.13202 (light-cone 1088.4176)  L12 999827.75 (light-cone -2530337.5)
+x=0.2500 K=(0.4, 1.0)  L8 931.39646 (light-cone 1485.6713)  L12 4603369.7 (light-cone 11645906)
+x=0.2500 K=(0.0, 1.0)  L8 1508.0625 (light-cone 1508.0625)  L12 6924091.8 (light-cone 14466998)
+x=0.5917 K=(1.0, 1.0)  L8 -6117.9177 (light-cone -8043.9685)  L12 -7968668.5 (light-cone -1681961.1)
+x=0.5917 K=(0.9, 1.0)  L8 -6027.6645 (light-cone -7816.9339)  L12 -13433515 (light-cone 8891424.6)
+x=0.5917 K=(0.7, 1.0)  L8 2296.8447 (light-cone 5108.6248)  L12 -16593115 (light-cone 5236502.9)
+x=0.5917 K=(0.4, 1.0)  L8 28029.148 (light-cone 32323.121)  L12 185823.96 (light-cone 20652259)
+x=0.5917 K=(0.0, 1.0)  L8 47329.295 (light-cone 47329.295)  L12 20704598 (light-cone 64921627)
+x=0.9084 K=(1.0, 1.0)  L8 -41944.915 (light-cone -23487.973)  L12 -64143148 (light-cone 23359000)
+x=0.9084 K=(0.9, 1.0)  L8 -35426.781 (light-cone -26868.857)  L12 -83512252 (light-cone 11848089)
+x=0.9084 K=(0.7, 1.0)  L8 7121.2991 (light-cone -4299.7996)  L12 -87535936 (light-cone 23175740)
+x=0.9084 K=(0.4, 1.0)  L8 142246.93 (light-cone 128964.03)  L12 -30588688 (light-cone 1.086498e+08)
+x=0.9084 K=(0.0, 1.0)  L8 262863.53 (light-cone 262863.53)  L12 32941622 (light-cone 1.5357825e+08)
+m=7 (9 curved directions), 5 points, K=(1.0,1.0): without T -1990.90948, light-cone -1991.0625, ratio 0.99992315 ; with T -2856319.39, light-cone 334859.56, ratio -8.52990249 ; quadrature in p 1e-05
+m=7 (9 curved directions), 5 points, K=(0.9,1.0): without T -1971.44352, light-cone -1971.11347, ratio 1.00016744 ; with T -4106007.42, light-cone 120699.766, ratio -34.01835449 ; quadrature in p 2e-14
+m=7 (9 curved directions), 5 points, K=(0.7,1.0): without T 560.937961, light-cone 560.216215, ratio 1.00128833 ; with T -4527473.4, light-cone 1100217.64, ratio -4.11507071 ; quadrature in p 3e-14
+m=7 (9 curved directions), 5 points, K=(0.4,1.0): without T 8978.06951, light-cone 8978.18008, ratio 0.99998768 ; with T -825149.099, light-cone 6611752.24, ratio -0.12480037 ; quadrature in p 1e-12
+m=7 (9 curved directions), 5 points, K=(0.0,1.0): without T 16086, light-cone 16086, ratio 1.00000000 ; with T 3317358.11, light-cone 11804751.2, ratio 0.28101889 ; quadrature in p 1e-14

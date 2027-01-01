@@ -1,0 +1,15 @@
+Route A: resistance of Q for the unbroken gauge field, x in units of L0 = 4 pi z^2/M11.  Inside: M2 mass pi r^2 T = mu mb x, r = sqrt(mb x), R = 2/r; outside sigma = 1 + 2 c1/x (eft.out)
+   sharp: sigma = max(1, sqrt(mb/x))                              kappa = 0.0605
+   sigma^4 = 1 + 8 c1/x + (mb/x)^2   (both ends)                  kappa = 0.1077
+   sigma^8 = 1 + 16 c1/x + (mb/x)^4  (both ends)                  kappa = 0.0729
+   sigma^2 = 1 + mb/x                (inner end, outer 1.5 c1)    kappa = 0.1210
+Route B: P(M) = d ln|Phi|^2/dM, M = moment map = tension/2 pi of the wrapped M5-brane (units M11 = 1).  A change of the long-distance exchange by dC adds 16 pi^3 dC to P
+   small M (cone, Bryant-Salamon): P = 99.210 M^(-1/4) - 16 pi^3 kappa z^-2;   large M (7d Yang-Mills, harmonic map): P = 93.205 z^(2/3) M^(-1/3)
+   check of the first coefficient: bound C >= 0.1881 at r0 = 2.56 (constant-c: 0.1881 at 2.56)
+   check of the second: phi/(1.44225 m^(1/3)) at m = 26.0 in unequal_angles_1.0_0.2.out: 0.9948
+   the two end formulas are equal at M = 0.473 z^8, r0 = 8.15 z^2 (L0 = 12.57 z^2); for larger M the cone formula is the larger one: P - P_cone < 0 there, the sign of -kappa
+   -P' = smaller of the two end formulas: kappa = 0.0254
+   P = cone x (1 + 1 u + u^2)^(-1/6), u = (M/0.473)^(1/4): kappa = 0.0402
+   P = cone x (1 + 2 u + u^2)^(-1/6), u = (M/0.473)^(1/4): kappa = 0.0804   [= (1+u)^(-1/3)]
+   P = cone x (1 + 4 u + u^2)^(-1/6), u = (M/0.473)^(1/4): kappa = 0.1608
+all: smallest 0.025, median 0.077, largest 0.161;  the note: 0.061, allowed 0.030-0.121

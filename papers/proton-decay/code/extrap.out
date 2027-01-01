@@ -1,0 +1,49 @@
+1. the 22 functions of wider_tests.py: p, r, and what they share with C (p = 3, r = 2, kappa > 0)
+   F1 0.794 ... 2.280 median 1.190;  F3 0.890 ... 1.241 median 1.000   (note: 0.79-2.28, 1.19; 0.89-1.24, 1.00)
+   with p = 3 and r = 2: ['level 0, x^4', 'level 2, x^4', 'level 8, x^4']  -> 3 levels of one oscillator, ratios F3 ['0.901', '0.896', '0.893']
+   kappa = 0 (no power at the far end): ['1-exp(-x)', 'tanh', 'erf', 'gd']
+2. new test functions with p = 3, r = 2, kappa > 0; h = kappa A^2/F1^3 (C: 1.3 for the 10 with kappa = 0.061)
+   gap equation M^3 = M/z^2 + 1, f = 1/M                      F1 1.145   F3 0.886   h = 0.50
+   <r^2> in p^2 + r^2/z^2 + r^4, N = 1                        F1 1.195   F3 0.894   h = 0.62
+   <r^2> in p^2 + r^2/z^2 + r^4, N = 3                        F1 1.176   F3 0.891   h = 0.57
+   <r^2> in p^2 + r^2/z^2 + r^4, N = 10                       F1 1.158   F3 0.888   h = 0.53
+   <r^4>^(1/2), N = 1                                         F1 1.193   F3 0.893   h = 0.62
+   <r^4>^(1/2), N = 3                                         F1 1.174   F3 0.890   h = 0.57
+   exchange model of C: density exp(-2 int m dr) r^2 dr of an M2-brane of mass m = mb x z^2 outside, r^2/4 pi inside; C = <R(max)>, R = resistance of route A
+      sigma^2: C/z at small z 0.9152; (C/(Az)-1)/z^3 at z = 0.05: +7.23 (one loop: -5.84); C at z = 0.25, 1, 4: 0.234 0.645 0.746, limit 0.753; kappa from z = 8: 0.116
+      sigma^4: C/z at small z 0.9152; (C/(Az)-1)/z^3 at z = 0.05: +8.59 (one loop: -5.84); C at z = 0.25, 1, 4: 0.238 0.655 0.747, limit 0.753; kappa from z = 8: 0.103
+      sigma^8: C/z at small z 0.9152; (C/(Az)-1)/z^3 at z = 0.05: +8.60 (one loop: -5.84); C at z = 0.25, 1, 4: 0.241 0.683 0.749, limit 0.753; kappa from z = 8: 0.068
+      the classical exchange alone has the wrong sign at order z^3: the loops dominate there, so the model is no test function for the step; its limit has no loop correction
+   this set: F1 1.145 ... 1.195;  F3 0.886 ... 0.894
+   one-parameter gap families M^2 = 1/z^2 + 1/M + c M^(-k), f = 1/M: p = 3, r = 2, a = 1/2, kappa > 0, every h
+      k = 4: h = 0.2: F1 0.950, F3 0.826;  h = 0.5: F1 1.145, F3 0.886;  h = 0.8: F1 1.227, F3 0.879;  h = 1.3: F1 1.294, F3 0.848;  h = 1.7: F1 1.324, F3 0.821;  h = 2.6: F1 1.361, F3 0.773;  h = 3.3: F1 1.376, F3 0.743
+      k = 7: h = 0.2: F1 1.001, F3 0.870;  h = 0.5: F1 1.145, F3 0.886;  h = 0.8: F1 1.197, F3 0.857;  h = 1.3: F1 1.236, F3 0.809;  h = 1.7: F1 1.252, F3 0.777;  h = 2.7: F1 1.272, F3 0.720;  h = 3.3: F1 1.279, F3 0.691
+      k = 10: h = 0.2: F1 1.028, F3 0.895;  h = 0.5: F1 1.145, F3 0.886;  h = 0.8: F1 1.183, F3 0.848;  h = 1.3: F1 1.210, F3 0.793;  h = 1.7: F1 1.221, F3 0.760;  h = 2.6: F1 1.234, F3 0.702;  h = 3.3: F1 1.239, F3 0.671
+3. application, q = 1
+   10        F1 = 0.332;  F3 at kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.434 0.507 0.535 0.584 0.620
+             crossover t times 1/3, 1, 3 at kappa = 0.08: 0.626 0.535 0.466;  z^6 coefficient of F3 / a^2 at kappa = 0.0605, 0.08: 3.44, 3.52 = (b/a^2) ln(z0/z), ln = 1.46, 1.50
+   one field F1 = 0.341;  F3 at kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.440 0.513 0.541 0.589 0.626
+             crossover t times 1/3, 1, 3 at kappa = 0.08: 0.631 0.541 0.472;  z^6 coefficient of F3 / a^2 at kappa = 0.0605, 0.08: 3.41, 3.50 = (b/a^2) ln(z0/z), ln = 0.64, 0.66
+   10, q = 1/2 and 1/4 with the kappa of the note (0.0810, 0.0979): F3 = 0.498, 0.475
+   F5: the gap family with a and kappa of C put in, k = 4, 7, 10:
+      10        k = 4  kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.385 0.430 0.440 0.452 0.457
+      10        k = 7  kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.383 0.410 0.416 0.422 0.425
+      10        k = 10 kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.382 0.402 0.406 0.410 0.411
+      one field k = 4  kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.390 0.438 0.449 0.462 0.468
+      one field k = 7  kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.390 0.420 0.426 0.433 0.436
+      one field k = 10 kappa = 0.025, 0.061, 0.08, 0.121, 0.16: 0.390 0.412 0.416 0.420 0.423
+   F4 for one field with b corrected from 51.6 to 180.6, zb = 1.122 z, kappa = 0.0605:
+      z0 = 0.50: D/a^2 = 0.22 -> 0.77, F4 = nan -> nan
+      z0 = 0.75: D/a^2 = 0.83 -> 2.92, F4 = nan -> 0.490
+      z0 = 1.00: D/a^2 = 1.27 -> 4.45, F4 = nan -> 0.546
+      z0 = 1.50: D/a^2 = 1.89 -> 6.60, F4 = nan -> 0.590
+      z0 = 2.00: D/a^2 = 2.32 -> 8.13, F4 = 0.445 -> 0.613
+   F4 for the 10, b = 94.6, z0 = 1, 1.5, 2: 0.382 0.487 0.515 (note: 0.38, 0.49, 0.52);  smallest z0 with D > 2 a^2: 10 0.98, one field 1.62 -> 0.63
+   SU(5) -> SU(4): b/a^2 = 1.08 (note 1.07) -> 4.66 with c_A + 2 |Gamma| = 15 added
+   direct estimate on the cone, C = 2 <1/max(r,r')>, density r^(k+2) exp(-r^3/6 pi), k = 0, 1, 2: 0.753 0.668 0.613 (note: 0.753, 0.668, 0.613)
+   range for the 10 from the two-ended forms: lowest F3(0.025) x 0.76 = 0.33, F5 = 0.38;  highest F3(0.16) x 1.24 = 0.77;  centre F3(0.08) = 0.54, F5 at 0.08 = 0.41-0.44
+4. section E: F1 and F3 along the type IIA family, a = 6.336 (e/2)^1.5, kappa' = 2 kappa/e
+   e = 0.020: F1 0.332, F3 0.506;  L0/(2 pi R11) = e = 0.020 (the eleventh circle is large only for e << 1)
+   e = 0.100: F1 0.326, F3 0.499;  L0/(2 pi R11) = e = 0.100 (the eleventh circle is large only for e << 1)
+   e = 0.200: F1 0.308, F3 0.477;  L0/(2 pi R11) = e = 0.200 (the eleventh circle is large only for e << 1)
+   e = 0.333: F1 0.268, F3 0.426;  L0/(2 pi R11) = e = 0.333 (the eleventh circle is large only for e << 1)

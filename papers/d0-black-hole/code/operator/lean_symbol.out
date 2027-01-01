@@ -1,0 +1,14 @@
+d=4 HH       difference from fast.py: {0: '0.0e+00 (7.4e-01)', 2: '0.0e+00 (3.3e-01)', 4: '6.1e-16 (8.6e-01)', 6: '9.4e-16 (4.0e-01)', 8: '8.5e-15 (3.1e+00)'}
+d=4 dGdG     difference from fast.py: {4: '0.0e+00 (1.4e-01)', 6: '5.6e-16 (7.6e-01)', 8: '1.4e-14 (1.3e+01)'}
+d=4 psidpsi  difference from fast.py: {2: '0.0e+00 (1.2e-01)', 4: '1.1e-16 (2.2e-01)', 6: '3.3e-16 (6.8e-01)', 8: '7.8e-16 (8.9e-01)'}
+d=4 HGG      difference from fast.py: {4: '0.0e+00 (2.4e-01)', 6: '0.0e+00 (2.3e-01)', 8: '8.7e-15 (4.9e+00)'}
+d=4 GGGG     difference from fast.py: {8: '6.0e-13 (1.3e+01)'}
+d=4 psiGpsi  difference from fast.py: {4: '0.0e+00 (3.6e-01)', 6: '2.2e-16 (1.5e-01)', 8: '8.9e-16 (1.1e+00)'}
+  time 2.1 s
+d=5 HH       difference from fast.py: {0: '0.0e+00 (3.0e+00)', 2: '0.0e+00 (9.0e-01)', 4: '2.0e-15 (2.4e+00)', 6: '1.6e-15 (1.4e+00)', 8: '7.1e-15 (2.1e+01)'}
+d=5 dGdG     difference from fast.py: {4: '0.0e+00 (8.7e-01)', 6: '1.3e-15 (2.8e+00)', 8: '8.9e-15 (5.6e+01)'}
+d=5 psidpsi  difference from fast.py: {2: '0.0e+00 (4.9e-01)', 4: '8.9e-16 (4.7e+00)', 6: '2.0e-15 (4.5e+00)', 8: '4.4e-15 (6.2e+00)'}
+d=5 HGG      difference from fast.py: {4: '0.0e+00 (8.6e-01)', 6: '0.0e+00 (1.4e+00)', 8: '9.8e-15 (1.2e+01)'}
+d=5 GGGG     difference from fast.py: {8: '2.5e-12 (5.3e+01)'}
+d=5 psiGpsi  difference from fast.py: {4: '0.0e+00 (1.6e+00)', 6: '2.2e-15 (3.3e+00)', 8: '6.2e-15 (6.6e+00)'}
+  time 2.3 s

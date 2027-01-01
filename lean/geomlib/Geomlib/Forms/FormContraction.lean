@@ -212,7 +212,8 @@ theorem coneForm_add [IsFiniteMeasure ρ] (hc : Convex ℝ O) (hBc : IsCompact B
   refine Eq.trans ?_ (integral_add (integrable_coneIntegrand hc hBc hBO hB hf hx)
     (integrable_coneIntegrand hc hBc hBO hB hg hx))
   refine integral_congr_ae (Eventually.of_forall fun p => ?_)
-  change p.2 ^ q • (f _ + g _).curryLeft _ = p.2 ^ q • (f _).curryLeft _ + p.2 ^ q • (g _).curryLeft _
+  change p.2 ^ q • (f _ + g _).curryLeft _ =
+    p.2 ^ q • (f _).curryLeft _ + p.2 ^ q • (g _).curryLeft _
   rw [← smul_add]
   rfl
 

@@ -1,0 +1,64 @@
+== 1. two-loop coefficients from the field content: max deviation from the known matrices
+   SM 4e-15, MSSM 7e-15 ; b_SM = [ 4.1    -3.1667 -7.    ], b_MSSM = [ 6.6  1.  -3. ]
+   at m_t: 1/alpha =  [58.672 29.96   9.284]  y_t = 0.9319
+== 2. one triplet as the only threshold (FW eq. realfinalform). 'notes' = lifetime.md; M_GUT in GeV, tau in years for C = 1, L = 8
+superpartners                                   | M_GUT notes   here    | 1/alpha  m_T      A_S  | tau notes  here    | C below (2.4e34): notes here  | C below at 7.8e34, 1e35 | L=48: C below
+all 200 GeV                                     | 2.17e+16  2.18e+16  | 23.90  1.4e+15  2.38 | 1.3e+35  1.4e+35 | 2.31  2.45 | 1.36  1.20 | 0.74
+all 1 TeV                                       | 1.45e+16  1.46e+16  | 25.13  5.3e+15  2.31 | 2.8e+34  3.3e+34 | 1.08  1.17 | 0.65  0.57 | 0.35
+all 3 TeV                                       | 1.11e+16  1.12e+16  | 25.96  1.3e+16  2.28 | 9.9e+33  1.2e+34 | 0.64  0.71 | 0.39  0.35 | 0.21
+all 10 TeV                                      | 8.29e+15  8.34e+15  | 26.86  3.7e+16  2.25 | 3.2e+33  4.0e+33 | 0.37  0.41 | 0.23  0.20 | 0.12
+wino .6, gluino 2.5, higgsino, scalars 30 TeV   | 1.30e+16  1.39e+16  | 26.63  9.9e+15  2.32 | 2.0e+34  2.9e+34 | 0.90  1.10 | 0.61  0.54 | 0.33
+wino .67, gluino 2.5, higgsino, scalars 30 TeV  | nan  1.37e+16  | 26.66  1.2e+16  2.31 | nan  2.8e+34 | nan  1.07 | 0.60  0.53 | 0.33
+same, higgsino 1 TeV                            | 1.31e+16  1.40e+16  | 26.26  9.2e+14  2.32 | 1.9e+34  2.9e+34 | 0.90  1.10 | 0.61  0.54 | 0.33
+split: 1, 3, 1 TeV, scalars 1000 TeV            | 1.15e+16  1.31e+16  | 27.63  3.6e+15  2.35 | 1.2e+34  2.3e+34 | 0.72  0.98 | 0.54  0.48 | 0.30
+== 3. one loop: 5/alpha_1 - 3/alpha_2 - 2/alpha_3 depends on the gaugino masses only, M_GUT ~ (M_2 M_3)^(-1/9), tau ~ (M_2 M_3)^(-4/9)
+   c.b: MSSM 36.000, SM 44.000 ; wino -4.000 gluino -4.000 higgsino -0.000 sfermions+H2 -0.000  ; colour triplets 0.000
+   d ln M_GUT / d ln m at 3 TeV, one loop: wino -0.1111 gluino -0.1111 higgsino 0.0000 scalars 0.0000 ; two loops: -0.1051 -0.1174 0.0103 -0.0076
+   all at 3 TeV, one loop only: M_GUT = 9.49e+15, 1/alpha = 26.82
+== 4. uncertainties, all at 3 TeV
+   alpha_3 = .1171  M_GUT 1.092e+16 (x 0.978)  m_T 9.6e+15
+   alpha_3 = .1189  M_GUT 1.142e+16 (x 1.023)  m_T 1.8e+16
+   tan beta = 2     M_GUT 1.117e+16 (x 1.000)  m_T 1.5e+16
+   tan beta = 50    M_GUT 1.117e+16 (x 1.000)  m_T 1.3e+16
+   no Yukawa        M_GUT 1.117e+16 (x 1.000)  m_T 1.1e+16
+   start of 1307.3536 M_GUT 1.224e+16 (x 1.096)  m_T 1.1e+16
+   start of scale.py  M_GUT 1.110e+16 (x 0.994)  m_T 1.4e+16
+   DR-bar -> MS-bar at M_GUT (1/a_i + C_i/12pi): M_GUT x 0.946, tau x 0.80
+== 5. mismatch not attributed to one triplet: M_GUT and tau(C=1, L=8) for other definitions
+   all 200 GeV                                    triplet 2.18e+16 (1.4e+35) | a1=a2 2.66e+16 (3.2e+35) | a1=a3 1.83e+16 (7.4e+34) | a2=a3 1.11e+16 (9.9e+33) | least sq. 1.87e+16 (8.0e+34)
+   all 1 TeV                                      triplet 1.46e+16 (3.3e+34) | a1=a2 1.57e+16 (4.4e+34) | a1=a3 1.37e+16 (2.6e+34) | a2=a3 1.14e+16 (1.2e+34) | least sq. 1.38e+16 (2.6e+34)
+   all 3 TeV                                      triplet 1.12e+16 (1.2e+34) | a1=a2 1.10e+16 (1.1e+34) | a1=a3 1.13e+16 (1.3e+34) | a2=a3 1.17e+16 (1.4e+34) | least sq. 1.13e+16 (1.2e+34)
+   all 10 TeV                                     triplet 8.34e+15 (4.0e+33) | a1=a2 7.49e+15 (2.6e+33) | a1=a3 9.15e+15 (5.7e+33) | a2=a3 1.20e+16 (1.7e+34) | least sq. 9.04e+15 (5.5e+33)
+   wino .6, gluino 2.5, higgsino, scalars 30 TeV  triplet 1.39e+16 (2.9e+34) | a1=a2 1.43e+16 (3.2e+34) | a1=a3 1.36e+16 (2.7e+34) | a2=a3 1.28e+16 (2.1e+34) | least sq. 1.36e+16 (2.7e+34)
+   wino .67, gluino 2.5, higgsino, scalars 30 TeV triplet 1.37e+16 (2.8e+34) | a1=a2 1.39e+16 (2.9e+34) | a1=a3 1.36e+16 (2.7e+34) | a2=a3 1.33e+16 (2.4e+34) | least sq. 1.36e+16 (2.7e+34)
+   same, higgsino 1 TeV                           triplet 1.40e+16 (2.9e+34) | a1=a2 1.70e+16 (6.3e+34) | a1=a3 1.18e+16 (1.5e+34) | a2=a3 7.17e+15 (2.1e+33) | least sq. 1.21e+16 (1.6e+34)
+   split: 1, 3, 1 TeV, scalars 1000 TeV           triplet 1.31e+16 (2.3e+34) | a1=a2 1.44e+16 (3.3e+34) | a1=a3 1.21e+16 (1.7e+34) | a2=a3 9.54e+15 (6.6e+33) | least sq. 1.22e+16 (1.8e+34)
+== 6. extra complete SU(5) multiplets (messengers, needed in the models of 244 by anomalies), all superpartners at 3 TeV, one triplet threshold
+   none                           M_GUT 1.12e+16 1/alpha 26.0 m_T 1.3e+16 A_S 2.28 tau 1.2e+34, C below 0.71
+   5+5bar at 10 TeV               M_GUT 1.22e+16 1/alpha 21.3 m_T 1.9e+16 A_S 2.44 tau 1.1e+34, C below 0.69
+   2 x (5+5bar) at 10 TeV         M_GUT 1.36e+16 1/alpha 16.6 m_T 2.9e+16 A_S 2.69 tau 1.1e+34, C below 0.67
+   5+5bar at 1e10 GeV             M_GUT 1.16e+16 1/alpha 23.7 m_T 1.5e+16 A_S 2.31 tau 1.2e+34, C below 0.70
+   10+10bar at 10 TeV             M_GUT 2.05e+16 1/alpha 11.0 m_T 3.1e+15 A_S 3.17 tau 2.3e+34, C below 0.97
+   5+5bar+10+10bar at 10 TeV      M_GUT 3.04e+16 1/alpha 5.3 m_T 3.0e+15 A_S 4.40 tau 2.1e+34, C below 0.94
+   5+5bar+10+10bar at 100 TeV     M_GUT 2.42e+16 1/alpha 7.5 m_T 4.5e+15 A_S 3.59 tau 2.0e+34, C below 0.92
+   5+5bar+10+10bar at 1e8 GeV     M_GUT 1.66e+16 1/alpha 13.0 m_T 7.8e+15 A_S 2.70 tau 1.7e+34, C below 0.84
+== 7. superpartners far above the LHC range
+   all 100 TeV      M_GUT 4.80e+15 1/alpha 28.6 m_T 2.5e+17 tau 5.0e+32, C below 0.1437 | a2=a3 at 1.3e+16: tau 2.3e+34
+   all 1e6          M_GUT 2.77e+15 1/alpha 30.2 m_T 1.8e+18 tau 6.1e+31, C below 0.0506 | a2=a3 at 1.4e+16: tau 3.3e+34
+   all 1e8          M_GUT 9.41e+14 1/alpha 33.6 m_T 8.3e+19 tau 9.5e+29, C below 0.0063 | a2=a3 at 1.6e+16: tau 6.4e+34
+   all 1e10         M_GUT 3.23e+14 1/alpha 36.9 m_T 3.9e+21 tau 1.5e+28, C below 0.0008 | a2=a3 at 1.8e+16: tau 1.2e+35
+   none below 1e13  M_GUT 6.58e+13 1/alpha 41.8 m_T 1.2e+24 tau 2.9e+25, C below 0.0000 | a2=a3 at 2.3e+16: tau 3.4e+35
+== 8. largest M_GUT and tau(C=1, L=8) for gluino and wino at the LHC limits, higgsino 0.2 TeV - 1e6 GeV, scalars 2 TeV - 1e7 GeV
+   gluino 2.2, wino 0.67 TeV                        min tau 2.73e+34 (M_GUT 1.39e+16, higgsino 2e+02, scalars 2e+03, m_T 2.3e+14) max tau 4.03e+34 (M_GUT 1.58e+16, higgsino 1e+06, scalars 2e+03, m_T 1.3e+17)
+   gluino 3.2, wino 0.67 TeV (HL-LHC gluino reach)  min tau 2.32e+34 (M_GUT 1.34e+16, higgsino 2e+02, scalars 2e+03, m_T 1.2e+14) max tau 3.34e+34 (M_GUT 1.51e+16, higgsino 1e+06, scalars 2e+03, m_T 6.2e+16)
+== 9. the same spectra with the approximation of scale.py (SM two-loop matrix below the last threshold)
+   wino .6, gluino 2.5, higgsino, scalars 30 TeV  M_GUT 1.312e+16 (lifetime.md 1.30e+16)
+   wino .67, gluino 2.5, higgsino, scalars 30 TeV M_GUT 1.296e+16 (lifetime.md nan)
+   same, higgsino 1 TeV                           M_GUT 1.314e+16 (lifetime.md 1.31e+16)
+   split: 1, 3, 1 TeV, scalars 1000 TeV           M_GUT 1.154e+16 (lifetime.md 1.15e+16)
+== 10. c.b for heavy pairs: split 5+5bar and split 10+10bar; 36 ln M_GUT = const - sum (c.db) ln(M_GUT/m)
+   triplet of 5+5bar  -0.0
+   doublet of 5+5bar  0.0
+   u^c of 10+10bar    6.0
+   Q of 10+10bar      -12.0
+   e^c of 10+10bar    6.0

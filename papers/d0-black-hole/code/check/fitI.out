@@ -1,0 +1,10 @@
+alpha<=0.50: 15 values, rank 7: I(1) = 2712461.7 +- 2634.1  chi2/dof 9.83  I(0)=5.495784e+07  sv ratio 1.1e-03
+alpha<=0.50: 15 values, rank 8: I(1) = 2713952.0 +- 2649.8  chi2/dof 11.35  I(0)=5.495784e+07  sv ratio 7.1e-17
+alpha<=0.73: 18 values, rank 7: I(1) = 2722037.0 +- 63.8  chi2/dof 8.84  I(0)=5.495784e+07  sv ratio 2.3e-04
+alpha<=0.73: 18 values, rank 8: I(1) = 2722066.1 +- 64.0  chi2/dof 14.72  I(0)=5.495784e+07  sv ratio 6.0e-17
+alpha<=0.82: 19 values, rank 7: I(1) = 2722151.9 +- 16.8  chi2/dof 8.40  I(0)=5.495784e+07  sv ratio 3.9e-04
+alpha<=0.82: 19 values, rank 8: I(1) = 2722145.7 +- 16.8  chi2/dof 13.98  I(0)=5.495784e+07  sv ratio 1.1e-16
+alpha<=0.90: 20 values, rank 7: I(1) = 2722172.6 +- 14.3  chi2/dof 8.18  I(0)=5.495784e+07  sv ratio 4.1e-04
+alpha<=0.90: 20 values, rank 8: I(1) = 2722170.4 +- 14.4  chi2/dof 40.99  I(0)=5.495784e+07  sv ratio 5.2e-17
+alpha<=0.97: 22 values, rank 7: I(1) = 2722170.1 +- 14.2  chi2/dof 7.25  I(0)=5.495784e+07  sv ratio 4.1e-04
+alpha<=0.97: 22 values, rank 8: I(1) = 2722161.5 +- 14.3  chi2/dof 8.43  I(0)=5.495784e+07  sv ratio 7.4e-17

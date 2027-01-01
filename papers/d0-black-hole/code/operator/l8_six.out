@@ -1,0 +1,5 @@
+N=4 D=5 seed 1: L8/zeta3-term x (-4^3) = (1-0j)   without sqrt(g) (1-0j)   Ricci 5e-16  |a| 3.3e+01 1.3e+01  (1 s)
+N=5 D=5 seed 4: L8/zeta3-term x (-4^4) = (1+0j)   without sqrt(g) (1+0j)   Ricci 3e-14  |a| 2.1e+04 7.7e+05  (0 s)
+N=6 D=5 seed 6: L8/zeta3-term x (-4^5) = (-1-0j)   without sqrt(g) (1.862908-0.656624j)   Ricci 1e-14  |a| 3.3e+02 2.4e+03  (2 s)
+N=6 D=5 seed 16: L8/zeta3-term x (-4^5) = (-1-0j)   without sqrt(g) (-1.423982+0.315391j)   Ricci 4e-14  |a| 4.4e+02 2.1e+03  (1 s)
+N=6 D=6 seed 7: L8/zeta3-term x (-4^5) = (-1-0j)   without sqrt(g) (-1.222461+0.104844j)   Ricci 4e-13  |a| 5.5e+04 9.7e+05  (2 s)

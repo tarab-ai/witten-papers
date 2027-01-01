@@ -1,0 +1,47 @@
+== 1. one resonance of mass m, width G, elastic width G_el (int over the Breit-Wigner form, narrow width)
+  spin 1 in the 75: change of C = -0.1013 (G_el/m)(M11/m)^2 = -(1/pi^2)(...) ; spin 0 in the 50: -0.0338 (...) = -(1/3 pi^2)(...)
+   m = 0.5 M11:  G/m = 0.1: -0.0392 (narrow-width -0.0405), G/m = 0.5: -0.1727 (narrow-width -0.2026), G/m = 1.0: -0.3040 (narrow-width -0.4053)
+   m = 1.0 M11:  G/m = 0.1: -0.0098 (narrow-width -0.0101), G/m = 0.5: -0.0432 (narrow-width -0.0507), G/m = 1.0: -0.0760 (narrow-width -0.1013)
+   m = 2.0 M11:  G/m = 0.1: -0.0025 (narrow-width -0.0025), G/m = 0.5: -0.0108 (narrow-width -0.0127), G/m = 1.0: -0.0190 (narrow-width -0.0253)
+  width needed to cancel C_+ = 0.1, 0.2, 0.3 alone, G_el/m : {0.37: [0.14, 0.27, 0.41], 0.5: [0.25, 0.49, 0.74], 1: [0.99, 1.97, 2.96], 2: [3.95, 7.9, 11.84]}
+== 2. window Lambda < E < E0: Im a_J(75) <= 1, Im a_J(50) <= 1 for impact parameters (2J+1)/E <= b1(E), other waves counted as 0
+  E = 0.3: b1 = 2.66, sum (2J+1): 75: 3, 50: 1
+  E = 0.5: b1 = 2.66, sum (2J+1): 75: 3, 50: 1
+  E = 1.0: b1 = 2.90, sum (2J+1): 75: 3, 50: 1
+  E = 1.5: b1 = 3.17, sum (2J+1): 75: 3, 50: 1
+  E = 2.0: b1 = 3.40, sum (2J+1): 75: 8, 50: 6
+  E = 3.0: b1 = 3.76, sum (2J+1): 75: 35, 50: 15
+  E = 5.0: b1 = 4.30, sum (2J+1): 75: 120, 50: 66
+== 3. C >= C_low(Lambda) + C_high(E0) - W(Lambda, E0) ; flat Q, form factor 1
+  C_high: {2: 0.1283, 3: 0.1129, 5: 0.0964, 10: 0.0782}
+  Lambda = 0.20: C_low = 0.064 (with rescattering 0.063) | E0 = 2: W = 0.807 + 0.275, lower limit -0.890, known/W = 0.18 | E0 = 3: W = 0.834 + 0.288, lower limit -0.946, known/W = 0.16 | E0 = 5: W = 0.878 + 0.310, lower limit -1.028, known/W = 0.13
+  Lambda = 0.25: C_low = 0.080 (with rescattering 0.078) | E0 = 2: W = 0.516 + 0.178, lower limit -0.488, known/W = 0.30 | E0 = 3: W = 0.543 + 0.192, lower limit -0.544, known/W = 0.26 | E0 = 5: W = 0.587 + 0.213, lower limit -0.626, known/W = 0.22
+  Lambda = 0.30: C_low = 0.095 (with rescattering 0.093) | E0 = 2: W = 0.359 + 0.125, lower limit -0.264, known/W = 0.46 | E0 = 3: W = 0.386 + 0.139, lower limit -0.320, known/W = 0.39 | E0 = 5: W = 0.430 + 0.161, lower limit -0.402, known/W = 0.32
+  Lambda = 0.37: C_low = 0.118 (with rescattering 0.111) | E0 = 2: W = 0.236 + 0.085, lower limit -0.081, known/W = 0.75 | E0 = 3: W = 0.263 + 0.098, lower limit -0.137, known/W = 0.62 | E0 = 5: W = 0.307 + 0.120, lower limit -0.220, known/W = 0.49
+  Lambda = 0.50: C_low = 0.159 (with rescattering 0.141) | E0 = 2: W = 0.130 + 0.049, lower limit +0.090, known/W = 1.51 | E0 = 3: W = 0.157 + 0.063, lower limit +0.034, known/W = 1.16 | E0 = 5: W = 0.200 + 0.085, lower limit -0.048, known/W = 0.83
+  Lambda = 0.70: C_low = 0.223 (with rescattering 0.172) | E0 = 2: W = 0.066 + 0.028, lower limit +0.206, known/W = 3.18 | E0 = 3: W = 0.093 + 0.042, lower limit +0.150, known/W = 2.11 | E0 = 5: W = 0.137 + 0.063, lower limit +0.068, known/W = 1.34
+  Lambda = 1.00: C_low = 0.318 (with rescattering 0.196) | E0 = 2: W = 0.033 + 0.017, lower limit +0.275, known/W = 6.56 | E0 = 3: W = 0.060 + 0.030, lower limit +0.219, known/W = 3.43 | E0 = 5: W = 0.104 + 0.052, lower limit +0.137, known/W = 1.88
+== 4. both sides: waves with b > b1 in the window by the eikonal phases (C_per), limits for Im a <= 1 and for Im a <= 1/2 (Re S >= 0: no dominant elastic resonance)
+  Lambda = 0.25, E0 = 2: known 0.206, C_per 0.038, W 0.694 : -0.488 <= C <= 0.939 ; with |Im a| <= 1/2: -0.141 <= C ; C >= 0 if the 75 and the 50 fill at most 30 % of the unitarity limit
+  Lambda = 0.25, E0 = 3: known 0.191, C_per 0.057, W 0.735 : -0.544 <= C <= 0.982 ; with |Im a| <= 1/2: -0.176 <= C ; C >= 0 if the 75 and the 50 fill at most 26 % of the unitarity limit
+  Lambda = 0.30, E0 = 2: known 0.221, C_per 0.038, W 0.485 : -0.264 <= C <= 0.744 ; with |Im a| <= 1/2: -0.022 <= C ; C >= 0 if the 75 and the 50 fill at most 46 % of the unitarity limit
+  Lambda = 0.30, E0 = 3: known 0.205, C_per 0.057, W 0.525 : -0.320 <= C <= 0.787 ; with |Im a| <= 1/2: -0.057 <= C ; C >= 0 if the 75 and the 50 fill at most 39 % of the unitarity limit
+  Lambda = 0.37, E0 = 2: known 0.240, C_per 0.038, W 0.321 : -0.081 <= C <= 0.599 ; with |Im a| <= 1/2: +0.079 <= C ; C >= 0 if the 75 and the 50 fill at most 75 % of the unitarity limit
+  Lambda = 0.37, E0 = 3: known 0.224, C_per 0.057, W 0.362 : -0.137 <= C <= 0.643 ; with |Im a| <= 1/2: +0.043 <= C ; C >= 0 if the 75 and the 50 fill at most 62 % of the unitarity limit
+  Lambda = 0.50, E0 = 2: known 0.269, C_per 0.038, W 0.179 : +0.090 <= C <= 0.486 ; with |Im a| <= 1/2: +0.180 <= C ; C >= 0 if the 75 and the 50 fill at most 151 % of the unitarity limit
+  Lambda = 0.50, E0 = 3: known 0.254, C_per 0.056, W 0.219 : +0.034 <= C <= 0.529 ; with |Im a| <= 1/2: +0.144 <= C ; C >= 0 if the 75 and the 50 fill at most 116 % of the unitarity limit
+== 5. share of the window integral W(0.3, 3) by energy and wave
+  0.3 < E < 0.5: 75 0.230, 50 0.077
+  0.5 < E < 1.0: 75 0.097, 50 0.032
+  1.0 < E < 2.0: 75 0.033, 50 0.017
+  2.0 < E < 3.0: 75 0.027, 50 0.014
+  lowest waves alone (J = 1 in the 75, J = 0 in the 50), integral from Lambda to infinity: (1/pi^3)(M11/Lambda)^2 and (1/3 pi^3)(M11/Lambda)^2 : [(0.3, 0.358, 0.119), (0.37, 0.236, 0.079), (0.5, 0.129, 0.043), (1, 0.032, 0.011)]
+== 6. states of the 75 and the 50 only above m0 (bracket >= 0 between 0.3 and m0): known part at Lambda = 0.3, E0 = 3, minus W(m0, 3)
+  m0 = 0.40 M11: C >= -0.111
+  m0 = 0.45 M11: C >= -0.053
+  m0 = 0.50 M11: C >= -0.014
+  m0 = 0.52 M11: C >= -0.001
+  m0 = 0.55 M11: C >= +0.016
+  m0 = 0.60 M11: C >= +0.039
+  m0 = 0.70 M11: C >= +0.071
+  m0 = 1.00 M11: C >= +0.115
