@@ -1,0 +1,9 @@
+Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). It has nothing to do with cryptography, code-breaking or security.
+2. path, 3 pieces, Y_- smaller than Y_+ (cohomology of a point, 1):
+   D^2 0e+00, SR-res 2e-15, dS-SD 2e-16, DR-Rd 1e-15, 1-JP-DH-HD 1e-16, DJ-JD_E 0e+00, D_E^2 0e+00
+   Y_- in Y_+ : |res - (SJ)(PR) - d(SHR) - (SHR)d| = 1.7e-15;  dim H(D_E) = 1
+2. circle, 4 pieces (cohomology of a circle, 2):
+   D^2 0e+00, SR-res 2e-15, dS-SD 2e-16, DR-Rd 1e-15, 1-JP-DH-HD 2e-16, DJ-JD_E 0e+00, D_E^2 0e+00
+   Y_- in Y_+ : |res - (SJ)(PR) - d(SHR) - (SHR)d| = 1.9e-15;  dim H(D_E) = 2
+3. two contractions of the same pair: |h_1-h_2| = 0.15; the first order term of 1-JP-dH-Hd contains delta(h_1-h_2), so it is not 0
+4. extension: |D^2| = 7e-15, Lam has values in C(K): 3e-15, |1-jp-Dk-kD| = 1.9e-14, |Dj| = 1.5e-14, |pD| = 4.1e-15, |pj-1| = 8.8e-16

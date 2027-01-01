@@ -1,0 +1,21 @@
+Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). It has nothing to do with cryptography, code-breaking or security.
+1. linearized equations at phi_0 = diag(z,-z)dz, A_0 = 0: dbar psi+[a,phi_0] = 0, -d_z a+[phi_0^*,psi] = 0
+   first equation: True   second: True
+   [phi,phi^*]_11 at second order: (u*ub - v*vb)*exp(-4*w*z)   (proportional to |u|^2-|v|^2)
+2. model V = l+1/(4 pi r), base R^3; test form: f = 1 for r < lam, 0 for r > 2lam, lam = 1/l; flux outside spread with density <= C r^-2, r < 1
+   l =        10: energy with lam = 1/l:   30.861;   with lam = 0.1 (fixed):         30.9
+   l =       100: energy with lam = 1/l:   30.868;   with lam = 0.1 (fixed):        294.7
+   l =      1000: energy with lam = 1/l:   30.869;   with lam = 0.1 (fixed):       2933.7
+   l =     10000: energy with lam = 1/l:   30.869;   with lam = 0.1 (fixed):      29323.0
+   l =   1000000: energy with lam = 1/l:   30.869;   with lam = 0.1 (fixed):    2932154.6
+3. components: vertices with signs. Q_K: chambers of {x_k not in Z} in {sum x_k = 1/2}, k = 1..nu, up to translations of sum 0; Q_L: Z^nu/{sum even}
+   Q_K, nu=2: int_F_i G_-1 = [2, -2] ; expected nu(-1)^i C(delta,i): [2, -2] ; sum over the fibre 0
+   Q_L, nu=2: int over the two components: 4, -4
+   Q_K, nu=3: int_F_i G_-1 = [3, -6, 3] ; expected nu(-1)^i C(delta,i): [3, -6, 3] ; sum over the fibre 0
+   Q_L, nu=3: int over the two components: 8, -8
+   Q_K, nu=4: int_F_i G_-1 = [4, -12, 12, -4] ; expected nu(-1)^i C(delta,i): [4, -12, 12, -4] ; sum over the fibre 0
+   Q_L, nu=4: int over the two components: 16, -16
+   Q_K, nu=5: int_F_i G_-1 = [5, -20, 30, -20, 5] ; expected nu(-1)^i C(delta,i): [5, -20, 30, -20, 5] ; sum over the fibre 0
+   Q_L, nu=5: int over the two components: 32, -32
+   Q_K, nu=6: int_F_i G_-1 = [6, -30, 60, -60, 30, -6] ; expected nu(-1)^i C(delta,i): [6, -30, 60, -60, 30, -6] ; sum over the fibre 0
+   Q_L, nu=6: int over the two components: 64, -64

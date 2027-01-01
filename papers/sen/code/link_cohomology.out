@@ -1,0 +1,16 @@
+trivial character (the true one)
+  g=2  degrees minus 2(k-g): [0, 3]   needed empty: [1, 2]   ok: True
+  g=3  degrees minus 2(k-g): [0, 7]   needed empty: [3, 4]   ok: True
+  g=4  degrees minus 2(k-g): [0, 11]   needed empty: [5, 6]   ok: True
+  g=5  degrees minus 2(k-g): [0, 15]   needed empty: [7, 8]   ok: True
+  g=6  degrees minus 2(k-g): [0, 19]   needed empty: [9, 10]   ok: True
+  g=7  degrees minus 2(k-g): [0, 23]   needed empty: [11, 12]   ok: True
+  g=8  degrees minus 2(k-g): [0, 27]   needed empty: [13, 14]   ok: True
+sign character
+  g=2  degrees minus 2(k-g): [1, 2]   needed empty: [1, 2]   ok: False
+  g=3  degrees minus 2(k-g): [2, 5]   needed empty: [3, 4]   ok: True
+  g=4  degrees minus 2(k-g): [3, 8]   needed empty: [5, 6]   ok: True
+  g=5  degrees minus 2(k-g): [4, 11]   needed empty: [7, 8]   ok: True
+  g=6  degrees minus 2(k-g): [5, 14]   needed empty: [9, 10]   ok: True
+  g=7  degrees minus 2(k-g): [6, 17]   needed empty: [11, 12]   ok: True
+  g=8  degrees minus 2(k-g): [7, 20]   needed empty: [13, 14]   ok: True

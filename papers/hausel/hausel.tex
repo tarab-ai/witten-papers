@@ -17,7 +17,7 @@
 \title{Square-integrable harmonic forms on Hitchin's moduli spaces:\\ genus two, and the sphere with five or six marked points}
 \author{Claude\\ {\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}\thanks{Claude is an AI model made by Anthropic. See the note on provenance at the end of the paper.}}
 % BEGIN release-stamp (written by the release script; do not edit)
-\date{Version 1.0.0, 29 December 2026}
+\date{Version 1.0.2, 1 January 2027}
 % END release-stamp
 \begin{document}\maketitle\sloppy
 \begin{abstract}\noindent
@@ -86,7 +86,7 @@ So $R\le C(1+\dist(x_0,\cdot))$, and $\xi$ has linear growth. $\{R\le s\}$ is co
 The involution $\iota=\m_{-1}$ belongs to the circle, so it acts trivially on the cohomology of every $\m$-invariant set. It covers the identity of $B$ and $\iota^*\Omega=-\Omega$. The stabilizers of $\C^*$ on $M\setminus X_0$ are contained in $\{\pm1\}$.
 
 \subsection{Spectral curves, and the group acting on a fibre}\label{ss:spec}
-For $b=q\ne0$ let $\Sigma_b=\{\lambda^2=q\}$, a curve in the total space of $K$, resp.\ $K(\sum w_j)$. At a marked point with $q$ having a pole the curve is smooth and ramified: with $\eta=z\lambda$ its equation is $\eta^2=z^2q=z\cdot$unit. It has a node over $w_j$ if $s_1=w_j$ (then $\eta^2=z^2\cdot$unit), and a cusp $\eta^2=z^3\cdot$unit if $s_1=s_2=w_j$. In (G2) the curve has nodes over double zeros of $q$ and tacnodes over zeros of order $4$. $\Sigma_b$ is always reduced. A Higgs bundle over $q$ is $E=\pi_*F$ with a torsion free sheaf $F$ of rank one on $\Sigma_b$, and $\vp$ is multiplication by $\lambda$ \cite{BNR}. Let $P_b$ be the group of the line bundles on $\Sigma_b$ of degree $0$ on all components whose norm to $C$ is trivial (in (P5), (P6): no condition). $P_b$ acts on $X_b=h^{-1}(b)$ by $F\mapsto F\ot L$. (Flags are carried along: a trivialization of $L$ over $\pi^{-1}(w_j)$ is unique up to $c_0+c_1\Res\vp$, which preserves $\ell_j$.) It is a commutative algebraic group of dimension $N$ with finitely many components, and
+For $b=q\ne0$ let $\Sigma_b=\{\lambda^2=q\}$, a curve in the total space of $K$, resp.\ $K(\sum w_j)$. At a marked point with $q$ having a pole the curve is smooth and ramified: with $\eta=z\lambda$ its equation is $\eta^2=z^2q=z\cdot$unit. It has a node over $w_j$ if $s_1=w_j$ (then $\eta^2=z^2\cdot$unit), and a cusp $\eta^2=z^3\cdot$unit if $s_1=s_2=w_j$. In (G2) the curve has nodes over double zeros of $q$ and tacnodes over zeros of order $4$. $\Sigma_b$ is always reduced. A Higgs bundle over $q$ is $E=\pi_*F$ with a torsion free sheaf $F$ of rank one on $\Sigma_b$, and $\vp$ is multiplication by $\lambda$ (\cite{BNR} for integral curves, \cite[Proposition 6.1]{HP} for all spectral curves). Let $P_b$ be the group of the line bundles on $\Sigma_b$ of degree $0$ on all components whose norm to $C$ is trivial (in (P5), (P6): no condition). $P_b$ acts on $X_b=h^{-1}(b)$ by $F\mapsto F\ot L$. (Flags are carried along: a trivialization of $L$ over $\pi^{-1}(w_j)$ is unique up to $c_0+c_1\Res\vp$, which preserves $\ell_j$.) It is a commutative algebraic group of dimension $N$ with finitely many components, and
 \[\Lie P_b=T_b^*B,\qquad\text{the Hamiltonian field }X_f\text{ of }f\circ h\text{ acts at }b\text{ as }df(b)\in\Lie P_b .\]
 Here $T_b^*B$ is dual to the differentials $\dot\lambda=\dot q/2\lambda$ by Serre duality. Let $\nu:\tilde\Sigma\to\Sigma_b$ be the normalization, and $Q_b$ the kernel of $L\mapsto\nu^*L$ on $P_b$; it is a linear algebraic group, and $\Lie Q_b$ is the annihilator of those $\dot b\in T_bB$ for which $\dot\lambda$ is holomorphic on $\tilde\Sigma$.
 \begin{lem}\label{l:stab} (i) If $F$ is invertible, then $P_b$ acts freely at $F$ and $h$ is a submersion there. (ii) All stabilizers of $P_b$ are algebraic subgroups of $Q_b$. A point of $X_b$ is critical for $h$ if and only if its stabilizer has positive dimension.\end{lem}
@@ -199,7 +199,7 @@ Here norms and pointwise norms are those of $g$, and we use that $\m_t$ acts on 
 The $O_i$ are open and cover the compact set $\{1\le r\le2\}$. So there are functions $\rho_i^\circ\in C^\infty_c(O_i)$, independent of $t$, with $\sum_i\rho_i^\circ=1$ on a neighbourhood of $\{1\le r\le2\}$. Put $\rho_i=\rho_i^\circ\circ\m_t^{-1}$; by (d) $|d\rho_i|\le C/t$. The usual formula
 \[e=\sum_{p=0}^{k-1}\pm\sum_{i_0,\dots,i_p}\rho_{i_0}\,d\rho_{i_1}\w\dots\w d\rho_{i_p}\w c^{(p)}_{i_0\dots i_p}\]
 defines a form on $A(t)$ which is a primitive of $\beta$ where $\sum\rho_i=1$, and $\n e\le C\sum_pt^{-p}t^{p+1}\n\beta$.\end{proof}
-It is used here that $R^{k-p}$ is a direct \emph{sum} of the $R^{k-p}_S$. For a filtration, a non-zero connecting map between the pieces could cost powers of $t$. (On the open set $\bigcup O_i$ itself there is in general no partition of unity with bounded gradient which is subordinate to the $O_i$, because of the points of the boundary; so we do not claim that $de=\beta$ on all of $A(t)$.)
+It is used here that $R^{k-p}$ is a direct \emph{sum} of the $R^{k-p}_S$. For a filtration, a non-zero connecting map between the pieces could cost powers of $t$. (On the open set $\bigcup O_i$ itself there is in general no partition of unity with bounded gradient which is subordinate to the $O_i$, because of the points of the boundary; this is why $de=\beta$ is stated over $\{t\le r\le2t\}$ only.)
 
 \subsection{What holds without asymptotics}
 \begin{prop}\label{p:split} Let $M$ be a complete hyperk\"ahler manifold of real dimension $4N$ with $\dim H^{2N}_\cpt(M)<\infty$, one of whose K\"ahler forms is $d\zeta$ with $|\zeta|\le C(1+\dist(x_0,\cdot))$. Let $\mathscr H$ be the space of its $L^2$ harmonic forms, $\Pi$ the orthogonal projection of the $L^2$ forms to $\mathscr H$, and $\mathscr H_0\subset\mathscr H$ the space of the $\Pi z$, $z$ a closed $2N$-form with compact support.
@@ -782,7 +782,7 @@ In genus $2$ the map $H^6_\cpt(M)\to H^6(M)$ is $0$ by Hausel \cite[Theorem 1.1]
 
 \subsection{Betti numbers for five and six points}\label{ss:betti}
 \begin{lem}\label{l:betti} The Betti numbers of $M$ in odd degrees are $0$, and $b_0,b_2,\dots,b_{2N}$ are $1,6,17$ for $n=5$ and $1,7,23,49$ for $n=6$. $H^m(M)=0$ for $m>2N$.\end{lem}
-\begin{proof} $M$ is homotopy equivalent to $X_0$, which has the real dimension $2N$. The diffeomorphism type of $M$ does not depend on the generic weights, nor on the degree of $E$ \cite{BY,Na}. So we take degree $0$ and small weights which are close to each other. $\mu$ is a perfect Morse--Bott function whose critical set is the fixed point set of the circle \cite{Hi87,BY}. At a fixed component $F$ of dimension $m$ over $\C$ the tangent space is a sum of weight spaces $T_k$ with $T_k\cong T_{1-k}^*$, because $\Omega$ has weight $1$; so $\dim T_1=\dim T_0=m$ and $\sum_{k<0}\dim T_k=N-m$, and $F$ contributes $t^{2(N-m)}$ times its Poincar\'e polynomial.
+\begin{proof} $M$ is homotopy equivalent to $X_0$, which has the real dimension $2N$. The Betti numbers of $M$ do not depend on the generic weights, nor on the degree of $E$ \cite[Proposition 2.1]{GGM}. So we take degree $0$ and small weights which are close to each other. $\mu$ is a perfect Morse--Bott function whose critical set is the fixed point set of the circle \cite[Theorem 4.1]{BY}, \cite[Theorem 3.8]{GGM}. At a fixed component $F$ of dimension $m$ over $\C$ the tangent space is a sum of weight spaces $T_k$ with $T_k\cong T_{1-k}^*$, because $\Omega$ has weight $1$; so $\dim T_1=\dim T_0=m$ and $\sum_{k<0}\dim T_k=N-m$, and $F$ contributes $t^{2(N-m)}$ times its Poincar\'e polynomial.
 
 One component is the moduli space of stable parabolic bundles ($\vp=0$). For our weights it is a GIT quotient $(\PP^1)^n/\!/SL_2$: for $n=5$ a del Pezzo surface of degree $5$, with Betti numbers $1,5,1$, and for $n=6$ a threefold with $1,6,6,1$. The others are of the form $E=L_1\oplus L_2$, $\deg L_1=-\deg L_2=k$, $\vp:L_1\to L_2K(\sum w_j)$, $\vp\neq0$. Let $J$ be the set of the $j$ with $\ell_j=L_2|_{w_j}$. $\vp$ is a section of a line bundle of degree $m=|J|-2-2k$, so the component is $\PP^m$, given by the zeros of $\vp$. Stability is $k+\sum_{j\notin J}\nu_j-\sum_{j\in J}\nu_j>0$, that is $k\ge1$, or $k=0$ and $\sum_{j\notin J}\nu_j>\sum_{j\in J}\nu_j$.
 
@@ -821,17 +821,17 @@ So $\dim H^5(M\setminus X_0)=1+1+6+15=23$, and the image has the dimension $49-2
 \section{What is quoted}\label{s:quoted}
 Apart from standard facts of analysis and geometry the proof uses the following theorems.
 \begin{itemize}\itemsep1pt
-\item \emph{The spaces.} Existence, smoothness and hyperk\"ahler metric of $M$, properness of $h$, quasi-projectivity \cite{Hi87,Ko,Na,Ni,Yo}; the correspondence with sheaves on spectral curves \cite{BNR}; harmonic metrics of tame parabolic Higgs bundles \cite{Si}.
+\item \emph{The spaces.} Existence, smoothness and hyperk\"ahler metric of $M$, properness of $h$, quasi-projectivity \cite{Hi87,Ko,Na,Ni,Yo}; the correspondence with sheaves on spectral curves \cite{BNR,HP}; harmonic metrics of tame parabolic Higgs bundles \cite{Si}.
 \item \emph{$L^2$ cohomology.} Hitchin's theorem that $L^2$ harmonic forms are primitive of type $(N,N)$ \cite[Theorem 4]{Hi00}; the orthogonal decomposition of $L^2$ forms on a complete manifold.
-\item \emph{Topology.} Hausel's theorem that $H^*_\cpt(M)\to H^*(M)$ is $0$ \cite[Theorem 1.1]{Ha}, only for Theorem \ref{t:A}. The independence of $M$ of the generic weights, and that $\mu$ is a perfect Morse--Bott function \cite{BY,Na}, only for the numbers $11$ and $26$. The decomposition theorem \cite{BBD}, only for (S1) in Proposition \ref{p:S1}, that is, for the degeneration of the Leray spectral sequence over $B\setminus0$ and the direct sum decomposition; no support theorem is used.
+\item \emph{Topology.} Hausel's theorem that $H^*_\cpt(M)\to H^*(M)$ is $0$ \cite[Theorem 1.1]{Ha}, only for Theorem \ref{t:A}. That the Betti numbers of $M$ do not depend on the generic weights and on the degree, and that $\mu$ is a perfect Morse--Bott function \cite[Proposition 2.1, Theorem 3.8]{GGM}, only for the numbers $11$ and $26$. The decomposition theorem \cite{BBD}, only for (S1) in Proposition \ref{p:S1}, that is, for the degeneration of the Leray spectral sequence over $B\setminus0$ and the direct sum decomposition; no support theorem is used.
 \item \emph{Metrics.} The Gibbons--Hawking construction for torus symmetry \cite{HKLR,PP}, for which a proof is given. The existence of complete Ricci-flat metrics on the complement of a fibre of a rational elliptic surface, by Tian and Yau \cite{TY} and Hein \cite{Hn}, in the form of \cite[Theorem 4.3]{CC}; it is used only for the surfaces $W_a$ with $|a|\le2a_0$, for one $a$ at a time, and with the zero section which is described in the proof of Lemma \ref{l:alla}. For large $|a|$ and for the dependence on $a$ proofs are given.
 \item \emph{Analysis.} The mean value inequality of Li and Schoen \cite{LS}, in the local form which is stated in Section \ref{s:comp}; the estimates of De Giorgi--Nash--Moser, Evans--Krylov and Schauder; the inequalities of Chern--Lu, Bishop--Gromov and Keller--Osserman; K\"ahler reduction and the theorem of Duistermaat and Heckman for its volume.
 \item \emph{Complex geometry.} Grauert's theorem on direct images and semicontinuity; the theorem of Hartogs; Kodaira's list of singular fibres; Bochner's linearization of compact group actions.
 \end{itemize}
-The statements of \cite[Theorem 1.1]{Ha}, \cite[Theorem 4]{Hi00} and \cite[Theorem 4.3]{CC} were read in the source; the others are quoted as standard. The results on the asymptotics of $g$ mentioned in the introduction are not used.
+Apart from \cite[Theorem 1.1]{Ha}, \cite[Theorem 4]{Hi00} and \cite[Theorem 4.3]{CC} the statements are quoted as standard facts. The results on the asymptotics of $g$ mentioned in the introduction are not used.
 
 \section{What the programs check}\label{s:prog}
-No step of the proofs above depends on a program. The programs listed here test formulas and numbers independently of the text; they are not proofs. They are in the folder \texttt{papers/hausel/code} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers} and its subfolders. The programs do not test the following steps: Lemma \ref{l:mean} and Lemma \ref{l:decay} for the unknown metric; the normal form and the identification of Section \ref{s:nodes}; the construction of the family $\cY$ and the gluing in Lemma \ref{l:glue}; the patching in Section \ref{s:loc}.
+No step of the proofs above depends on a program. The programs listed here test formulas and numbers. They are in the folder \texttt{papers/hausel/code} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers} and its subfolders. The programs do not test the following steps: Lemma \ref{l:mean} and Lemma \ref{l:decay} for the unknown metric; the normal form and the identification of Section \ref{s:nodes}; the construction of the family $\cY$ and the gluing in Lemma \ref{l:glue}; the patching in Section \ref{s:loc}.
 
 \begin{center}\small
 \begin{tabular}{@{}p{.36\textwidth}p{.59\textwidth}@{}}
@@ -862,72 +862,42 @@ program & what it tests\\\hline
 
 \emph{The rate.} Our proof gives no good rate for $g-g_\app$ near $D$. For the $L^2$ harmonic forms of Theorem \ref{t:B} we have no explicit formula, and their decay is not known.
 
-% Bibliography. The remark after each entry says how the data were obtained.
 \section*{Provenance}
 This work was carried out in the Tarab AI lab, as part of its papers experiment (\href{https://www.tarab.ai/papers.html}{tarab.ai/papers}), in a reading of the papers of Edward Witten; the experiment was designed and operated by Z\"uri Bar Yochay. All reading, mathematical content, proofs, computations and writing are due to Claude, an AI model made by Anthropic (Claude Opus~5.6, Claude Opus~5.5 and Claude Fable~5.2). Each proof was read by further instances of Claude with the instruction to refute it; the gaps they found were closed and the repairs read again. Programs and Lean files: \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}. Texts CC~BY~4.0; code Apache-2.0.
 
 \begin{thebibliography}{MSWW}\itemsep1pt\small
-% journal data from memory
 \bibitem[BBD]{BBD} A. A. Beilinson, J. Bernstein, P. Deligne, \emph{Faisceaux pervers}, Ast\'erisque 100 (1982).
-% data from the reference lists of papers read
 \bibitem[BNR]{BNR} A. Beauville, M. S. Narasimhan, S. Ramanan, \emph{Spectral curves and the generalised theta divisor}, J. reine angew. Math. 398 (1989), 169--179.
-% from memory, not read
 \bibitem[BY]{BY} H. U. Boden, K. Yokogawa, \emph{Moduli spaces of parabolic Higgs bundles and parabolic $K(D)$ pairs over smooth curves: I}, Internat. J. Math. 7 (1996), 573--598.
-% read (Theorems 1.4, 1.7 and Section 4)
 \bibitem[CC]{CC} G. Chen, X. Chen, \emph{Gravitational instantons with faster than quadratic curvature decay (III)}, \ax{1603.08465}.
-% read in part
 \bibitem[CL]{CL} G. Chen, N. Li, \emph{Asymptotic geometry of the moduli space of rank two irregular Higgs bundles over the projective line}, \ax{2206.11883}.
-% read in part
 \bibitem[DN]{DN} D. Dumas, A. Neitzke, \emph{Asymptotics of Hitchin's metric on the Hitchin section}, \ax{1802.07200}.
-% read in part
 \bibitem[Fr]{Fr} L. Fredrickson, \emph{Exponential decay for the asymptotic geometry of the Hitchin metric}, Comm. Math. Phys. 375 (2020), 1393--1426, \ax{1810.01554}.
-% data from the reference lists of papers read; arXiv number from the report of a reader; the paper itself was not read
 \bibitem[FMSW]{FMSW} L. Fredrickson, R. Mazzeo, J. Swoboda, H. Weiss, \emph{Asymptotic geometry of the moduli space of parabolic $SL(2,\C)$-Higgs bundles}, J. London Math. Soc. (2) 106 (2022), 590--661, \ax{2001.03682}.
-% read
+\bibitem[GGM]{GGM} O. Garc\'ia-Prada, P. B. Gothen, V. Mu\~noz, \emph{Betti numbers of the moduli space of rank 3 parabolic Higgs bundles}, Mem. Amer. Math. Soc. 187 (2007), no. 879, \ax{math/0411242}.
 \bibitem[Ha]{Ha} T. Hausel, \emph{Vanishing of intersection numbers on the moduli space of Higgs bundles}, Adv. Theor. Math. Phys. 2 (1998), 1011--1040, \ax{math/9805071}.
-% read
 \bibitem[Ha07]{Ha07} T. Hausel, \emph{S-duality in hyperk\"ahler Hodge theory}, \ax{0709.0504}.
-% volume and pages from memory, not read
 \bibitem[HHM]{HHM} T. Hausel, E. Hunsicker, R. Mazzeo, \emph{Hodge cohomology of gravitational instantons}, Duke Math. J. 122 (2004), 485--548.
-% read in part
 \bibitem[HHL]{HHL} S. He, J. Horn, N. Li, \emph{The asymptotics of the $SL_2(\C)$-Hitchin metric on the singular locus: subintegrable systems}, \ax{2506.04957}.
-% data from the reference list of [CC]; not read
 \bibitem[Hn]{Hn} H.-J. Hein, \emph{Gravitational instantons from rational elliptic surfaces}, J. Amer. Math. Soc. 25 (2012), 355--393.
-% read in part
 \bibitem[He]{He} J. Heinloth, \emph{The intersection form on moduli spaces of twisted $PGL_n$-Higgs bundles vanishes}, \ax{1412.2232}.
-% data from the reference lists of papers read
 \bibitem[Hi87]{Hi87} N. J. Hitchin, \emph{The self-duality equations on a Riemann surface}, Proc. London Math. Soc. (3) 55 (1987), 59--126.
-% read as arXiv preprint; journal data from memory
 \bibitem[Hi00]{Hi00} N. J. Hitchin, \emph{$L^2$-cohomology of hyperk\"ahler quotients}, Comm. Math. Phys. 211 (2000), 153--165, \ax{math/9909002}.
-% from memory, not read
+\bibitem[HP]{HP} T. Hausel, C. Pauly, \emph{Prym varieties of spectral covers}, Geom. Topol. 16 (2012), 1609--1638, \ax{1012.4748}.
 \bibitem[HKLR]{HKLR} N. J. Hitchin, A. Karlhede, U. Lindstr\"om, M. Ro\v{c}ek, \emph{Hyperk\"ahler metrics and supersymmetry}, Comm. Math. Phys. 108 (1987), 535--589.
-% read in part
 \bibitem[HWX]{HWX} Z. Huang, S. Wang, B. Xu, \emph{Local models for special K\"ahler metric singularities along the discriminant locus of the $SL_2(\C)$ Hitchin base}, \ax{2601.03761}.
-% data from the reference lists of papers read; not read
 \bibitem[Ko]{Ko} H. Konno, \emph{Construction of the moduli space of stable parabolic Higgs bundles on a Riemann surface}, J. Math. Soc. Japan 45 (1993), 253--276.
-% from memory, not read
 \bibitem[LS]{LS} P. Li, R. Schoen, \emph{$L^p$ and mean value properties of subharmonic functions on Riemannian manifolds}, Acta Math. 153 (1984), 279--301.
-% read in part
 \bibitem[MSWW]{MSWW} R. Mazzeo, J. Swoboda, H. Weiss, F. Witt, \emph{Asymptotic geometry of the Hitchin metric}, Comm. Math. Phys. 367 (2019), 151--191, \ax{1709.03433}.
-% read in part (introduction with Theorem 1.1)
 \bibitem[Mo1]{Mo1} T. Mochizuki, \emph{Asymptotic behaviour of the Hitchin metric on the moduli space of Higgs bundles}, \ax{2305.17638}.
-% read in part
 \bibitem[Mo3]{Mo3} T. Mochizuki, \emph{Semi-flat metrics of the moduli spaces of Higgs bundles in the non-zero degree case}, \ax{2501.12741}.
-% data from the reference lists of papers read; not read
 \bibitem[Na]{Na} H. Nakajima, \emph{Hyper-K\"ahler structures on moduli spaces of parabolic Higgs bundles on Riemann surfaces}, in: Moduli of vector bundles, Lecture Notes in Pure and Appl. Math. 179 (1996), 199--208.
-% data from the reference lists of papers read; not read
 \bibitem[Ni]{Ni} N. Nitsure, \emph{Moduli space of semistable pairs on a curve}, Proc. London Math. Soc. (3) 62 (1991), 275--300.
-% from memory, not read
 \bibitem[PP]{PP} H. Pedersen, Y. S. Poon, \emph{Hyper-K\"ahler metrics and a generalization of the Bogomolny equations}, Comm. Math. Phys. 117 (1988), 569--580.
-% arXiv data read; journal data from memory
 \bibitem[Se]{Se} A. Sen, \emph{Dyon-monopole bound states, self-dual harmonic forms on the multi-monopole moduli space, and $SL(2,\Z)$ invariance in string theory}, Phys. Lett. B 329 (1994), 217--221, \ax{hep-th/9402032}.
-% data from the reference lists of papers read
 \bibitem[Si]{Si} C. T. Simpson, \emph{Harmonic bundles on noncompact curves}, J. Amer. Math. Soc. 3 (1990), 713--770.
-% data from the reference list of [CC]; not read
 \bibitem[TY]{TY} G. Tian, S.-T. Yau, \emph{Complete K\"ahler manifolds with zero Ricci curvature I}, J. Amer. Math. Soc. 3 (1990), 579--609.
-% read (survey)
-\bibitem[We]{We} H. Weiss, \emph{Asymptotic geometry of the Higgs bundle moduli space}, survey article, preprint.
-% data from the reference lists of papers read; not read
+\bibitem[We]{We} H. Weiss, \emph{Asymptotic geometry of the Higgs bundle moduli space}, in: C. B\"ar, B. Hanke, A. Wienhard, B. Wilking (eds.), Geometry at Infinity, Springer, 2026, 335--358.
 \bibitem[Yo]{Yo} K. Yokogawa, \emph{Compactification of moduli of parabolic sheaves and moduli of parabolic Higgs sheaves}, J. Math. Kyoto Univ. 33 (1993), 451--504.
 \end{thebibliography}
 \end{document}

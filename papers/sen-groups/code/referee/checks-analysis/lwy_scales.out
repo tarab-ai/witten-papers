@@ -1,0 +1,55 @@
+A2 masses (1.0, 1.0) clusters (types) [[0], [1]]
+   s=1e+02  inner distance: s*max|ev-1|   -:0.707
+   s=1e+03  inner distance: s*max|ev-1|   -:0.707
+   s=1e+04  inner distance: s*max|ev-1|   -:0.707
+   s=1e+05  inner distance: s*max|ev-1|   -:0.707
+B2 masses (1.0, 1.0) clusters (types) [[0], [1]]
+   s=1e+02  inner distance: s*max|ev-1|   -:1.225
+   s=1e+03  inner distance: s*max|ev-1|   -:1.225
+   s=1e+04  inner distance: s*max|ev-1|   -:1.225
+   s=1e+05  inner distance: s*max|ev-1|   -:1.225
+G2 masses (1.0, 1.0) clusters (types) [[0], [1]]
+   s=1e+02  inner distance: s*max|ev-1|   -:1.732
+   s=1e+03  inner distance: s*max|ev-1|   -:1.732
+   s=1e+04  inner distance: s*max|ev-1|   -:1.732
+   s=1e+05  inner distance: s*max|ev-1|   -:1.732
+A2 masses (1.0, 0.6) clusters (types) [[0, 1], [0]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:0.642  1e-02:0.657  1e+00:1.256  1e+00:1.258  5e+00:1.612
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:0.638  1e-02:0.653  1e+00:1.253  1e+01:1.661  1e+01:1.661  5e+01:1.753
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:0.638  1e-02:0.653  1e+00:1.253  1e+01:1.656  1e+02:1.738  5e+02:1.772
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:0.638  1e-02:0.653  1e+00:1.253  1e+01:1.656  1e+03:1.747  5e+03:1.766
+A2 masses (1.0, 0.6) clusters (types) [[0, 1], [0, 1]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:1.131  1e-02:1.131  1e+00:1.918  1e+00:1.915  5e+00:3.556
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:1.119  1e-02:1.120  1e+00:1.911  1e+01:3.893  1e+01:3.900  5e+01:4.393
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:1.118  1e-02:1.119  1e+00:1.912  1e+01:3.883  1e+02:4.362  5e+02:4.542
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:1.118  1e-02:1.119  1e+00:1.912  1e+01:3.882  1e+03:4.413  5e+03:4.536
+B2 masses (0.7, 1.0) clusters (types) [[0, 1], [1]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:0.942  1e-02:0.959  1e+00:1.728  1e+00:1.728  5e+00:2.641
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:0.934  1e-02:0.951  1e+00:1.711  1e+01:2.785  1e+01:2.787  5e+01:3.103
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:0.933  1e-02:0.950  1e+00:1.711  1e+01:2.769  1e+02:3.064  5e+02:3.173
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:0.933  1e-02:0.950  1e+00:1.711  1e+01:2.768  1e+03:3.093  5e+03:3.186
+B2 masses (0.7, 1.0) clusters (types) [[0, 1], [0]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:0.015  1e-02:0.154  1e+00:1.412  1e+00:1.405  5e+00:2.221
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:0.015  1e-02:0.154  1e+00:1.404  1e+01:2.381  1e+01:2.384  5e+01:2.655
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:0.015  1e-02:0.153  1e+00:1.405  1e+01:2.373  1e+02:2.623  5e+02:2.715
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:0.015  1e-02:0.153  1e+00:1.404  1e+01:2.374  1e+03:2.652  5e+03:2.715
+G2 masses (1.0, 0.8) clusters (types) [[0, 1], [1]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:1.281  1e-02:1.302  1e+00:2.259  1e+00:2.259  5e+00:3.284
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:1.266  1e-02:1.286  1e+00:2.249  1e+01:3.456  1e+01:3.459  5e+01:3.833
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:1.265  1e-02:1.285  1e+00:2.248  1e+01:3.441  1e+02:3.807  5e+02:3.954
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:1.265  1e-02:1.285  1e+00:2.248  1e+01:3.444  1e+03:3.843  5e+03:3.950
+A3 masses (1.0, 0.7, 1.2) clusters (types) [[0, 1, 2], [1]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:0.014  1e-02:0.151  1e+00:1.391  1e+00:1.342  5e+00:2.159
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:0.015  1e-02:0.151  1e+00:1.405  1e+01:2.381  1e+01:2.340  5e+01:2.588
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:0.015  1e-02:0.143  1e+00:1.391  1e+01:2.383  1e+02:2.623  5e+02:2.713
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:0.014  1e-02:0.151  1e+00:1.373  1e+01:2.362  1e+03:2.662  5e+03:2.688
+C3 masses (1.0, 0.7, 1.2) clusters (types) [[0, 1, 2], [2]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:0.015  1e-02:0.144  1e+00:1.268  1e+00:1.144  5e+00:1.763
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:0.013  1e-02:0.140  1e+00:1.264  1e+01:1.932  1e+01:1.911  5e+01:2.112
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:0.013  1e-02:0.147  1e+00:1.283  1e+01:1.929  1e+02:2.080  5e+02:2.140
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:0.013  1e-02:0.136  1e+00:1.273  1e+01:1.934  1e+03:2.094  5e+03:2.140
+C3 masses (1.0, 0.7, 1.2) clusters (types) [[0, 1], [2], [1]]
+   s=1e+02  inner distance: s*max|ev-1|   1e-04:3.445  1e-02:4.002  1e+00:3.991  1e+00:4.370  5e+00:5.927
+   s=1e+03  inner distance: s*max|ev-1|   1e-04:3.857  1e-02:3.645  1e+00:4.414  1e+01:6.085  1e+01:5.937  5e+01:5.978
+   s=1e+04  inner distance: s*max|ev-1|   1e-04:3.971  1e-02:4.079  1e+00:4.198  1e+01:5.699  1e+02:5.679  5e+02:5.917
+   s=1e+05  inner distance: s*max|ev-1|   1e-04:3.561  1e-02:3.699  1e+00:4.355  1e+01:5.851  1e+03:6.158  5e+03:5.466

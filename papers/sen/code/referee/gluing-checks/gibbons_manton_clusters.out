@@ -1,0 +1,11 @@
+curl w - grad 1/2r : [-8.56920090e-12  4.79755125e-12  8.58008109e-13]
+k=5: groups {0,1,2},{3,4}; inner distances d1 (pair 0,1), d2 (to 2), d3 (pair 3,4); separation s
+worst of 200 random orientations: s * max |generalized eigenvalue - 1|
+d1=4 d2=4 d3=4 s=100 : 2.6729
+d1=4 d2=4 d3=4 s=1000 : 2.5166
+d1=4 d2=40 d3=4 s=1000 : 2.5454
+d1=4 d2=200 d3=60 s=1000 : 2.8055
+d1=4 d2=2000 d3=200 s=10000 : 2.7446
+d1=4 d2=30 d3=300 s=3000 : 2.6567
+d1=6 d2=3000 d3=3000 s=30000 : 2.7513
+d1=4 d2=250 d3=250 s=1000 : 3.4316

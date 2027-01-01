@@ -1,0 +1,5 @@
+Context (true and complete): pure mathematics, Hitchin's L2 metric (Hausel's conjecture); nothing to do with cryptography, code-breaking or security.
+x^0 = points of the first list, later pieces from the centres   nodes  108  cycle: eps,mu_0 list((2, 1)) -> T, centres x_I_0 list((2, 1)) -> pieces_0 list((2, 1)) -> c_z(2, 1, 0) -> c_7(2, 1, 0) -> c_1(2, 1, 0) -> c_s(2, 1, 0) -> c_y(2, 1, 0) -> c_6(2, 1, 0) -> c_3(2, 1, 0) -> A(2, 1, 0) -> A'(2, 1, 0) -> eps,mu_0 list((2, 1))
+x^0 = points of the first list, later pieces cover L_f n Y_f    nodes  108  cycle: c_z(2,) -> c_7(2,) -> c_1(2,) -> c_s(2,) -> c_y(2,) -> c_6(2,) -> c_3(2,) -> A(2,) -> A'(2,) -> eps,mu_2 list(()) -> T, centres x_I_2 list(()) -> pieces_2 list(()) -> c_z(2,)
+x^0 in pieces which cover L_f n Y_f, later pieces from centres  nodes  108  cycle: eps,mu_0 list((2, 1)) -> T, centres x_I_0 list((2, 1)) -> pieces_0 list((2, 1)) -> c_z(2, 1, 0) -> c_7(2, 1, 0) -> c_1(2, 1, 0) -> c_s(2, 1, 0) -> c_y(2, 1, 0) -> c_6(2, 1, 0) -> c_3(2, 1, 0) -> A(2, 1, 0) -> A'(2, 1, 0) -> eps,mu_0 list((2, 1))
+all pieces, piece_0 too, cover L_f n Y_f (version 5.4)           nodes  108  cycle: none

@@ -1,0 +1,14 @@
+Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: square-integrable harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture, math/9805071). It has nothing to do with cryptography, code-breaking or security.
+trial 0: formula +0.45673742  finite difference +0.45673699  max |beta| 2|lam|/|psi-dlam| = 0.5955 (claim <= 1)
+trial 1: formula -0.20104554  finite difference -0.20104525  max |beta| 2|lam|/|psi-dlam| = 0.7847 (claim <= 1)
+trial 2: formula +0.05856617  finite difference +0.05856635  max |beta| 2|lam|/|psi-dlam| = 0.9118 (claim <= 1)
+trial 3: formula -0.14958070  finite difference -0.14958056  max |beta| 2|lam|/|psi-dlam| = 0.6759 (claim <= 1)
+trial 4: formula +0.11893719  finite difference +0.11893620  max |beta| 2|lam|/|psi-dlam| = 0.9600 (claim <= 1)
+trial 5: formula -0.02053860  finite difference -0.02053939  max |beta| 2|lam|/|psi-dlam| = 0.8015 (claim <= 1)
+largest difference 9.9e-07;  max |p(nabla B)p| / (|S||beta|) = 2.0000 (claim <= 2)
+dimension 2n = 2(N - delta) against dim H^1(normalization)^-:
+  genus 2: trivial cover 4 = 4;  connected cover 2 = 2
+  genus 3: trivial cover 6 = 6;  connected cover 4 = 4
+  genus 4: trivial cover 8 = 8;  connected cover 6 = 6
+  genus 5: trivial cover 10 = 10;  connected cover 8 = 8
+  genus 6: trivial cover 12 = 12;  connected cover 10 = 10

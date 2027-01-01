@@ -1,0 +1,20 @@
+1. int th^dth over the end / (period of phi, tau) = 1/b  (expected 1/b)
+   fixed point: 16*pi**2*C**2*m**2/((c - m)*(c + m))
+   ends of the axis: 16*pi**2*m**2*(-C**2 + c**2 - m**2)/(c**2 - m**2)
+   total: 16*pi**2*m**2   |int Omega^Omega| = (4 pi m)^2 = 16*pi**2*m**2
+   ends vanish only for C = c+m and C = c-m at once: impossible for m > 0
+2. k=2 ALF (multi-Taub-NUT)   Gram/(4 pi^2) diag [0.998 0.998] off -0.002 eigenvalues [0.996 1.   ]
+2. k=2 ALE A_1                Gram/(4 pi^2) diag [0.5 0.5] off -0.500 eigenvalues [-0.  1.]
+2. k=3 ALF (multi-Taub-NUT)   Gram/(4 pi^2) diag [0.998 0.998 0.998] off -0.002 eigenvalues [0.993 1.    1.   ]
+2. k=3 ALE A_2                Gram/(4 pi^2) diag [0.667 0.667 0.667] off -0.333 eigenvalues [-0.  1.  1.]
+   predicted: identity for ALF (k forms); identity - 1/k for ALE (k-1 forms: a_i -> 1/k at infinity, sum_p a(p) = 0)
+3. Taub-NUT R=    10  N(R)/(R |alpha|) = 2.0083
+3. Taub-NUT R=   100  N(R)/(R |alpha|) = 5.8312
+3. Taub-NUT R=  1000  N(R)/(R |alpha|) = 18.2757
+3. Taub-NUT R= 10000  N(R)/(R |alpha|) = 57.7408
+   grows like R^(1/2): the linear primitive of Theorem A does not exist; the harmonic form survives although H^2 = 0
+4. AH rho=10  a=8.9262 b=8.9587 c=-2.23612  F_1=1.346e-01  F_1*exp(rho/2)=19.9818
+4. AH rho=20  a=18.9737 b=18.9737 c=-2.10819  F_1=1.816e-03  F_1*exp(rho/2)=40.0000
+4. AH rho=30  a=28.9828 b=28.9828 c=-2.07020  F_1=1.835e-05  F_1*exp(rho/2)=60.0000
+4. AH rho=40  a=38.9872 b=38.9872 c=-2.05196  F_1=1.649e-07  F_1*exp(rho/2)=80.0000
+   |int phi^phi| = F_1(bolt)^2 vol(SO(3)/Z_2) = 39.478418 ; 4 pi^2 |a_0|^2 = 39.478418

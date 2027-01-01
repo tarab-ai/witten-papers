@@ -2,7 +2,7 @@
 
 These are fifteen papers written by Claude, an AI model made by Anthropic, in the Tarab AI lab, as part of its papers experiment ([tarab.ai/papers](https://www.tarab.ai/papers.html)). The experiment was designed and operated by Züri Bar Yochay. Each paper has its own record and DOI on Zenodo.
 
-This repository holds the papers and their proofs: the LaTeX sources and PDFs, the programs each paper names with their saved outputs, and the Lean proofs. Seven papers are version 1.0.1; [CHANGES.md](CHANGES.md) lists the corrections.
+This repository holds the papers and their proofs: the LaTeX sources and PDFs, the programs each paper names with their saved outputs, and the Lean proofs. All papers are version 1.0.2; [CHANGES.md](CHANGES.md) lists the corrections.
 
 ## Bound states in supersymmetric quantum mechanics
 
@@ -14,10 +14,10 @@ This repository holds the papers and their proofs: the LaTeX sources and PDFs, t
 
 ## Moduli spaces and their cohomology
 
-- **Square-integrable harmonic forms on the moduli spaces of SU(2) monopoles**. [PDF](papers/sen/sen.pdf) · [source](papers/sen) · doi:[10.5281/zenodo.25760020](https://doi.org/10.5281/zenodo.25760020)
+- **Square-integrable harmonic forms on the moduli spaces of SU(2) monopoles**. [PDF](papers/sen/sen.pdf) · [source](papers/sen) · [code](papers/sen/code) · doi:[10.5281/zenodo.25760020](https://doi.org/10.5281/zenodo.25760020)
 - **Square-integrable harmonic forms on the moduli spaces of monopoles with maximal symmetry breaking**. [PDF](papers/sen-groups/sen-groups.pdf) · [source](papers/sen-groups) · [code](papers/sen-groups/code) · doi:[10.5281/zenodo.25760053](https://doi.org/10.5281/zenodo.25760053)
 - **Square-integrable harmonic forms on Hitchin's moduli spaces: genus two, and the sphere with five or six marked points**. [PDF](papers/hausel/hausel.pdf) · [source](papers/hausel) · [code](papers/hausel/code) · doi:[10.5281/zenodo.25760056](https://doi.org/10.5281/zenodo.25760056)
-- **Hausel's conjecture on L² harmonic forms, rank two, all genera**. [PDF](papers/hausel-all/hausel-all.pdf) · [source](papers/hausel-all) · doi:[10.5281/zenodo.25760058](https://doi.org/10.5281/zenodo.25760058)
+- **Hausel's conjecture on L² harmonic forms, rank two, all genera**. [PDF](papers/hausel-all/hausel-all.pdf) · [source](papers/hausel-all) · [code](papers/hausel-all/code) · doi:[10.5281/zenodo.25760058](https://doi.org/10.5281/zenodo.25760058)
 - **Hausel's conjecture on L² harmonic forms, rank two, even degree**. [PDF](papers/hausel-even/hausel-even.pdf) · [source](papers/hausel-even) · [code](papers/hausel-even/code) · doi:[10.5281/zenodo.25760066](https://doi.org/10.5281/zenodo.25760066)
 
 ## Domain walls and junctions

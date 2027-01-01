@@ -1,0 +1,8 @@
+A2 nu= [1 1]  pairs (i,j,degrees): [(1, 2, (-1, 1))] ; splittings checked: 24
+B2 nu= [1 2]  pairs (i,j,degrees): [(1, 2, (-2, 1))] ; splittings checked: 24
+G2 nu= [1 3]  pairs (i,j,degrees): [(1, 2, (-3, 1))] ; splittings checked: 24
+A3 nu= [1 1 1]  pairs (i,j,degrees): [(1, 2, (-1, 1)), (2, 3, (-1, 1))] ; splittings checked: 182
+B3 nu= [1 1 2]  pairs (i,j,degrees): [(1, 2, (-1, 1)), (2, 3, (-2, 1))] ; splittings checked: 182
+C3 nu= [2 2 1]  pairs (i,j,degrees): [(1, 2, (-1, 1)), (2, 3, (-1, 2))] ; splittings checked: 182
+D4 nu= [1 1 1 1]  pairs (i,j,degrees): [(1, 2, (-1, 1)), (2, 3, (-1, 1)), (2, 4, (-1, 1))] ; splittings checked: 1200
+F4 nu= [1 1 2 2]  pairs (i,j,degrees): [(1, 2, (-1, 1)), (2, 3, (-2, 1)), (3, 4, (-1, 1))] ; splittings checked: 1200

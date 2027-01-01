@@ -1,0 +1,6 @@
+R=1e+01: self-dual part [0.02059 2.85753 6.61274]  with <u,chi alpha>=0: 2.4754 | anti-self-dual part 4.5602
+R=1e+02: self-dual part [3.39075e-05 2.06680e+00 3.39297e+00]  with <u,chi alpha>=0: 2.0335 | anti-self-dual part 2.9734
+R=1e+03: self-dual part [3.57772e-08 2.00609e+00 2.69162e+00]  with <u,chi alpha>=0: 1.9859 | anti-self-dual part 2.5637
+R=1e+04: self-dual part [4.13172e-11 2.00055e+00 2.46757e+00]  with <u,chi alpha>=0: 1.9817 | anti-self-dual part 2.4167
+R=1e+05: self-dual part [-2.43734e-12  1.99999e+00  2.37545e+00]  with <u,chi alpha>=0: 1.9813 | anti-self-dual part 2.3513
+mass of the harmonic form in 2^k<=rho<2^(k+1), ratios: [0.65, 0.5577, 0.5259, 0.5123, 0.506, 0.503, 0.5015, 0.5007, 0.5004, 0.5002] (bound in (5.9): < 0.54)

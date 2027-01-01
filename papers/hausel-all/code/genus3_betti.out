@@ -1,0 +1,43 @@
+Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). It has nothing to do with cryptography, code-breaking or security.
+A. local test (E-polynomial of the fibre without the abelian factor; fibre = V*q^delta, V = number of vertices of the periodic arrangement)
+  1 double zeros, other zeros simple: delta=1, p=1; fibre E-polynomial q; IC stalks q; difference 0
+     total ranks of H^m(IC(Lambda^*)): {0: 3, 1: 0}; part with m >= delta: {}; weights <= degree: True
+  2 double zeros, other zeros simple: delta=2, p=2; fibre E-polynomial q**2; IC stalks q**2; difference 0
+     total ranks of H^m(IC(Lambda^*)): {0: 9, 1: 0, 2: 0}; part with m >= delta: {}; weights <= degree: True
+  3 double zeros, other zeros simple: delta=3, p=3; fibre E-polynomial q**3; IC stalks q**3; difference 0
+     total ranks of H^m(IC(Lambda^*)): {0: 27, 1: 0, 2: 0, 3: 0}; part with m >= delta: {}; weights <= degree: True
+  genus 2, all zeros double, L not trivial (Q_L): delta=2, p=2; fibre E-polynomial 2*q**2; IC stalks q**2; difference q**2
+     total ranks of H^m(IC(Lambda^*)): {0: 9, 1: 0, 2: 0}; part with m >= delta: {}; weights <= degree: True
+  genus 2, all zeros double, L trivial (Q_K): delta=1, p=2; fibre E-polynomial 2*q; IC stalks 2*q; difference 0
+     total ranks of H^m(IC(Lambda^*)): {0: 3, 1: 1, 2: 0}; part with m >= delta: {(1, 1): {1: 1}}; weights <= degree: True
+  genus 3, all zeros double, L not trivial (Q_L): delta=4, p=4; fibre E-polynomial 2*q**4; IC stalks q**4; difference q**4
+     total ranks of H^m(IC(Lambda^*)): {0: 81, 1: 0, 2: 0, 3: 0, 4: 0}; part with m >= delta: {}; weights <= degree: True
+  genus 3, all zeros double, L trivial (Q_K): delta=3, p=4; fibre E-polynomial 4*q**3; IC stalks 4*q**3; difference 0
+     total ranks of H^m(IC(Lambda^*)): {0: 22, 1: 3, 2: 2, 3: 1, 4: 0}; part with m >= delta: {(3, 3): {3: 1}}; weights <= degree: True
+   (Q_K: B is the hyperplane {sum of residues = 0} in the versal base C^p; the class with m = delta = p-1 is not in the IC of B: it is the summand on Q_K.)
+B. global test
+  g=2, invariant part, Q_K with nothing : conditions for IC_B(Lambda^i) all hold
+     stalks at 0 of IC_B(Lambda^i), {i: {m: dim}} = {0: {0: 1}, 2: {2: 1, 1: 4, 0: 1}, 4: {2: 1, 1: 4, 0: 1}, 6: {0: 1}}
+  g=2, invariant part, Q_K with Lambda^j H^1(C), j even : conditions for IC_B(Lambda^i) FAIL (4), first ('negative', 1, 1, -1)
+  g=2, invariant part, Q_K with Lambda^j H^1(C), j odd : conditions for IC_B(Lambda^i) all hold
+     stalks at 0 of IC_B(Lambda^i), {i: {m: dim}} = {0: {0: 1}, 2: {2: 1, 0: 1}, 4: {2: 1, 0: 1}, 6: {0: 1}}
+  g=2, each L: Q_L gives (degree, dim) [(5, 2)]; Hitchin's fixed point formula [(5, 2)]; equal: True
+  g=2, a summand at 0 would give classes with (i,m) = (N,N) = (3,3); largest m in H^*(M) is 2; summand at 0 is zero: True
+  g=3, invariant part, Q_K with nothing : conditions for IC_B(Lambda^i) all hold
+     stalks at 0 of IC_B(Lambda^i), {i: {m: dim}} = {0: {0: 1}, 2: {2: 1, 1: 6, 0: 1}, 4: {4: 1, 3: 6, 2: 16, 1: 6, 0: 1}, 6: {4: 1, 3: 26, 2: 16, 1: 6, 0: 1}, 8: {4: 1, 3: 6, 2: 16, 1: 6, 0: 1}, 10: {2: 1, 1: 6, 0: 1}, 12: {0: 1}}
+  g=3, invariant part, Q_K with Lambda^j H^1(C), j even : conditions for IC_B(Lambda^i) FAIL (5), first ('negative', 3, 3, -1)
+  g=3, invariant part, Q_K with Lambda^j H^1(C), j odd : conditions for IC_B(Lambda^i) all hold
+     stalks at 0 of IC_B(Lambda^i), {i: {m: dim}} = {0: {0: 1}, 2: {2: 1, 1: 6, 0: 1}, 4: {4: 1, 2: 16, 1: 6, 0: 1}, 6: {4: 1, 3: 6, 2: 16, 1: 6, 0: 1}, 8: {4: 1, 2: 16, 1: 6, 0: 1}, 10: {2: 1, 1: 6, 0: 1}, 12: {0: 1}}
+  g=3, each L: Q_L gives (degree, dim) [(9, 4), (11, 4)]; Hitchin's fixed point formula [(9, 4), (11, 4)]; equal: True
+  g=3, a summand at 0 would give classes with (i,m) = (N,N) = (6,6); largest m in H^*(M) is 4; summand at 0 is zero: True
+  g=4, invariant part, Q_K with nothing : conditions for IC_B(Lambda^i) all hold
+  g=4, invariant part, Q_K with Lambda^j H^1(C), j even : conditions for IC_B(Lambda^i) FAIL (7), first ('negative', 5, 5, -1)
+  g=4, invariant part, Q_K with Lambda^j H^1(C), j odd : conditions for IC_B(Lambda^i) all hold
+  g=4, each L: Q_L gives (degree, dim) [(13, 6), (15, 20), (17, 6)]; Hitchin's fixed point formula [(13, 6), (15, 20), (17, 6)]; equal: True
+  g=4, a summand at 0 would give classes with (i,m) = (N,N) = (9,9); largest m in H^*(M) is 6; summand at 0 is zero: True
+  g=5, invariant part, Q_K with nothing : conditions for IC_B(Lambda^i) all hold
+  g=5, invariant part, Q_K with Lambda^j H^1(C), j even : conditions for IC_B(Lambda^i) FAIL (8), first ('negative', 7, 7, -1)
+  g=5, invariant part, Q_K with Lambda^j H^1(C), j odd : conditions for IC_B(Lambda^i) all hold
+  g=5, each L: Q_L gives (degree, dim) [(17, 8), (19, 56), (21, 56), (23, 8)]; Hitchin's fixed point formula [(17, 8), (19, 56), (21, 56), (23, 8)]; equal: True
+  g=5, a summand at 0 would give classes with (i,m) = (N,N) = (12,12); largest m in H^*(M) is 8; summand at 0 is zero: True
+  Reading: j even is excluded. 'Nothing on Q_K' is NOT excluded by the global conditions; that the summand on Q_K is there, of rank 1, is seen in part A only.

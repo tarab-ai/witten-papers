@@ -1,0 +1,4 @@
+1. degrees and exponents: right for g=2..8, Q_K and Q_L
+2. Q_K, nu=2 (genus 2), delta=1: stalks H^m(IC(Lambda^{top-m})), m=0..delta-1: [1] ; 1+sum = 2 ; components: 2
+2. Q_L, nu=2 (genus 2), delta=2: stalks H^m(IC(Lambda^{top-m})), m=0..delta-1: [1, 0] ; 1+sum = 2 ; components: 2
+2. Q_K, nu=4 (genus 3), delta=3: stalks H^m(IC(Lambda^{top-m})), m=0..delta-1: [1, 1, 1] ; 1+sum = 4 ; components: 4

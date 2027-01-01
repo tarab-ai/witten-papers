@@ -1,0 +1,48 @@
+PART C. genus 3, four clusters (second case): 3 x 3 matrices
+
+C: genus 3, least distance of the clusters 7.65, r 1.50, nodes 18654, tau [0.0, 0, 0, 0], windings [1, 0, 0, 0]
+   |alpha| [0.19919 0.15509 0.15881 0.27084]   |f(0)| [0.75673 0.55894 0.56569 0.7376 ]   x [0.5 0.  0.  0. ]   residual 6e-11
+   c = [1. 0. 0. 0.]  D on the grids [1.79786 1.79666 1.79591] ->  1.795191
+              G on the grids [1.80038 1.79808 1.79662] ->  1.795217
+              R on the grids [1.80038 1.79808 1.79662] ->  1.795217
+   matrix D
+ [[ 1.79519 -0.56829 -0.57109]
+ [-0.56828  1.44019 -0.36698]
+ [-0.57109 -0.36698  1.45425]] 
+   matrix G
+ [[ 1.79522 -0.56829 -0.57109]
+ [-0.56829  1.44018 -0.36698]
+ [-0.57109 -0.36698  1.45424]]
+   largest |D-R|/|G| 1.4e-05   size of the last term of the identity 1.2e-07   |D-G|/|G| 1.4e-05   ratios D/G: [0.99998 1.00001 1.00001]   (174 s)
+
+C: genus 3, least distance of the clusters 7.65, r 1.50, nodes 18654, tau [0.7, -0.4, 0.3, 0], windings [1, 0, 0, 0]
+   |alpha| [0.19919 0.15509 0.15881 0.27084]   |f(0)| [0.72289 0.635   0.56926 0.74139]   x [ 0.7102  -0.18136  0.03256 -0.0614 ]   residual 5e-11
+   c = [1. 0. 0. 0.]  D on the grids [1.76678 1.76529 1.76433] ->  1.763418
+              G on the grids [1.76968 1.76692 1.76515] ->  1.763449
+              R on the grids [1.76968 1.76692 1.76515] ->  1.763449
+   matrix D
+ [[ 1.76342 -0.62351 -0.53328]
+ [-0.62351  1.63954 -0.42866]
+ [-0.53327 -0.42866  1.47322]] 
+   matrix G
+ [[ 1.76345 -0.62352 -0.53328]
+ [-0.62352  1.63956 -0.42866]
+ [-0.53328 -0.42866  1.47321]]
+   largest |D-R|/|G| 1.8e-05   size of the last term of the identity 1.3e-07   |D-G|/|G| 1.8e-05   ratios D/G: [0.99998 0.99999 1.00001]   (301 s)
+
+C: genus 3, least distance of the clusters 7.65, r 1.50, nodes 18654, tau [0.5, 0.9, -0.3, 0], windings [1, 1, -1, 0]
+   |alpha| [0.01999 0.01561 0.01599 0.02719]   |f(0)| [0.67196 0.61777 0.59955 0.29247]   x [ 0.56353  0.71213 -0.74055 -0.03511]   residual 5e-11
+   c = [1. 0. 0. 0.]  D on the grids [1.71322 1.71231 1.71175] ->  1.711203
+              G on the grids [1.71685 1.71436 1.71277] ->  1.711240
+              R on the grids [1.71685 1.71436 1.71277] ->  1.711240
+   matrix D
+ [[ 1.7112  -0.7428  -0.7187 ]
+ [-0.7428   1.61263 -0.6166 ]
+ [-0.7187  -0.6166   1.58415]] 
+   matrix G
+ [[ 1.71124 -0.74282 -0.71872]
+ [-0.74282  1.61267 -0.61662]
+ [-0.71872 -0.61662  1.58419]]
+   largest |D-R|/|G| 2.5e-05   size of the last term of the identity 1.4e-07   |D-G|/|G| 2.5e-05   ratios D/G: [0.99997 0.99998 1.     ]   (257 s)
+
+SUMMARY of part C: 3 cases. Largest deviation from the identity |D-R|/|G|: 2.5e-05.  Least ratio D/G over all cases and all c: 1.0000 (the paper claims >= 1/2 for large r)

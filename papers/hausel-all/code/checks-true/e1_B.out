@@ -1,0 +1,59 @@
+PART B. the same surface, zeros of q close together (alpha -> 0), type (1,0) and points along the flow of v_c
+
+B beta=0.1: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [0.0, 0.0], windings [1, 0]
+   |alpha| [0.19904 0.19904]   |f(0)| [0.75693 0.63246]   x [0.5 0. ]   residual 4e-11
+   c = [1. 0.]  D on the grids [1.17758 1.17597 1.1751 ] ->  1.174269
+              G on the grids [1.17919 1.1768  1.17551] ->  1.174267
+              R on the grids [1.17919 1.1768  1.17551] ->  1.174267
+   largest |D-R|/|G| 1.9e-06   size of the last term of the identity 2.0e-09   |D-G|/|G| 1.9e-06   ratios D/G: [1.]   (52 s)
+
+B beta=0.1: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [1.5, 0.0], windings [1, 0]
+   |alpha| [0.19904 0.19904]   |f(0)| [0.69512 0.72255]   x [ 0.78828 -0.28828]   residual 6e-11
+   c = [1. 0.]  D on the grids [1.23481 1.23204 1.23054] ->  1.229099
+              G on the grids [1.23782 1.23359 1.2313 ] ->  1.229107
+              R on the grids [1.23782 1.23359 1.2313 ] ->  1.229107
+   largest |D-R|/|G| 6.6e-06   size of the last term of the identity 8.8e-10   |D-G|/|G| 6.6e-06   ratios D/G: [0.99999]   (106 s)
+
+B beta=0.01: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [0.0, 0.0], windings [1, 0]
+   |alpha| [0.01999 0.01999]   |f(0)| [0.677 0.2  ]   x [0.5 0. ]   residual 2e-12
+   c = [1. 0.]  D on the grids [0.37785 0.37728 0.37698] ->  0.376685
+              G on the grids [0.37798 0.37732 0.37698] ->  0.376643
+              R on the grids [0.37798 0.37732 0.37698] ->  0.376643
+   largest |D-R|/|G| 1.1e-04   size of the last term of the identity 5.1e-09   |D-G|/|G| 1.1e-04   ratios D/G: [1.00011]   (63 s)
+
+B beta=0.01: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [1.5, 0.0], windings [1, 0]
+   |alpha| [0.01999 0.01999]   |f(0)| [0.63412 0.5337 ]   x [ 0.68259 -0.18259]   residual 1e-11
+   c = [1. 0.]  D on the grids [1.10281 1.10092 1.0999 ] ->  1.098909
+              G on the grids [1.10488 1.10198 1.10042] ->  1.098919
+              R on the grids [1.10488 1.10198 1.10042] ->  1.098919
+   largest |D-R|/|G| 9.1e-06   size of the last term of the identity 2.0e-09   |D-G|/|G| 9.1e-06   ratios D/G: [0.99999]   (116 s)
+
+B beta=0.001: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [0.0, 0.0], windings [1, 0]
+   |alpha| [0.002 0.002]   |f(0)| [0.67597 0.06325]   x [0.5 0. ]   residual 3e-14
+   c = [1. 0.]  D on the grids [0.0488  0.04873 0.04869] ->  0.048650
+              G on the grids [0.0488  0.04872 0.04868] ->  0.048638
+              R on the grids [0.0488  0.04872 0.04868] ->  0.048638
+   largest |D-R|/|G| 2.4e-04   size of the last term of the identity 5.7e-09   |D-G|/|G| 2.4e-04   ratios D/G: [1.00024]   (62 s)
+
+B beta=0.001: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [1.5, 0.0], windings [1, 0]
+   |alpha| [0.002 0.002]   |f(0)| [0.66591 0.398  ]   x [ 0.5897 -0.0897]   residual 2e-12
+   c = [1. 0.]  D on the grids [0.89994 0.89864 0.89793] ->  0.897250
+              G on the grids [0.90108 0.89922 0.89823] ->  0.897265
+              R on the grids [0.90108 0.89922 0.89823] ->  0.897265
+   largest |D-R|/|G| 1.6e-05   size of the last term of the identity 9.3e-10   |D-G|/|G| 1.6e-05   ratios D/G: [0.99998]   (112 s)
+
+B beta=1e-05: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [0.0, 0.0], windings [1, 0]
+   |alpha| [0.00002 0.00002]   |f(0)| [0.67595 0.00632]   x [0.5 0. ]   residual 9e-11
+   c = [1. 0.]  D on the grids [0.0005 0.0005 0.0005] ->  0.000502
+              G on the grids [0.0005 0.0005 0.0005] ->  0.000502
+              R on the grids [0.0005 0.0005 0.0005] ->  0.000502
+   largest |D-R|/|G| 2.6e-04   size of the last term of the identity 5.7e-09   |D-G|/|G| 2.6e-04   ratios D/G: [0.99974]   (45 s)
+
+B beta=1e-05: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [1.5, 0.0], windings [1, 0]
+   |alpha| [0.00002 0.00002]   |f(0)| [0.67593 0.0868 ]   x [ 0.50379 -0.00379]   residual 9e-11
+   c = [1. 0.]  D on the grids [0.08981 0.08967 0.0896 ] ->  0.089530
+              G on the grids [0.08981 0.08966 0.08959] ->  0.089514
+              R on the grids [0.08981 0.08966 0.08959] ->  0.089514
+   largest |D-R|/|G| 1.8e-04   size of the last term of the identity 5.5e-09   |D-G|/|G| 1.8e-04   ratios D/G: [1.00018]   (80 s)
+
+SUMMARY of part B: 8 cases. Largest deviation from the identity |D-R|/|G|: 2.6e-04.  Least ratio D/G over all cases and all c: 0.9997 (the paper claims >= 1/2 for large r)

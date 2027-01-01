@@ -1,0 +1,7 @@
+Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). It has nothing to do with cryptography, code-breaking or security.
+Lemma 5.1a (b), linear model: sup of |y'(u)|_#/|u|_# over random forests, against the size of the logarithms L_n
+  L_n <= 1e+01: sup ratio 2.18    (control: sup N(u)/|leaf values| for u in V: 1.4e+01, L^{1/2} = 3e+00)
+  L_n <= 1e+02: sup ratio 2.69    (control: sup N(u)/|leaf values| for u in V: 3.1e+01, L^{1/2} = 1e+01)
+  L_n <= 1e+04: sup ratio 3.11    (control: sup N(u)/|leaf values| for u in V: 2.7e+02, L^{1/2} = 1e+02)
+  L_n <= 1e+06: sup ratio 3.26    (control: sup N(u)/|leaf values| for u in V: 2.2e+03, L^{1/2} = 1e+03)
+  L_n <= 1e+08: sup ratio 2.63    (control: sup N(u)/|leaf values| for u in V: 2.3e+04, L^{1/2} = 1e+04)

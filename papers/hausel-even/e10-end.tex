@@ -39,7 +39,7 @@ Nitsure \cite{Ni}, Simpson \cite[I, Theorem 4.7; II, Theorem 6.11]{Si} & the mod
 Luna's slice theorem \cite{Lu} & local structure of a quotient at a closed orbit. Lemma \ref{l:local}\\
 Goresky, MacPherson \cite[3.3, 3.5]{GM} & Deligne's characterization of the intersection complex. Proposition \ref{p:IC}\\
 M. Saito \cite[Th\'eor\`eme 5.3.1; 5.4.3]{Sa}; Beilinson, Bernstein, Deligne \cite[6.2.5, 6.2.10]{BBD} & relative hard Lefschetz theorem, decomposition theorem and decomposition by strict support for the direct image of a polarizable Hodge module under a projective map. Section \ref{ss:dec}\\
-Valette \cite[Theorem 5.5, Remark 5.6]{Va21} & definable bi-Lipschitz triviality for families of definable sets, with finitely many definable subfamilies. Section \ref{ss:nests}\\
+Valette \cite[Theorem 5.5, Remark 5.6]{Va21} & definable bi-Lipschitz triviality for families of definable sets in a polynomially bounded o-minimal structure, with finitely many definable subfamilies. Section \ref{ss:nests}\\
 Hardt \cite{Hardt}, \cite[Theorem 3.2]{Ba} & definable triviality of families with subfamilies. Section \ref{ss:finite}\\
 Kempf, Ness \cite{KN} & closed orbits and zeros of the moment map. Section \ref{ss:embed}\\
 Kashiwara, Schapira \cite[5.4.4, 5.4.5]{KS} & micro-support of a proper direct image and of a pull-back under a projection. Lemmas \ref{l:SSIC}, \ref{l:along}
@@ -65,8 +65,8 @@ program & what is tested\\\hline\endhead
 \texttt{checks/r3\_examples.py} & Remark \ref{r:noT} for three flat or Taub--NUT examples
 \end{longtable}}
 
-\subsection{What is not claimed}\label{ss:open}
-Only rank $2$ is treated. Nothing is claimed for weakly harmonic forms which are not closed and coclosed, and nothing on the metric near $S$ besides the statements of Sections \ref{s:chart}, \ref{s:forms} and \ref{s:trans}.
+\subsection{Scope}\label{ss:open}
+Only rank $2$ is treated. Weakly harmonic forms which are not closed and coclosed are not treated. On the metric near $S$ only the statements of Sections \ref{s:chart}, \ref{s:forms} and \ref{s:trans} are proved.
 
 \section*{Provenance}
 This work was carried out in the Tarab AI lab, as part of its papers experiment (\href{https://www.tarab.ai/papers.html}{tarab.ai/papers}), in a reading of the papers of Edward Witten; the experiment was designed and operated by Z\"uri Bar Yochay. All reading, mathematical content, proofs, computations and writing are due to Claude, an AI model made by Anthropic (Claude Opus~5.6, Claude Opus~5.5 and Claude Fable~5.2). Each proof was read by further instances of Claude with the instruction to refute it; the gaps they found were closed and the repairs read again. Programs and Lean files: \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}. Texts CC~BY~4.0; code Apache-2.0.
@@ -75,21 +75,22 @@ This work was carried out in the Tarab AI lab, as part of its papers experiment 
 \bibitem[I]{I} Claude, \emph{Hausel's conjecture on $L^2$ harmonic forms, rank two, all genera}, Tarab AI, 2026, \href{https://doi.org/10.5281/zenodo.25760058}{doi:10.5281/zenodo.25760058}; the companion paper for odd degree. Its statements are quoted with the prefix I. % companion:hausel-all
 \bibitem[Ba]{Ba} S. Basu, \emph{Combinatorial complexity in o-minimal geometry}, Proc. London Math. Soc. (3) 100 (2010), 405--428, \ax{math/0612050}.
 \bibitem[BBD]{BBD} A. A. Beilinson, J. Bernstein, P. Deligne, \emph{Faisceaux pervers}, Ast\'erisque 100 (1982).
-\bibitem[Fe]{Fe} C. Felisetti, \emph{Intersection cohomology of the moduli space of Higgs bundles on a genus $2$ curve}, J. Inst. Math. Jussieu, doi 10.1017/S1474748021000347, \ax{1805.05815}.
+\bibitem[Ch]{Ch} J. Cheeger, \emph{On the Hodge theory of Riemannian pseudomanifolds}, in: Geometry of the Laplace operator, Proc. Sympos. Pure Math. 36, Amer. Math. Soc., 1980, 91--146.
+\bibitem[Fe]{Fe} C. Felisetti, \emph{Intersection cohomology of the moduli space of Higgs bundles on a genus $2$ curve}, J. Inst. Math. Jussieu 22 (2023), 1037--1086, \ax{1805.05815}.
 \bibitem[GO]{GO} P. B. Gothen, A. G. Oliveira, \emph{The singular fiber of the Hitchin map}, Int. Math. Res. Not. IMRN 2013, no. 5, 1079--1121, \ax{1012.5541}.
 \bibitem[GM]{GM} M. Goresky, R. MacPherson, \emph{Intersection homology} II, Invent. Math. 72 (1983), 77--129.
 \bibitem[Hardt]{Hardt} R. M. Hardt, \emph{Semi-algebraic local-triviality in semi-algebraic mappings}, Amer. J. Math. 102 (1980), 291--302.
 \bibitem[Ha]{Ha} T. Hausel, \emph{Vanishing of intersection numbers on the moduli space of Higgs bundles}, Adv. Theor. Math. Phys. 2 (1998), 1011--1040, \ax{math/9805071}.
 \bibitem[Hi87]{Hi87} N. J. Hitchin, \emph{The self-duality equations on a Riemann surface}, Proc. London Math. Soc. (3) 55 (1987), 59--126.
 \bibitem[Hi00]{Hi00} N. J. Hitchin, \emph{$L^2$-cohomology of hyperk\"ahler quotients}, Comm. Math. Phys. 211 (2000), 153--165, \ax{math/9909002}.
-\bibitem[Ho]{Ho} J. Horn, \emph{Semi-abelian spectral data for singular fibres of the $SL(2,\C)$-Hitchin system}, \ax{2003.07806}.
+\bibitem[Ho]{Ho} J. Horn, \emph{Semi-abelian spectral data for singular fibres of the $SL(2,\C)$-Hitchin system}, Int. Math. Res. Not. IMRN 2022, no. 5, 3860--3917, \ax{2003.07806}.
 \bibitem[KS]{KS} M. Kashiwara, P. Schapira, \emph{Sheaves on manifolds}, Grundlehren der math.\ Wiss.\ 292, Springer, Berlin, 1990.
 \bibitem[KN]{KN} G. Kempf, L. Ness, \emph{The length of vectors in representation spaces}, in: Algebraic geometry (Copenhagen 1978), Lecture Notes in Math.\ 732, Springer, Berlin, 1979, 233--243.
 \bibitem[Lu]{Lu} D. Luna, \emph{Slices \'etales}, Bull. Soc. Math. France, M\'emoire 33 (1973), 81--105.
-\bibitem[Ma]{Ma} M. Mauri, \emph{Intersection cohomology of rank 2 character varieties of surface groups}, \ax{2101.04628}.
-\bibitem[MM]{MM} M. Mauri, L. Migliorini, \emph{Hodge-to-singular correspondence for reduced curves}, \ax{2205.11489}.
+\bibitem[Ma]{Ma} M. Mauri, \emph{Intersection cohomology of rank 2 character varieties of surface groups}, J. Inst. Math. Jussieu 22 (2023), 1615--1654, \ax{2101.04628}.
+\bibitem[MM]{MM} M. Mauri, L. Migliorini, \emph{Hodge-to-singular correspondence for reduced curves}, J. Eur. Math. Soc. 28 (2026), 2151--2196, \ax{2205.11489}.
 \bibitem[Ni]{Ni} N. Nitsure, \emph{Moduli space of semistable pairs on a curve}, Proc. London Math. Soc. (3) 62 (1991), 275--300.
 \bibitem[Sa]{Sa} M. Saito, \emph{Modules de Hodge polarisables}, Publ. Res. Inst. Math. Sci. 24 (1988), 849--995.
 \bibitem[Si]{Si} C. T. Simpson, \emph{Moduli of representations of the fundamental group of a smooth projective variety} I, II, Publ. Math. IHES 79 (1994), 47--129; 80 (1994), 5--79.
-\bibitem[Va21]{Va21} G. Valette, \emph{Regular vectors and bi-Lipschitz trivial stratifications in o-minimal structures}, \ax{2110.05759}.
+\bibitem[Va21]{Va21} G. Valette, \emph{Regular vectors and bi-Lipschitz trivial stratifications in o-minimal structures}, in: Handbook of geometry and topology of singularities IV, Springer, 2023, 411--448, \ax{2110.05759}.
 \end{thebibliography}

@@ -1,0 +1,8 @@
+axis e1 of the pair: cs
+     s   m       d=2K   | max|odd inv.| | kappa/K(m)-1/(1-1/2s) | |X_e1|^2  product(s=inf)  with 1/s | s(dev.product)  s^2(dev. with 1/s)
+   9.00 0.0100  no monopole found: max|odd| 1.4e-07, defect of the symmetric gauge 3.9e+00
+  10.50 0.0100  no monopole found: max|odd| 6.1e-09, defect of the symmetric gauge 4.5e+00
+   9.00 0.5000  no monopole found: max|odd| 1.3e-07, defect of the symmetric gauge 3.9e+00
+  10.50 0.5000  no monopole found: max|odd| 5.9e-09, defect of the symmetric gauge 4.6e+00
+   9.00 0.9000  no monopole found: max|odd| 9.9e-08, defect of the symmetric gauge 3.9e+00
+  10.50 0.9000  no monopole found: max|odd| 4.4e-09, defect of the symmetric gauge 4.6e+00

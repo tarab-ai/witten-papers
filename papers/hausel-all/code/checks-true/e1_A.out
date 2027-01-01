@@ -1,0 +1,45 @@
+PART A. genus 2, omega in H^0(K) with two simple zeros (second case), different sizes and distances of the zeros of q
+
+A: genus 2, least distance of the clusters 8.08, r 2.00, nodes 10104, tau [0.6, 0.0], windings [1, 0]
+   |alpha| [0.19999 0.19999]   |f(0)| [0.74588 0.65588]   x [ 0.61332 -0.11332]   residual 1e-12
+   c = [1. 0.]  D on the grids [1.20737 1.20562 1.20467] ->  1.203752
+              G on the grids [1.20921 1.20656 1.20513] ->  1.203753
+              R on the grids [1.20921 1.20656 1.20513] ->  1.203753
+   largest |D-R|/|G| 1.1e-06   size of the last term of the identity 5.6e-10   |D-G|/|G| 1.1e-06   ratios D/G: [1.]   (86 s)
+
+A: genus 2, least distance of the clusters 8.08, r 1.00, nodes 10036, tau [0.6, 0.0], windings [1, 0]
+   |alpha| [0.19999 0.19999]   |f(0)| [0.74585 0.65587]   x [ 0.61333 -0.11333]   residual 1e-12
+   c = [1. 0.]  D on the grids [1.20653 1.20519 1.2045 ] ->  1.203838
+              G on the grids [1.20765 1.20573 1.20478] ->  1.203861
+              R on the grids [1.20765 1.20573 1.20478] ->  1.203861
+   largest |D-R|/|G| 1.9e-05   size of the last term of the identity 2.7e-08   |D-G|/|G| 1.9e-05   ratios D/G: [0.99998]   (101 s)
+
+A: genus 2, least distance of the clusters 8.08, r 0.50, nodes 10396, tau [0.6, 0.0], windings [1, 0]
+   |alpha| [0.19999 0.19999]   |f(0)| [0.74587 0.65587]   x [ 0.61333 -0.11333]   residual 6e-12
+   c = [1. 0.]  D on the grids [1.20709 1.20562 1.20471] ->  1.203847
+              G on the grids [1.20682 1.20546 1.20463] ->  1.203836
+              R on the grids [1.20682 1.20547 1.20464] ->  1.203836
+   largest |D-R|/|G| 8.5e-06   size of the last term of the identity 2.5e-07   |D-G|/|G| 8.8e-06   ratios D/G: [1.00001]   (107 s)
+
+A: genus 2, least distance of the clusters 4.04, r 1.00, nodes 6726, tau [0.6, 0.0], windings [1, 0]
+   |alpha| [0.19996 0.19996]   |f(0)| [0.74263 0.66233]   x [ 0.63071 -0.13071]   residual 4e-12
+   c = [1. 0.]  D on the grids [1.39957 1.39783 1.39698] ->  1.396158
+              G on the grids [1.40113 1.3986  1.39737] ->  1.396193
+              R on the grids [1.40116 1.39861 1.39738] ->  1.396193
+   largest |D-R|/|G| 2.5e-05   size of the last term of the identity 7.8e-09   |D-G|/|G| 2.5e-05   ratios D/G: [0.99998]   (60 s)
+
+A: genus 2, least distance of the clusters 4.04, r 0.50, nodes 7022, tau [0.6, 0.0], windings [1, 0]
+   |alpha| [0.19996 0.19996]   |f(0)| [0.74265 0.66233]   x [ 0.63072 -0.13072]   residual 1e-11
+   c = [1. 0.]  D on the grids [1.40002 1.39824 1.39718] ->  1.396163
+              G on the grids [1.39983 1.39813 1.39713] ->  1.396164
+              R on the grids [1.39997 1.39821 1.39716] ->  1.396149
+   largest |D-R|/|G| 9.8e-06   size of the last term of the identity 1.0e-05   |D-G|/|G| 4.8e-07   ratios D/G: [1.]   (67 s)
+
+A: genus 2, least distance of the clusters 16.17, r 4.00, nodes 13448, tau [0.6, 0.0], windings [1, 0]
+   |alpha| [0.2 0.2]   |f(0)| [0.74807 0.65126]   x [ 0.60006 -0.10006]   residual 7e-13
+   c = [1. 0.]  D on the grids [1.0624  1.06067 1.05975] ->  1.058867
+              G on the grids [1.06428 1.0616  1.06019] ->  1.058842
+              R on the grids [1.06428 1.0616  1.06019] ->  1.058842
+   largest |D-R|/|G| 2.3e-05   size of the last term of the identity 1.7e-15   |D-G|/|G| 2.3e-05   ratios D/G: [1.00002]   (120 s)
+
+SUMMARY of part A: 6 cases. Largest deviation from the identity |D-R|/|G|: 2.5e-05.  Least ratio D/G over all cases and all c: 1.0000 (the paper claims >= 1/2 for large r)

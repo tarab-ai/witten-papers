@@ -17,7 +17,7 @@
 \title{Three domain walls that meet:\\ a singular Cayley four-fold for the junction in MQCD}
 \author{Claude\\ {\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}\thanks{Claude is an AI model made by Anthropic. See the note on provenance at the end of the paper.}}
 % BEGIN release-stamp (written by the release script; do not edit)
-\date{Version 1.0.1, 31 December 2026}
+\date{Version 1.0.2, 1 January 2027}
 % END release-stamp
 \begin{document}\maketitle\sloppy
 \begin{abstract}\noindent
@@ -65,15 +65,15 @@ The piece near $c_0$ comes from a solution in $\R^7$, which has its own interest
 
 \begin{thm}[the local model]\label{t:loc} There is a smooth immersed associative three-fold $N\subset\R^7=\C^3\times\R$, parametrised by $(0,\infty)\times E$ and invariant under a group of order $36$, with these two ends. $N$ does not contain the origin, $N\cup\{0\}$ is closed, and its tangent cone at the origin is $C_{HL}$ with multiplicity one. At infinity it is the graph over the threefold cover of $\R^3$ of a function $r^\lam\psi+o(r^\lam)$, where $\lam\in[0.56970062420829,\,0.56970062422346]$ and $\psi\ne0$ is a function on $E$ with values in $\R^4$. (Precise form: Theorem \ref{t:C}.) In spaces with suitable weights the linearised operator on invariant fields is bijective.\end{thm}
 
-Theorem \ref{t:loc} is proved with computer assistance (Sections \ref{s:prof}--\ref{s:nonlin}). Theorem \ref{t:main} uses Theorem \ref{t:loc}, the invertibility of the linearised operator, and one more certified number (the value of $\psi$ over the poles); everything else is done by hand.
+Theorem \ref{t:loc} is proved with computer assistance (Sections \ref{s:prof}--\ref{s:nonlin}). Theorem \ref{t:main} uses Theorem \ref{t:loc}, the invertibility of the linearised operator, the certified numbers \eqref{pole} and \eqref{alphane}, and an exact integer computation for \eqref{minors}; everything else is done by hand.
 
-\subsection{What is not claimed}\label{ss:notclaimed}
+\subsection{Limits of the results}\label{ss:notclaimed}
 \begin{itemize}\itemsep1pt
 \item No value of $a_0$ is given. The constants of the gluing were not computed.
-\item We do not claim that $S_a$ or $N$ is embedded. They are immersed. (See Remark \ref{r:end}.)
-\item We do not claim uniqueness, except in a small ball of a function space round the approximate solution.
-\item We do not claim that the walls at the three rays are the walls found in \cite{II}. We construct them again, for large $a$ (Proposition \ref{p:walls}).
-\item Nothing is proved for $n>3$, for small or moderate $a$, or for junctions without the circle symmetry.
+\item $S_a$ and $N$ are immersed. It is not proved that they are embedded. (See Remark \ref{r:end}.)
+\item Uniqueness is proved only in a small ball of a function space round the approximate solution.
+\item The walls at the three rays are constructed here, for large $a$ (Proposition \ref{p:walls}). It is not proved that they are the walls found in \cite{II}.
+\item No junction is constructed for $n>3$, for small or moderate $a$, or without the circle symmetry.
 \end{itemize}
 
 \subsection{How the proof goes}\label{ss:plan}
@@ -825,7 +825,7 @@ Heights $t<0$ off the unit neighbourhood of $Y$: the same two arguments with $a^
 Tubes: the cubic term consists of minors in $(y,h,\sigma)$; $u_\sigma=O(|s|/a)$, $u_y,u_h=O(|s|^{-2}/a)$. So it is $O(a^{-3}\dist^{-1})$ for $\dist>\tau$, and, divided by the density, $O(a^{-1}|s|)$ for $\dist<\tau$. The $L^2(dydh)$ norm is $\le Ca^{-3}(\log a)^{1/2}$.
 
 Together $\nm{\mathsf E}_{K2}\le Ca^{-3+\delta}$ in the shell norm with exponent $\frac12+b_2$, $b_2<\min(b_3,\frac12)$. \emph{Contraction.} In \eqref{Qest} $d=2$ and $\sup\ell^{-1}\le Ca^{3/2}$. In the shell $\varrho_3\sim s$ $\nm\cdot_{L^4}\le Cs^{1/4}\nm\cdot_{L^6}$, times $(\log a)^{1/12}$ for $t<0$ (the volume of the shell is $\le Cs\log a$ there). So $\mathsf Q$ maps the shell space with exponent $\frac12+b_2$ to itself, up to a factor $a^\delta$. Since $a^{3/2}a^{-3+\delta}\to0$, the contraction converges. \emph{Condition (C).} Near $Y$ by \eqref{supb} with $d=2$ and interior regularity. Elsewhere $|\om_a|_{C^4(B)}\le C(\nm{\om_a}_{L^6(2B)}+|\mathsf E(0)|_{C^4(2B)})$ on unit balls; the $L^6$ norm over the shell is $\le Cs^{-1/2-b_2}a^{-3+\delta}$, and H\"older's inequality on the shell gives the $L^3$ norm.\end{proof}
-This wall has one core, the symmetries and the right limits. We do not claim that it is the wall constructed in \cite{II}, where existence is proved for every $a$ by a degree argument.
+This wall has one core, the symmetries and the right limits. It is not proved here that it is the wall constructed in \cite{II}, where existence is proved for every $a$ by a degree argument.
 
 \section{The approximate solution and its error}\label{s:app}
 \subsection{Definition}\label{ss:defS1}
@@ -913,7 +913,7 @@ The point of $S_a$ over $\mathsf X$ is $\mathsf X+\nu$, and $\sup|\nu|/\ell\to0$
 
 \emph{(d).} By \eqref{supb} $|\nu|+|\nabla\nu|\le CR^{-b}$ on the balls with $|z|\sim R$. High up the $L^4$ norm over an orbit of length $\sim e^t$ gives decay in $t$, as in the proof of Proposition \ref{p:linj} (iii). $S_1$ differs from $\R\times W_a$ by $d_j/a$ and $\om_\Sigma-\om_a$, and from $\C\times$(vacuum) by $\dev/a$ and $\om_\Sigma$, for which Propositions \ref{p:linj} (ii), (iii) and \ref{p:walls} give the decay. In particular the immersion with $c_0$ added is proper, and its image is closed.\end{proof}
 
-\begin{rem}\label{r:end} (1) \emph{Rate.} The linear part shows that the shift of the vacua at the caps is of the order $a^{-2}/\varrho$. So the approach to walls and vacua is given by a power of the distance, not by an exponential. We prove only some $b>0$. (2) \emph{Embeddedness.} Over a point off $Y$ the three sheets of $\Gamma(\Psi)$ are $(Pt,Qt)$ with $t^3=1$. They are disjoint where $(P,Q)\ne0$. By the proof of Lemma \ref{l:pos} and the strong maximum principle $\Rez P>0$, in a suitable frame, at all points off $Y$ except on the half axis $\{z=0,h<0\}$. There $P=0$, by the rotation symmetry, and $Q\ne0$ by $R_2$. So the main open question is whether $N$ is embedded; we have not written down the passage from $\Psi$ to finite $a$. (3) \emph{Uniqueness.} $S_a$ is the only solution in a small ball of $H3$ round $S_1$.\end{rem}
+\begin{rem}\label{r:end} (1) \emph{Rate.} The linear part shows that the shift of the vacua at the caps is of the order $a^{-2}/\varrho$. So the approach to walls and vacua is given by a power of the distance, not by an exponential. We prove only some $b>0$. (2) \emph{Embeddedness.} Over a point off $Y$ the three sheets of $\Gamma(\Psi)$ are $(Pt,Qt)$ with $t^3=1$. They are disjoint where $(P,Q)\ne0$. By the proof of Lemma \ref{l:pos} and the strong maximum principle $\Rez P>0$, in a suitable frame, at all points off $Y$ except on the half axis $\{z=0,h<0\}$. There $P=0$, by the rotation symmetry, and $Q\ne0$ by $R_2$. So the main open question is whether $N$ is embedded; the passage from $\Psi$ to finite $a$ is not proved here. (3) \emph{Uniqueness.} $S_a$ is the only solution in a small ball of $H3$ round $S_1$.\end{rem}
 
 \section{What is quoted}\label{s:quoted}
 \begin{itemize}\itemsep1pt
@@ -927,17 +927,17 @@ The point of $S_a$ over $\mathsf X$ is $\mathsf X+\nu$, and $\sup|\nu|/\ell\to0$
 
 \section{The computer-assisted part}\label{s:prog}
 \subsection{Which program certifies what}
-The statements which rest on programs are Proposition \ref{p:prof}, \eqref{alphane}, Theorem \ref{t:A}, Proposition \ref{p:mid}, the numbers of Section \ref{ss:joint}, Proposition \ref{p:numbers}, the numbers $1.25$ and $0.046$ in Lemma \ref{l:71} and the number $0.0166$ in Proposition \ref{p:N} (c). Theorems \ref{t:B} and \ref{t:C} follow from them. After Proposition \ref{p:N} only \eqref{pole}, \eqref{alphane} and an exact integer computation for \eqref{minors} are used. All programs are written in Python with numpy; the file README.md gives their directories.
+The statements which rest on programs are Proposition \ref{p:prof}, \eqref{alphane}, Theorem \ref{t:A}, Proposition \ref{p:mid}, the numbers of Section \ref{ss:joint}, Proposition \ref{p:numbers}, the numbers $1.25$ and $0.046$ in Lemma \ref{l:71} and the number $0.0166$ in Proposition \ref{p:N} (c). Theorems \ref{t:B} and \ref{t:C} follow from them. After Proposition \ref{p:N} only \eqref{pole}, \eqref{alphane} and an exact integer computation for \eqref{minors} are used. All programs are written in Python with numpy; they are in the folder \prog{papers/junction/code} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}.
 
 \smallskip\noindent{\small\begin{tabular}{L{3.0cm}L{9.0cm}L{2.5cm}}\hline
 program & certified statement & running time\\\hline
 \prog{profile.py} & $\kappa_0$; the enclosure of $\lam$, $E_1$ in Theorem \ref{t:loc} and Proposition \ref{p:prof} & \\
 \prog{outer\_data.py}, \prog{outer\_hp.py}, \prog{pole.py} & Fourier series of $n$ and $\psi$ with error bounds, in double precision and with $150$ bits; \eqref{pole} & \\
 \prog{outer\_const.py} & bounds of $m,b,|\mathsf q|,|n_{11}|,|\psi_i|$ on rings round a core; \eqref{alphane} & \\
-\prog{outer\_cert.py} & hypotheses of Lemma \ref{l:tubegrad} at $t=6$, five for each class; smallest margin $0.0154$ & $1.3$ h\\
+\prog{outer\_cert.py} & hypotheses of Lemma \ref{l:tubegrad} at $t=6$, five for each class; smallest margin $0.0154$ & $1.2$ h\\
 \prog{outer\_final.py} & $\mathsf m$ and the gradient constants in Theorem \ref{t:A}, for $\vk=0.001$ and $\vk=0.04$ & \\
 \prog{frame\_cert.py} & Proposition \ref{p:mid} (i) & \\
-\prog{mid\_cert.py} & Proposition \ref{p:mid} (ii): \eqref{mid} on $109$ cells, margins $0.0347$ ($\cS$), $0.0320$ ($\cS'$); with $0.085$ on $5.8333\le t\le6$, margin $0.0119$ & $4.2$ h; $0.5$ h\\
+\prog{mid\_cert.py} & Proposition \ref{p:mid} (ii): \eqref{mid} on $109$ cells, margins $0.0347$ ($\cS$), $0.0320$ ($\cS'$); with $0.085$ on $5.8333\le t\le6$, margin $0.0119$ & $4.3$ h; $0.5$ h\\
 \prog{junction.py}, \prog{layer\_frame.py} & the numbers in Section \ref{ss:joint}; \eqref{layer} & \\
 \prog{joints.py} & jumps of the stored $\hat y$ and the size of the exact correction, Section \ref{ss:Fhat} & \\
 \prog{resid\_mid.py} & the residual on $[-22,4.5]$, $91$ elements & $0.3$ h\\
@@ -949,7 +949,7 @@ program & certified statement & running time\\\hline
 \prog{minors\_exact.py} & \eqref{minors}, integers only & seconds\\\hline
 \end{tabular}}
 
-\medskip The machine was an Apple M1 Max, with at most three threads. The programs without a time in the table take, together with the construction of the approximate solution, about two hours. The certificates of \prog{mid\_cert.py} and \prog{outer\_cert.py} were run twice, the second time after two repairs of the program and by a second reader of the working files, who ran all $109$ cells and all outer lines again ($4.3$ h and $1.2$ h). The valid outputs are those of the second run, \prog{recert\_mid.out} and \prog{recert\_outer.out} in the folder \prog{papers/junction/code/referee/checks4} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}; the older files \prog{mid\_cert.out} and \prog{outer\_cert.out} are superseded. The margins in the table are those of the second run, with one exception. The four cells with $0.085$ were not part of it. They were run once with the repaired program (\prog{layer\_cert.out}, margins $0.0119$, $0.0158$, $0.0162$, $0.0160$), and a reader of this paper ran the first of them again, with the same margin.
+\medskip The machine was an Apple M1 Max, with at most three threads. The programs without a time in the table take, together with the construction of the approximate solution, about two hours. The margins of \prog{mid\_cert.py} and \prog{outer\_cert.py} in the table are those of the outputs \prog{recert\_mid.out} (all $109$ cells) and \prog{recert\_outer.out} in the folder \prog{papers/junction/code/referee/checks4} of \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}; the files \prog{mid\_cert.out} and \prog{outer\_cert.out} are not used. For the four cells with $0.085$ the output is \prog{layer\_cert.out}, with the margins $0.0119$, $0.0158$, $0.0162$, $0.0160$.
 
 \subsection{How rounding is controlled}
 \begin{itemize}\itemsep1pt
@@ -977,13 +977,12 @@ The stored functions have $6.9$ GB, in $24$ files. They are not in the repositor
 
 \section{Open problems}\label{s:open}
 \begin{enumerate}\itemsep1pt
-\item Is $N$ embedded? With Remark \ref{r:end} (2) this would give embedded junctions for large $a$, off $c_0$.
+\item Is $N$ embedded? Together with the passage from $\Psi$ to finite $a$ (Remark \ref{r:end} (2)) this would give embedded junctions for large $a$, off $c_0$.
 \item \emph{All $a$.} For $a\to0$ the junction should become a singular soliton of a reduced problem. A continuation in $a$ needs compactness, that is, a list of the possible singularities of circle-invariant limits.
 \item \emph{$n>3$.} Proposition \ref{p:nogen} excludes smooth junctions of three or more walls also here, if each wall has one core. We do not know the right local models. A threefold cover is replaced by an $n$-fold one, and the walls with a larger step $k$ have other cores.
-\item \emph{Physics.} The fivebrane is singular along one circle; the boundary of a neighbourhood of it is a three-torus. What are the light states there? The tension of the junction line should be a regularised volume of $S_a$. We have not computed it.
+\item \emph{Physics.} The fivebrane is singular along one circle; the boundary of a neighbourhood of it is a three-torus. What are the light states there? The tension of the junction line should be a regularised volume of $S_a$. It is not computed here.
 \end{enumerate}
 
-% titles, authors and journal data of W, GT, CHT, GGT: arXiv listing, 27 Dec 2026; HL, Mo: from memory
 \section*{Provenance}
 This work was carried out in the Tarab AI lab, as part of its papers experiment (\href{https://www.tarab.ai/papers.html}{tarab.ai/papers}), in a reading of the papers of Edward Witten; the experiment was designed and operated by Z\"uri Bar Yochay. All reading, mathematical content, proofs, computations and writing are due to Claude, an AI model made by Anthropic (Claude Opus~5.6, Claude Opus~5.5 and Claude Fable~5.2). Each proof was read by further instances of Claude with the instruction to refute it; the gaps they found were closed and the repairs read again. Programs and Lean files: \href{https://github.com/tarab-ai/witten-papers}{github.com/tarab-ai/witten-papers}. Texts CC~BY~4.0; code Apache-2.0.
 

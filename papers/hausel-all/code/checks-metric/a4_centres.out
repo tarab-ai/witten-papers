@@ -1,0 +1,6 @@
+m=2  |l(u_0)|/delta <= 0.98   |l_s(u_0)|/delta <= 0.97   cluster size/(c6+eta^2) <= 1.77
+m=3  |l(u_0)|/delta <= 0.17   |l_s(u_0)|/delta <= 0.17   cluster size/(c6+eta^2) <= 2.11
+m=4  |l(u_0)|/delta <= 0.65   |l_s(u_0)|/delta <= 0.66   cluster size/(c6+eta^2) <= 3.36
+m=5  |l(u_0)|/delta <= 0.32   |l_s(u_0)|/delta <= 0.19   cluster size/(c6+eta^2) <= 4.97
+m=6  |l(u_0)|/delta <= 0.68   |l_s(u_0)|/delta <= 0.69   cluster size/(c6+eta^2) <= 4.63
+m=8  |l(u_0)|/delta <= 0.77   |l_s(u_0)|/delta <= 1.23   cluster size/(c6+eta^2) <= 13.85

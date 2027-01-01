@@ -1,0 +1,26 @@
+A. fibres over omega^2 (without the abelian factor); leading coefficient = number of components, degree = delta
+  g=2 orders of q (2, 2)               Q_K: 2*q                          components 2 (2g-2=2), degree 1 (2g-3=1) | Q_L: 2*q**2, components 2, degree 2
+  g=2 orders of q (4,)                 Q_K: 2*q + 1                      components 2 (2g-2=2), degree 1 (2g-3=1) | Q_L: 2*q**2, components 2, degree 2
+  g=3 orders of q (2, 2, 2, 2)         Q_K: 4*q**3                       components 4 (2g-2=4), degree 3 (2g-3=3) | Q_L: 2*q**4, components 2, degree 4
+  g=3 orders of q (4, 2, 2)            Q_K: q**2*(4*q + 1)               components 4 (2g-2=4), degree 3 (2g-3=3) | Q_L: 2*q**4, components 2, degree 4
+  g=3 orders of q (4, 4)               Q_K: 2*q**2*(2*q + 1)             components 4 (2g-2=4), degree 3 (2g-3=3) | Q_L: 2*q**4, components 2, degree 4
+  g=3 orders of q (6, 2)               Q_K: q*(4*q**2 + 2*q + 1)         components 4 (2g-2=4), degree 3 (2g-3=3) | Q_L: 2*q**4, components 2, degree 4
+  g=3 orders of q (8,)                 Q_K: 4*q**3 + 3*q**2 + 2*q + 1    components 4 (2g-2=4), degree 3 (2g-3=3) | Q_L: 2*q**4, components 2, degree 4
+  g=4 orders of q (2, 2, 2, 2, 2, 2)   Q_K: 6*q**5                       components 6 (2g-2=6), degree 5 (2g-3=5) | Q_L: 2*q**6, components 2, degree 6
+  g=4 orders of q (4, 2, 2, 2, 2)      Q_K: q**4*(6*q + 1)               components 6 (2g-2=6), degree 5 (2g-3=5) | Q_L: 2*q**6, components 2, degree 6
+  g=4 orders of q (4, 4, 4)            Q_K: 3*q**4*(2*q + 1)             components 6 (2g-2=6), degree 5 (2g-3=5) | Q_L: 2*q**6, components 2, degree 6
+  g=4 orders of q (6, 6)               Q_K: 2*q**3*(3*q**2 + 2*q + 1)    components 6 (2g-2=6), degree 5 (2g-3=5) | Q_L: 2*q**6, components 2, degree 6
+  g=4 orders of q (12,)                Q_K: 6*q**5 + 5*q**4 + 4*q**3 + 3*q**2 + 2*q + 1 components 6 (2g-2=6), degree 5 (2g-3=5) | Q_L: 2*q**6, components 2, degree 6
+B. simple zeros, Q_K: matrix (F_i.F_j) by localization
+  nu=2 (g=2): integral True, symmetric True, rank 1; F_0.F_0=-2, (-1)^delta chi(P^delta)=-2
+    M*g for g=sum(-1)^i F_i: [-4, 4] ; c2.md says proportional to (-1)^i binom(delta,i): [1, -1]
+    g.g = -8
+  nu=4 (g=3): integral True, symmetric True, rank 1; F_0.F_0=-4, (-1)^delta chi(P^delta)=-4
+    M*g for g=sum(-1)^i F_i: [-32, 96, -96, 32] ; c2.md says proportional to (-1)^i binom(delta,i): [1, -3, 3, -1]
+    g.g = -256
+  nu=6 (g=4): integral True, symmetric True, rank 1; F_0.F_0=-6, (-1)^delta chi(P^delta)=-6
+    M*g for g=sum(-1)^i F_i: [-192, 960, -1920, 1920, -960, 192] ; c2.md says proportional to (-1)^i binom(delta,i): [1, -5, 10, -10, 5, -1]
+    g.g = -6144
+  nu=8 (g=5): integral True, symmetric True, rank 1; F_0.F_0=-8, (-1)^delta chi(P^delta)=-8
+    M*g for g=sum(-1)^i F_i: [-1024, 7168, -21504, 35840, -35840, 21504, -7168, 1024] ; c2.md says proportional to (-1)^i binom(delta,i): [1, -7, 21, -35, 35, -21, 7, -1]
+    g.g = -131072

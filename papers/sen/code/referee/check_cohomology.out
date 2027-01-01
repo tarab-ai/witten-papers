@@ -1,0 +1,36 @@
+Context (true and complete): mathematics, L2 harmonic forms on the moduli spaces of SU(2) monopoles. Nothing here concerns cryptography, code-breaking or security.
+A. Points of {(p,q): q monic of degree k, deg p<k, resultant R != 0} over F_Q, summed with a character of R of order m
+   prediction: Q^(k+g-1)(Q-1) with g = k/m if m|k, else 0.  So the l-part of R=1, centred, has Q^(k+g-2) points: weight of H^(2k-2g).
+   k=2 Q=3 ok (order m, g, sum): [(1, 2, 54), (2, 1, 18)]
+   k=2 Q=5 ok (order m, g, sum): [(1, 2, 500), (2, 1, 100), (4, 0, 0)]
+   k=2 Q=7 ok (order m, g, sum): [(1, 2, 2058), (2, 1, 294), (3, 0, 0), (6, 0, 0)]
+   k=3 Q=3 ok (order m, g, sum): [(1, 3, 486), (2, 0, 0)]
+   k=3 Q=7 ok (order m, g, sum): [(1, 3, 100842), (2, 0, 0), (3, 1, 2058), (6, 0, 0)]
+   k=4 Q=3 ok (order m, g, sum): [(1, 4, 4374), (2, 2, 486)]
+   k=4 Q=5 ok (order m, g, sum): [(1, 4, 312500), (2, 2, 12500), (4, 1, 2500)]
+B. Exchange of two equal clusters: invariant section [u,1](x)[uj,1] of E_x (x) E_-x, E of degree n, under the flip u -> uj; n = 2 k0 l0
+   k0=1 l0=0: sign +1   (with degree k0*l0 instead of 2k0*l0 it would be +1)
+   k0=1 l0=1: sign +1   (with degree k0*l0 instead of 2k0*l0 it would be -1)
+   k0=2 l0=1: sign +1   (with degree k0*l0 instead of 2k0*l0 it would be +1)
+   k0=3 l0=1: sign +1   (with degree k0*l0 instead of 2k0*l0 it would be -1)
+   k0=3 l0=2: sign +1   (with degree k0*l0 instead of 2k0*l0 it would be +1)
+   k0=5 l0=3: sign +1   (with degree k0*l0 instead of 2k0*l0 it would be -1)
+C. Invariants [H^i(S^(3g-4)) (x) Lambda^j(std)]^(S_g) by explicit projection matrices (not by characters)
+   g=2: {(0, 0): 1, (2, 1): 1}
+   g=3: {(0, 0): 1, (5, 2): 1}
+   g=4: {(0, 0): 1, (8, 3): 1}
+   g=5: {(0, 0): 1, (11, 4): 1}
+   g=6: {(0, 0): 1, (14, 5): 1}
+D. S_3 on S^5 in R^3 (x) std: the fixed sets are three 2-spheres S(W^t); each is preserved only by its own transposition, which fixes it pointwise
+   stabilisers of the spheres: [[(0, 1, 2), (1, 0, 2)], [(0, 1, 2), (0, 2, 1)], [(0, 1, 2), (2, 1, 0)]]  so the stratum S_1 of S^5/S_3 is S^2, not RP^2
+   dim H^3(S^5,Sigma) = dim H^2(Sigma) = 3, dimension of the S_3-invariants = 1
+E. Forms on the annulus r in (s/2,4s) of a circle bundle, d(e^) = kappa vol(S^2), rotation-invariant part.
+   numerical: C = max over closed forms of |primitive|_(s,2s) / |form|_(s/2,4s), after removal of the class
+   s=  10  exchange-odd part (Taub-NUT), degree 2: C/s =     5.82, C/s^2 = 0.582;   exchange-even part, degree 1: C/s = 0.3043
+   s=  30  exchange-odd part (Taub-NUT), degree 2: C/s =    17.34, C/s^2 = 0.578;   exchange-even part, degree 1: C/s = 0.3043
+   s= 100  exchange-odd part (Taub-NUT), degree 2: C/s =    57.73, C/s^2 = 0.577;   exchange-even part, degree 1: C/s = 0.3043
+   s= 300  exchange-odd part (Taub-NUT), degree 2: C/s =   173.02, C/s^2 = 0.577;   exchange-even part, degree 1: C/s = 0.3043
+F. Degrees, k < 60: a = 2(k-g), b = 2k+2g-5, 4n = 4k-4
+   a+b = 4n-1 (duality of the link), a <= 2n-2, b >= 2n+1, for all g >= 2: ok
+G. Taub-NUT, X = d_phi + c d_tau: fixed point + ends of the axis
+   sum = 16*pi**2*m**2   |int F^F| = 16*pi**2*m**2

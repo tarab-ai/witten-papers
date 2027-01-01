@@ -1,0 +1,13 @@
+1 gamma relations 0e+00 0.0
+  L L^* formula residual 6e-14
+  L^* L formula residual 1e-13
+2 convexity of f_1,f_2: min of f(X)+f(Y)-2f((X+Y)/2) over 20000 pairs = 2.1e-05
+  |(X+Y)^dom-X^dom-Y^ab|/|Y|^2 scale 1e-02: 9.448
+  |(X+Y)^dom-X^dom-Y^ab|/|Y|^2 scale 1e-03: 7.621
+3 commutators 8e-15 ; sup |[Psi_xi,psi]|/(|xi||[Phi,psi]|) = 1.032  (bound max|a(xi)|/(|xi| a_0/4) = 5.657)
+4 E(monopole) 6e-14
+  r=0.5 |E(c)|=5.25e-02 |E(c)-formula|=2e-11 |nabla Psi|=2.9e-01 ;  5: |E(n+(0,Psi_zeta))|=2.5e-02, minus formula 1e-13
+  r=1.0 |E(c)|=7.15e-02 |E(c)-formula|=3e-13 |nabla Psi|=4.9e-01 ;  5: |E(n+(0,Psi_zeta))|=3.5e-03, minus formula 1e-13
+  r=2.0 |E(c)|=3.11e-02 |E(c)-formula|=1e-13 |nabla Psi|=1.3e-01 ;  5: |E(n+(0,Psi_zeta))|=8.8e-04, minus formula 1e-13
+  r=4.0 |E(c)|=4.25e-03 |E(c)-formula|=2e-13 |nabla Psi|=9.2e-03 ;  5: |E(n+(0,Psi_zeta))|=6.5e-05, minus formula 2e-13
+  r=8.0 |E(c)|=4.51e-05 |E(c)-formula|=2e-13 |nabla Psi|=5.1e-05 ;  5: |E(n+(0,Psi_zeta))|=3.6e-07, minus formula 2e-13

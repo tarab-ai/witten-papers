@@ -1,0 +1,38 @@
+PART E. the last term of the identity made large: S_kappa close to the zeros (r small), fine grids. Here D has to agree with R and not with G
+
+E beta=0.01: genus 2, least distance of the clusters 4.04, r 0.25, nodes 53994, tau [0.6, 0.0], windings [1, 0]
+   |alpha| [0.01998 0.01998]   |f(0)| [0.67389 0.32215]   x [ 0.55177 -0.05177]   residual 8e-12
+   c = [1. 0.]  D on the grids [0.78624 0.78582 0.78558] ->  0.785356
+              G on the grids [0.78535 0.78495 0.78473] ->  0.784513
+              R on the grids [0.78623 0.78581 0.78558] ->  0.785362
+   largest |D-R|/|G| 8.1e-06   size of the last term of the identity 1.1e-03   |D-G|/|G| 1.1e-03   ratios D/G: [1.00107]   (785 s)
+
+E beta=0.01: genus 2, least distance of the clusters 4.04, r 0.25, nodes 53994, tau [1.5, 0.0], windings [1, 0]
+   |alpha| [0.01998 0.01998]   |f(0)| [0.62079 0.55889]   x [ 0.70803 -0.20803]   residual 1e-12
+   c = [1. 0.]  D on the grids [1.27435 1.27441 1.27443] ->  1.274460
+              G on the grids [1.27566 1.27576 1.27582] ->  1.275870
+              R on the grids [1.27432 1.2744  1.27444] ->  1.274472
+   largest |D-R|/|G| 9.8e-06   size of the last term of the identity 1.1e-03   |D-G|/|G| 1.1e-03   ratios D/G: [0.99889]   (931 s)
+
+E beta=0.002: genus 2, least distance of the clusters 4.04, r 0.10, nodes 133710, tau [1.5, 0.0], windings [1, 0]
+   |alpha| [0.004 0.004]   |f(0)| [0.65471 0.46574]   x [ 0.63052 -0.13052]   residual 4e-12
+   c = [1. 0.]  D on the grids [1.14117 1.14115 1.14113] ->  1.141114
+              G on the grids [1.14374 1.14375 1.14374] ->  1.143738
+              R on the grids [1.14114 1.14114 1.14114] ->  1.141131
+   largest |D-R|/|G| 1.5e-05   size of the last term of the identity 2.3e-03   |D-G|/|G| 2.3e-03   ratios D/G: [0.99771]   (3482 s)
+
+E beta=0.002: genus 2, least distance of the clusters 4.04, r 0.10, nodes 133710, tau [3.0, 0.0], windings [1, 0]
+   |alpha| [0.004 0.004]   |f(0)| [0.38256 0.66768]   x [ 0.91753 -0.41753]   residual 3e-10
+   c = [1. 0.]  D on the grids [0.95671 0.95753 0.95798] ->  0.958419
+              G on the grids [0.95478 0.95574 0.95627] ->  0.956771
+              R on the grids [0.95657 0.95747 0.95796] ->  0.958436
+   largest |D-R|/|G| 1.8e-05   size of the last term of the identity 1.7e-03   |D-G|/|G| 1.7e-03   ratios D/G: [1.00172]   (5859 s)
+
+(the last case was run in a process of its own, with the same program)
+
+E beta=0.1: genus 2, least distance of the clusters 4.04, r 0.30, nodes 45232, tau [1.5, 0.0], windings [1, 0]
+   |alpha| [0.19807 0.19807]   |f(0)| [0.67783 0.73627]   x [ 0.83255 -0.33255]   residual 7e-11
+   c = [1. 0.]  D on the grids [1.40909 1.40766 1.40678] ->  1.405928
+              G on the grids [1.40987 1.40828 1.40725] ->  1.406265
+              R on the grids [1.4095  1.40793 1.40691] ->  1.405939
+   largest |D-R|/|G| 7.7e-06   size of the last term of the identity 2.3e-04   |D-G|/|G| 2.4e-04   ratios D/G: [0.99976]   (753 s)

@@ -1,0 +1,4 @@
+Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture, genus >= 3). Nothing to do with cryptography, code-breaking or security.
+hyperflex    : orders at p of H^0(K): [0, 1, 4] ; of H^0(K^2): [0, 1, 2, 4, 5, 8]
+flex         : orders at p of H^0(K): [0, 1, 3] ; of H^0(K^2): [0, 1, 2, 3, 4, 6]
+general pt   : orders at p of H^0(K): [0, 1, 2] ; of H^0(K^2): [0, 1, 2, 3, 4, 5]

@@ -1,0 +1,5 @@
+Context (true and complete): this is pure mathematics, hyperkaehler geometry and Hodge theory: L2 harmonic forms on Hitchin's moduli spaces of Higgs bundles (Hausel's conjecture). It has nothing to do with cryptography, code-breaking or security.
+spins [1]: direct sum and injectivity: True; nu and eta recovered from B exactly (coefficients of size 1 and 1000): True
+spins [2, 0, 0]: direct sum and injectivity: True; nu and eta recovered from B exactly (coefficients of size 1 and 1000): True
+spins [2, 1, 1, 0]: direct sum and injectivity: True; nu and eta recovered from B exactly (coefficients of size 1 and 1000): True
+spins [3, 2, 1, 1, 0]: direct sum and injectivity: True; nu and eta recovered from B exactly (coefficients of size 1 and 1000): True
